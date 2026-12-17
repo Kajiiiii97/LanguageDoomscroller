@@ -40,3 +40,7 @@ The release build is signed with the debug key so it installs directly. Enable
 YouTube changes things often. If videos stop loading, bumping the `NewPipeExtractor` version in
 `app/build.gradle.kts` usually fixes it. If the feed is empty, the message at the bottom of the
 feed shows why candidates were skipped (no subs, subs blocked, etc).
+
+## Download
+
+Latest APK: https://github.com/Kajiiiii97/LanguageDoomscroller/raw/claude/determined-curie-j4je35/apk/LangScroll.apk
