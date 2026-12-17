@@ -83,4 +83,25 @@ class SubtitlesTest {
         assertEquals("7Nbv3reNErw", FeedRepository.idOf("https://www.youtube.com/watch?v=7Nbv3reNErw"))
         assertEquals("abcdefghijk", FeedRepository.idOf("https://www.youtube.com/shorts/abcdefghijk"))
     }
+
+    @Test
+    fun mergesFragmentsIntoSentences() {
+        val cues = listOf(
+            Cue(0, 1000, "炒めていきたいと思います"),
+            Cue(1000, 2000, "。はい。これぐらい"),
+            Cue(2000, 3000, "炒めてください。"),
+            Cue(5000, 6000, "次は"),
+        )
+        val merged = Subtitles.mergeSentences(cues, japanese = true)
+        assertEquals(listOf("炒めていきたいと思います。", "はい。これぐらい炒めてください。", "次は"), merged.map { it.text })
+        assertEquals(1000L, merged[1].startMs)
+        assertEquals(3000L, merged[1].endMs)
+    }
+
+    @Test
+    fun mergesGermanAcrossLines() {
+        val cues = listOf(Cue(0, 1500, "Heute fahren wir"), Cue(1500, 3000, "an die Ostsee."), Cue(3000, 4000, "Los geht's!"))
+        val merged = Subtitles.mergeSentences(cues, japanese = false)
+        assertEquals(listOf("Heute fahren wir an die Ostsee.", "Los geht's!"), merged.map { it.text })
+    }
 }

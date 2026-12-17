@@ -52,6 +52,42 @@ object Subtitles {
         return out
     }
 
+    private val LEADING_PUNCT = Regex("^[。、！？!?.,]+\\s*")
+    private val SENTENCE_END = Regex("[。！？!?.…」』）)♪]$")
+
+    /**
+     * Auto-generated captions come in fragments that break mid-sentence. Glue neighbours together
+     * until a sentence ends, there is a pause, or the line gets long.
+     */
+    fun mergeSentences(cues: List<Cue>, japanese: Boolean): List<Cue> {
+        val maxLen = if (japanese) 45 else 90
+        val out = ArrayList<Cue>()
+        for (raw in cues) {
+            var c = raw
+            // Punctuation that belongs to the previous fragment: "。はい" -> prev + "。", "はい"
+            val lead = LEADING_PUNCT.find(c.text)?.value
+            if (lead != null && out.isNotEmpty()) {
+                val p = out.last()
+                out[out.lastIndex] = p.copy(text = p.text + lead.trim())
+                c = c.copy(text = c.text.substring(lead.length).trim())
+                if (c.text.isEmpty()) continue
+            }
+            val prev = out.lastOrNull()
+            val canJoin = prev != null &&
+                !SENTENCE_END.containsMatchIn(prev.text) &&
+                c.startMs - prev.endMs < 700 &&
+                prev.text.length + c.text.length <= maxLen &&
+                c.endMs - prev.startMs < 9000
+            if (canJoin) {
+                val sep = if (japanese) "" else " "
+                out[out.lastIndex] = prev!!.copy(endMs = c.endMs, text = prev.text + sep + c.text)
+            } else {
+                out.add(c)
+            }
+        }
+        return out
+    }
+
     private val VTT_TIME = Regex("""((?:\d+:)?\d{2}:\d{2}\.\d{3})\s+-->\s+((?:\d+:)?\d{2}:\d{2}\.\d{3})""")
     private val VTT_TAG = Regex("<[^>]*>")
 

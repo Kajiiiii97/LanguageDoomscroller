@@ -1,13 +1,19 @@
 package com.langscroll.app.data
 
 import android.util.Log
+import com.langscroll.app.net.Translator
 import com.langscroll.app.net.YtDownloader
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.schabi.newpipe.extractor.NewPipe
 import org.schabi.newpipe.extractor.Page
+import org.schabi.newpipe.extractor.channel.ChannelInfo
+import org.schabi.newpipe.extractor.channel.tabs.ChannelTabInfo
+import org.schabi.newpipe.extractor.channel.tabs.ChannelTabs
+import org.schabi.newpipe.extractor.linkhandler.ListLinkHandler
 import org.schabi.newpipe.extractor.ServiceList
 import org.schabi.newpipe.extractor.localization.ContentCountry
 import org.schabi.newpipe.extractor.localization.Localization
@@ -51,73 +57,160 @@ class FeedRepository(
     private val language: LearnLanguage,
     private val category: Category,
 ) {
-    private class QueryState(val query: String) {
-        var extractor: SearchExtractor? = null
-        var nextPage: Page? = null
+    /** A place videos come from: a channel's uploads or a search. Paged lazily. */
+    private class Source(val channelUrl: String?, val query: String?) {
+        var started = false
         var exhausted = false
+        var nextPage: Page? = null
+        var searchExtractor: SearchExtractor? = null
+        var tabHandler: ListLinkHandler? = null
+        val backlog = ArrayList<StreamInfoItem>()
+        val isChannel get() = channelUrl != null
+        override fun toString() = channelUrl ?: "search: $query"
     }
 
     private val service = ServiceList.YouTube
-    private val queries = category.queries.map { QueryState(it) }.shuffled().toMutableList()
-    private val candidates = ArrayDeque<StreamInfoItem>()
+
+    init {
+        // Titles and metadata in the language being learned, not YouTube's English auto-translation.
+        synchronized(NewPipe::class.java) {
+            NewPipe.setupLocalization(
+                Localization(language.code, language.region),
+                ContentCountry(language.region),
+            )
+        }
+    }
+    private val sources: MutableList<Source> = (
+        category.channels.map { Source("https://www.youtube.com/$it", null) } +
+            category.queries.map { Source(null, it) }
+        ).toMutableList()
+    private val fromSearch = HashSet<String>()
     private val queued = HashSet<String>()
+    private val knownChannels = HashSet<String>()
     private val mutex = Mutex()
 
-    /** Pulls up to [n] unseen candidate videos, searching for more if needed. */
+    /**
+     * Pulls up to [n] unseen candidate videos. Each one comes from a freshly picked source, so
+     * a batch mixes channels and searches instead of being one search page in a row.
+     */
     suspend fun takeCandidates(n: Int): List<StreamInfoItem> = mutex.withLock {
         withContext(Dispatchers.IO) {
-            var attempts = 0
-            while (candidates.size < n && attempts < 4 && queries.any { !it.exhausted }) {
-                attempts++
-                runCatching { searchMore() }.onFailure { Log.w(TAG, "search failed", it) }
+            val out = ArrayList<StreamInfoItem>()
+            var failures = 0
+            while (out.size < n && failures < 6) {
+                val src = pickSource() ?: break
+                if (src.backlog.isEmpty()) {
+                    runCatching { fetchMore(src) }.onFailure {
+                        Log.w(TAG, "source failed: $src", it)
+                        src.exhausted = true
+                        stats.lastError = "$src: ${it.javaClass.simpleName} ${it.message?.take(80)}"
+                    }
+                }
+                if (src.backlog.isEmpty()) {
+                    failures++
+                    continue
+                }
+                out.add(src.backlog.removeAt(Random.nextInt(src.backlog.size)))
             }
-            List(minOf(n, candidates.size)) { candidates.removeFirst() }
+            out
         }
     }
 
-    val isExhausted: Boolean get() = candidates.isEmpty() && queries.all { it.exhausted }
+    val isExhausted: Boolean get() = sources.all { it.exhausted && it.backlog.isEmpty() }
 
-    private fun searchMore() {
-        val open = queries.filter { !it.exhausted }
-        if (open.isEmpty()) return
-        val q = open[Random.nextInt(open.size)]
-
-        val items: List<StreamInfoItem> = synchronized(NewPipe::class.java) {
-            val ex = q.extractor
-            if (ex == null) {
-                NewPipe.setupLocalization(
-                    Localization(language.code, language.region),
-                    ContentCountry(language.region),
-                )
-                val created = service.getSearchExtractor(q.query, listOf("videos"), "")
-                created.fetchPage()
-                q.extractor = created
-                val page = created.initialPage
-                q.nextPage = page.nextPage
-                page.items.filterIsInstance<StreamInfoItem>()
-            } else {
-                val next = q.nextPage
-                if (next == null || !Page.isValid(next)) {
-                    q.exhausted = true
-                    emptyList()
-                } else {
-                    val page = ex.getPage(next)
-                    q.nextPage = page.nextPage
-                    page.items.filterIsInstance<StreamInfoItem>()
-                }
-            }
+    /** Channels are far more reliable than search, so they get picked most of the time. */
+    private fun pickSource(): Source? {
+        val open = sources.filter { !it.exhausted || it.backlog.isNotEmpty() }
+        if (open.isEmpty()) return null
+        val channels = open.filter { it.isChannel }
+        val searches = open.filter { !it.isChannel }
+        val pool = when {
+            channels.isEmpty() -> searches
+            searches.isEmpty() -> channels
+            Random.nextFloat() < 0.7f -> channels
+            else -> searches
         }
-        if (q.nextPage == null) q.exhausted = true
+        return pool[Random.nextInt(pool.size)]
+    }
+
+    private fun fetchMore(src: Source) {
+        val items: List<StreamInfoItem> = if (src.isChannel) fetchChannel(src) else fetchSearch(src)
+        if (src.started && (src.nextPage == null || !Page.isValid(src.nextPage))) src.exhausted = true
+        if (src.exhausted && items.isEmpty()) return
 
         val fresh = items.filter { item ->
             val id = idOf(item.url)
             val d = item.duration
             id != null && id !in queued && !Prefs.isSeen(id) &&
                 item.streamType == StreamType.VIDEO_STREAM &&
-                (d <= 0 || d in 20..3 * 3600)
-        }.shuffled()
-        fresh.forEach { queued.add(idOf(it.url)!!) }
-        candidates.addAll(fresh)
+                (d <= 0 || d in 20..3 * 3600) &&
+                (src.isChannel || titleLooksRight(item.name))
+        }
+        fresh.forEach {
+            val id = idOf(it.url)!!
+            queued.add(id)
+            if (!src.isChannel) fromSearch.add(id)
+        }
+        src.backlog.addAll(fresh)
+    }
+
+    private fun fetchChannel(src: Source): List<StreamInfoItem> {
+        if (!src.started) {
+            src.started = true
+            val channel = ChannelInfo.getInfo(service, src.channelUrl!!)
+            knownChannels.add(channel.url)
+            val tab = channel.tabs.firstOrNull { ChannelTabs.VIDEOS in it.contentFilters }
+                ?: run { src.exhausted = true; return emptyList() }
+            src.tabHandler = tab
+            val info = ChannelTabInfo.getInfo(service, tab)
+            src.nextPage = info.nextPage
+            return info.relatedItems.filterIsInstance<StreamInfoItem>()
+        }
+        val next = src.nextPage ?: return emptyList()
+        val page = ChannelTabInfo.getMoreItems(service, src.tabHandler!!, next)
+        src.nextPage = page.nextPage
+        return page.items.filterIsInstance<StreamInfoItem>()
+    }
+
+    private fun fetchSearch(src: Source): List<StreamInfoItem> = synchronized(NewPipe::class.java) {
+        val ex = src.searchExtractor
+        if (ex == null) {
+            src.started = true
+            NewPipe.setupLocalization(
+                Localization(language.code, language.region),
+                ContentCountry(language.region),
+            )
+            val created = service.getSearchExtractor(src.query!!, listOf("videos"), "")
+            created.fetchPage()
+            src.searchExtractor = created
+            val page = created.initialPage
+            src.nextPage = page.nextPage
+            page.items.filterIsInstance<StreamInfoItem>()
+        } else {
+            val next = src.nextPage ?: return@synchronized emptyList()
+            val page = ex.getPage(next)
+            src.nextPage = page.nextPage
+            page.items.filterIsInstance<StreamInfoItem>()
+        }
+    }
+
+    /**
+     * Cheap check on search results before loading anything. YouTube search mixes in plenty of
+     * Chinese and English videos, so Japanese titles must contain kana and German titles some
+     * German.
+     */
+    private fun titleLooksRight(title: String): Boolean = when (language.code) {
+        "ja" -> KANA.containsMatchIn(title)
+        "de" -> GERMAN_HINT.containsMatchIn(title)
+        else -> true
+    }
+
+    /** When a search result turns out good, follow its channel too. */
+    private fun discoverChannel(channelUrl: String?) {
+        if (channelUrl.isNullOrBlank() || channelUrl in knownChannels) return
+        if (sources.count { it.isChannel } >= 40) return
+        knownChannels.add(channelUrl)
+        sources.add(Source(channelUrl, null))
     }
 
     /** Loads a candidate fully. Returns null if it has no usable subtitles or streams. */
@@ -140,11 +233,13 @@ class FeedRepository(
         @Volatile var subDownloadFailed = 0
         @Volatile var noStreams = 0
         @Volatile var errors = 0
+        @Volatile var translateFailed = 0
         @Volatile var lastError: String? = null
 
         override fun toString() =
             "checked $checked · wrong language $wrongLanguage · no subs $noSubs · " +
-                "subs blocked $subDownloadFailed · no streams $noStreams · errors $errors" +
+                "subs blocked $subDownloadFailed · no streams $noStreams · errors $errors · " +
+                "no English $translateFailed" +
                 (lastError?.let { "\n$it" } ?: "")
     }
 
@@ -161,8 +256,18 @@ class FeedRepository(
             languageTag.lowercase().let { it == code || it.startsWith("$code-") }
 
         val autos = subs.filter { it.isAutoGenerated }
-        // An auto-generated track tells us what language is actually spoken.
-        if (autos.isNotEmpty() && autos.none { it.isLang(lang) }) {
+        // The original audio track's locale, when YouTube gives one, says what is spoken.
+        val originalAudioLang = info.audioStreams
+            .firstOrNull { it.audioTrackType == AudioTrackType.ORIGINAL && it.audioLocale != null }
+            ?.audioLocale?.language?.lowercase()
+        val wrongLanguage = when {
+            originalAudioLang != null -> originalAudioLang != lang
+            // Lots of auto tracks means AI dubbing; we can't tell the real language.
+            autos.size > 3 -> true
+            // Otherwise the auto-generated track tells us what language is spoken.
+            else -> autos.isNotEmpty() && autos.none { it.isLang(lang) }
+        }
+        if (wrongLanguage) {
             stats.wrongLanguage++
             return null
         }
@@ -174,19 +279,11 @@ class FeedRepository(
         }
 
         val joinNoSpace = lang == "ja"
-        val target = fetchCues(chosen.content, null, joinNoSpace)
+        val target = Subtitles.mergeSentences(fetchCues(chosen.content, null, joinNoSpace), joinNoSpace)
         if (target.size < 4) {
             stats.subDownloadFailed++
             return null
         }
-
-        var english = fetchCues(chosen.content, "en", false)
-        if (english.isEmpty()) {
-            subs.firstOrNull { it.isLang("en") && !it.isAutoGenerated }?.let {
-                english = fetchCues(it.content, null, false)
-            }
-        }
-        val cues = Subtitles.pair(target, english)
 
         // ---- pick streams ----
         val durationSec = info.duration
@@ -209,6 +306,10 @@ class FeedRepository(
             playableAudio = null
         }
 
+        if (info.id in fromSearch) {
+            runBlocking { mutex.withLock { discoverChannel(info.uploaderUrl) } }
+        }
+
         // ---- choose a clip, doomscroll style ----
         val totalMs = if (durationSec > 0) durationSec * 1000 else target.last().endMs
         val clipMs = Prefs.clipLength.seconds * 1000L
@@ -226,6 +327,27 @@ class FeedRepository(
             end = end.coerceAtMost(totalMs)
         }
 
+        // ---- English for the lines in the clip ----
+        val inClip = target.filter { it.endMs > start && it.startMs < end }.take(600)
+        var cues = target
+        var hasEnglish = false
+        val translated = Translator.translateLines(inClip.map { it.text }, lang)
+        if (translated != null) {
+            val byStart = inClip.indices.associate { inClip[it].startMs to translated[it] }
+            cues = target.map { c -> byStart[c.startMs]?.let { c.copy(english = it) } ?: c }
+            hasEnglish = true
+        } else {
+            // Fall back to a human-made English track, matched by time.
+            subs.firstOrNull { it.isLang("en") && !it.isAutoGenerated }?.let {
+                val english = fetchCues(it.content, null, false)
+                if (english.isNotEmpty()) {
+                    cues = Subtitles.pair(target, english)
+                    hasEnglish = true
+                }
+            }
+            if (!hasEnglish) stats.translateFailed++
+        }
+
         return FeedItem(
             id = info.id,
             url = info.url,
@@ -236,7 +358,7 @@ class FeedRepository(
             audio = playableAudio,
             cues = cues,
             autoSubs = chosen.isAutoGenerated,
-            hasEnglish = english.isNotEmpty(),
+            hasEnglish = hasEnglish,
             clipStartMs = start,
             clipEndMs = end,
             categoryLabel = category.label,
@@ -302,6 +424,11 @@ class FeedRepository(
 
     companion object {
         private const val TAG = "FeedRepository"
+        private val KANA = Regex("[\\u3040-\\u30ff]")
+        private val GERMAN_HINT = Regex(
+            "[äöüßÄÖÜ]|\\b(der|die|das|und|ist|ich|wir|mit|für|nicht|ein|eine|auf|zu|im|mein|meine|wie|was|so|auch|deutsch|deutschland)\\b",
+            RegexOption.IGNORE_CASE,
+        )
         private val ID_RE = Regex("[?&]v=([\\w-]{11})|shorts/([\\w-]{11})|youtu\\.be/([\\w-]{11})")
         fun idOf(url: String): String? =
             ID_RE.find(url)?.groupValues?.drop(1)?.firstOrNull { it.isNotEmpty() }
