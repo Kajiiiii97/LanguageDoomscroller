@@ -1,7 +1,6 @@
 package com.langscroll.app.ui
 
 import android.widget.Toast
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -15,11 +14,8 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.FilterChipDefaults
-import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.OutlinedButton
-import androidx.compose.material3.RadioButton
-import androidx.compose.material3.RadioButtonDefaults
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
 import androidx.compose.material3.Switch
@@ -34,19 +30,13 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.langscroll.app.data.ClipLength
 import com.langscroll.app.data.LearnLanguage
 import com.langscroll.app.data.Prefs
-import com.langscroll.app.data.SubtitleMode
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun SettingsSheet(onDismiss: () -> Unit, onFeedChanged: () -> Unit) {
+fun SettingsSheet(onDismiss: () -> Unit) {
     val context = LocalContext.current
-    val chipColors = FilterChipDefaults.filterChipColors(
-        selectedContainerColor = Accent,
-        selectedLabelColor = Color.White,
-    )
     ModalBottomSheet(
         onDismissRequest = onDismiss,
         sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true),
@@ -64,102 +54,51 @@ fun SettingsSheet(onDismiss: () -> Unit, onFeedChanged: () -> Unit) {
                 LearnLanguage.entries.forEach { l ->
                     FilterChip(
                         selected = Prefs.language == l,
-                        onClick = {
-                            if (Prefs.language != l) {
-                                Prefs.changeLanguage(l)
-                                onFeedChanged()
-                            }
-                        },
+                        onClick = { Prefs.changeLanguage(l) },
                         label = { Text("${l.flag} ${l.label}") },
-                        colors = chipColors,
+                        colors = FilterChipDefaults.filterChipColors(
+                            selectedContainerColor = Accent,
+                            selectedLabelColor = Color.White,
+                        ),
                     )
                 }
             }
 
-            Section("Subtitles")
-            SubtitleMode.entries.forEach { m ->
-                Row(
-                    Modifier
-                        .fillMaxWidth()
-                        .clickable { Prefs.changeSubtitleMode(m) }
-                        .padding(vertical = 2.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                ) {
-                    RadioButton(
-                        selected = Prefs.subtitleMode == m,
-                        onClick = { Prefs.changeSubtitleMode(m) },
-                        colors = RadioButtonDefaults.colors(selectedColor = Accent),
-                    )
-                    Column {
-                        Text(
-                            m.label.replace("Target", Prefs.language.label),
-                            color = Color.White,
-                        )
-                        Text(m.description, color = Color(0xFF999999), fontSize = 12.sp)
-                    }
-                }
-            }
-
-            Section("Clip length")
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                ClipLength.entries.forEach { c ->
-                    FilterChip(
-                        selected = Prefs.clipLength == c,
-                        onClick = {
-                            if (Prefs.clipLength != c) {
-                                Prefs.changeClipLength(c)
-                                onFeedChanged()
-                            }
-                        },
-                        label = { Text(c.label) },
-                        colors = chipColors,
-                    )
-                }
-            }
-            Text(
-                "Long videos are cut to a random clip that loops. Swipe for the next one.",
-                color = Color(0xFF999999), fontSize = 12.sp,
-            )
-
-            Section("Subtitle text size")
-            Slider(
-                value = Prefs.textScale,
-                onValueChange = { Prefs.changeTextScale(it) },
-                valueRange = 0.8f..1.6f,
-                colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
-            )
-
-            Section("Sources")
+            Section("Reading")
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Column(Modifier.weight(1f)) {
-                    Text("Allow auto-generated subtitles", color = Color.White)
+                    Text("Always show English", color = Color.White)
                     Text(
-                        "Many more videos, but YouTube's speech recognition makes mistakes",
+                        "Otherwise tap a sentence, or the translate button, to see it",
                         color = Color(0xFF999999), fontSize = 12.sp,
                     )
                 }
                 Spacer(Modifier.width(8.dp))
                 Switch(
-                    checked = Prefs.allowAutoSubs,
-                    onCheckedChange = {
-                        Prefs.changeAllowAutoSubs(it)
-                        onFeedChanged()
-                    },
+                    checked = Prefs.showEnglish,
+                    onCheckedChange = { Prefs.changeShowEnglish(it) },
                     colors = SwitchDefaults.colors(checkedTrackColor = Accent),
                 )
             }
+
+            Section("Text size")
+            Slider(
+                value = Prefs.textScale,
+                onValueChange = { Prefs.changeTextScale(it) },
+                valueRange = 0.8f..1.5f,
+                colors = SliderDefaults.colors(thumbColor = Accent, activeTrackColor = Accent),
+            )
+
             Spacer(Modifier.height(12.dp))
             OutlinedButton(onClick = {
-                Prefs.clearSeen()
-                Toast.makeText(context, "Watch history cleared", Toast.LENGTH_SHORT).show()
-            }) { Text("Clear watched history") }
+                Prefs.resetProgress()
+                Toast.makeText(context, "Progress reset", Toast.LENGTH_SHORT).show()
+            }) { Text("Reset progress") }
 
-            Spacer(Modifier.height(20.dp))
-            HorizontalDivider(color = Color(0xFF2A2A30))
-            Spacer(Modifier.height(12.dp))
+            Spacer(Modifier.height(16.dp))
             Text(
-                "Videos and subtitles come from public YouTube videos via the open source " +
-                    "NewPipe Extractor. English lines use YouTube's own subtitle translation.",
+                "Levels follow the CEFR scale. For Japanese the matching JLPT level is shown too " +
+                    "(A1 ≈ N5 up to C1 ≈ N1).",
                 color = Color(0xFF777777), fontSize = 11.sp,
             )
         }

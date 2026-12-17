@@ -1,0 +1,2026 @@
+[
+ {
+  "id": "ja-a1-kazoku",
+  "level": "A1",
+  "title": "まりさんの かぞく",
+  "title_en": "Mari's family",
+  "sentences": [
+   {
+    "t": "まりさんは だいがくせいです。",
+    "e": "Mari is a university student."
+   },
+   {
+    "t": "まりさんの かぞくは よにんです。",
+    "e": "There are four people in Mari's family."
+   },
+   {
+    "t": "おとうさんと おかあさんと いもうとが います。",
+    "e": "She has a father, a mother and a younger sister."
+   },
+   {
+    "t": "おとうさんは かいしゃいんです。",
+    "e": "Her father is an office worker."
+   },
+   {
+    "t": "おかあさんは りょうりが じょうずです。",
+    "e": "Her mother is good at cooking."
+   },
+   {
+    "t": "いもうとの ゆきさんは じゅっさいです。",
+    "e": "Her younger sister Yuki is ten years old."
+   },
+   {
+    "t": "まりさんは えいがが すきです。",
+    "e": "Mari likes movies."
+   },
+   {
+    "t": "しゅうまつに ゆきさんと いっしょに えいがを みます。",
+    "e": "On weekends she watches movies together with Yuki."
+   }
+  ],
+  "questions": [
+   {
+    "q": "まりさんの かぞくは なんにんですか。",
+    "e": "How many people are in Mari's family?",
+    "o": [
+     "よにん",
+     "さんにん",
+     "ごにん",
+     "ふたり"
+    ]
+   },
+   {
+    "q": "まりさんは なにが すきですか。",
+    "e": "What does Mari like?",
+    "o": [
+     "えいが",
+     "りょうり",
+     "スポーツ",
+     "ほん"
+    ]
+   },
+   {
+    "q": "まりさんには どんな かぞくが いますか。",
+    "e": "What family members does Mari have?",
+    "o": [
+     "おとうさん、おかあさん、いもうと",
+     "おとうさん、おかあさん、おとうと",
+     "おかあさんと あね",
+     "おじいさんと おばあさん"
+    ]
+   },
+   {
+    "q": "おかあさんは なにが じょうずですか。",
+    "e": "What is her mother good at?",
+    "o": [
+     "りょうり",
+     "えいが",
+     "うた",
+     "テニス"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a1-ichinichi",
+  "level": "A1",
+  "title": "けんさんの 一日",
+  "title_en": "Ken's day",
+  "sentences": [
+   {
+    "t": "けんさんは まいあさ 六時に おきます。",
+    "e": "Ken gets up at six every morning.",
+    "r": "けんさんは まいあさ ろくじに おきます。"
+   },
+   {
+    "t": "あさごはんに パンを たべて、コーヒーを のみます。",
+    "e": "For breakfast he eats bread and drinks coffee."
+   },
+   {
+    "t": "七時半に でんしゃで かいしゃへ いきます。",
+    "e": "At seven thirty he goes to the office by train.",
+    "r": "しちじはんに でんしゃで かいしゃへ いきます。"
+   },
+   {
+    "t": "ひるごはんは かいしゃの ちかくの みせで たべます。",
+    "e": "He eats lunch at a shop near the office."
+   },
+   {
+    "t": "六時に うちへ かえります。",
+    "e": "He goes home at six.",
+    "r": "ろくじに うちへ かえります。"
+   },
+   {
+    "t": "ばんごはんの あとで、ギターを ひきます。",
+    "e": "After dinner he plays the guitar."
+   },
+   {
+    "t": "十一時に ねます。",
+    "e": "He goes to bed at eleven.",
+    "r": "じゅういちじに ねます。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "けんさんは なんじに おきますか。",
+    "e": "What time does Ken get up?",
+    "o": [
+     "六時",
+     "七時",
+     "七時半",
+     "十一時"
+    ]
+   },
+   {
+    "q": "けんさんは なんで かいしゃへ いきますか。",
+    "e": "How does Ken get to the office?",
+    "o": [
+     "でんしゃ",
+     "バス",
+     "くるま",
+     "じてんしゃ"
+    ]
+   },
+   {
+    "q": "ひるごはんは どこで たべますか。",
+    "e": "Where does he eat lunch?",
+    "o": [
+     "かいしゃの ちかくの みせ",
+     "うち",
+     "えき",
+     "こうえん"
+    ]
+   },
+   {
+    "q": "ばんごはんの あとで なにを しますか。",
+    "e": "What does he do after dinner?",
+    "o": [
+     "ギターを ひきます",
+     "テレビを みます",
+     "ほんを よみます",
+     "さんぽします"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a1-heya",
+  "level": "A1",
+  "title": "わたしの へや",
+  "title_en": "My room",
+  "sentences": [
+   {
+    "t": "わたしの へやは あまり ひろくないです。",
+    "e": "My room is not very big."
+   },
+   {
+    "t": "でも、とても あかるいです。",
+    "e": "But it is very bright."
+   },
+   {
+    "t": "まどの ちかくに つくえと いすが あります。",
+    "e": "There is a desk and a chair near the window."
+   },
+   {
+    "t": "つくえの うえに パソコンと ほんが あります。",
+    "e": "There is a computer and books on the desk."
+   },
+   {
+    "t": "ベッドの よこに ちいさい テレビが あります。",
+    "e": "There is a small TV next to the bed."
+   },
+   {
+    "t": "かべに ねこの しゃしんが あります。",
+    "e": "There is a photo of a cat on the wall."
+   },
+   {
+    "t": "わたしは ねこが だいすきです。",
+    "e": "I love cats."
+   }
+  ],
+  "questions": [
+   {
+    "q": "へやは どんな へやですか。",
+    "e": "What kind of room is it?",
+    "o": [
+     "ひろくないですが、あかるいです",
+     "ひろくて あかるいです",
+     "ひろくて くらいです",
+     "せまくて くらいです"
+    ]
+   },
+   {
+    "q": "つくえは どこに ありますか。",
+    "e": "Where is the desk?",
+    "o": [
+     "まどの ちかく",
+     "ベッドの よこ",
+     "ドアの まえ",
+     "テレビの うしろ"
+    ]
+   },
+   {
+    "q": "ベッドの よこに なにが ありますか。",
+    "e": "What is next to the bed?",
+    "o": [
+     "テレビ",
+     "つくえ",
+     "ほん",
+     "ねこ"
+    ]
+   },
+   {
+    "q": "かべに なにが ありますか。",
+    "e": "What is on the wall?",
+    "o": [
+     "ねこの しゃしん",
+     "とけい",
+     "カレンダー",
+     "ちず"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a1-kaimono",
+  "level": "A1",
+  "title": "スーパーで かいもの",
+  "title_en": "Shopping at the supermarket",
+  "sentences": [
+   {
+    "t": "きょうは にちようびです。",
+    "e": "Today is Sunday."
+   },
+   {
+    "t": "あやさんは スーパーへ いきました。",
+    "e": "Aya went to the supermarket."
+   },
+   {
+    "t": "たまごと ぎゅうにゅうと りんごを かいました。",
+    "e": "She bought eggs, milk and apples."
+   },
+   {
+    "t": "りんごは ひとつ 百円でした。",
+    "e": "The apples were 100 yen each.",
+    "r": "りんごは ひとつ ひゃくえんでした。"
+   },
+   {
+    "t": "とても やすかったです。",
+    "e": "They were very cheap."
+   },
+   {
+    "t": "でも、パンは ありませんでした。",
+    "e": "But there was no bread."
+   },
+   {
+    "t": "それから、えきの まえの パンやへ いきました。",
+    "e": "After that, she went to the bakery in front of the station."
+   }
+  ],
+  "questions": [
+   {
+    "q": "きょうは なんようびですか。",
+    "e": "What day is it today?",
+    "o": [
+     "にちようび",
+     "どようび",
+     "げつようび",
+     "きんようび"
+    ]
+   },
+   {
+    "q": "りんごは ひとつ いくらでしたか。",
+    "e": "How much was one apple?",
+    "o": [
+     "百円",
+     "十円",
+     "千円",
+     "二百円"
+    ]
+   },
+   {
+    "q": "スーパーに なにが ありませんでしたか。",
+    "e": "What wasn't there at the supermarket?",
+    "o": [
+     "パン",
+     "たまご",
+     "りんご",
+     "ぎゅうにゅう"
+    ]
+   },
+   {
+    "q": "パンやは どこに ありますか。",
+    "e": "Where is the bakery?",
+    "o": [
+     "えきの まえ",
+     "スーパーの なか",
+     "あやさんの うち",
+     "がっこうの となり"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a1-shumatsu",
+  "level": "A1",
+  "title": "しゅうまつ",
+  "title_en": "The weekend",
+  "sentences": [
+   {
+    "t": "どようびは いい てんきでした。",
+    "e": "Saturday was nice weather."
+   },
+   {
+    "t": "ともだちの たなかさんと こうえんへ いきました。",
+    "e": "I went to the park with my friend Tanaka."
+   },
+   {
+    "t": "こうえんで テニスを しました。",
+    "e": "We played tennis in the park."
+   },
+   {
+    "t": "それから、きっさてんで ケーキを たべました。",
+    "e": "Then we ate cake at a café."
+   },
+   {
+    "t": "にちようびは あめでした。",
+    "e": "Sunday was rainy."
+   },
+   {
+    "t": "うちで ほんを よみました。",
+    "e": "I read a book at home."
+   },
+   {
+    "t": "ゆうがた、ははに でんわを かけました。",
+    "e": "In the evening I phoned my mother."
+   }
+  ],
+  "questions": [
+   {
+    "q": "どようびは どんな てんきでしたか。",
+    "e": "What was the weather like on Saturday?",
+    "o": [
+     "いい てんき",
+     "あめ",
+     "ゆき",
+     "くもり"
+    ]
+   },
+   {
+    "q": "こうえんで なにを しましたか。",
+    "e": "What did they do in the park?",
+    "o": [
+     "テニス",
+     "サッカー",
+     "さんぽ",
+     "ピクニック"
+    ]
+   },
+   {
+    "q": "にちようびに なにを しましたか。",
+    "e": "What did they do on Sunday?",
+    "o": [
+     "ほんを よみました",
+     "テニスを しました",
+     "ケーキを つくりました",
+     "かいものを しました"
+    ]
+   },
+   {
+    "q": "ゆうがた、だれに でんわを かけましたか。",
+    "e": "Who did they call in the evening?",
+    "o": [
+     "はは",
+     "たなかさん",
+     "あに",
+     "せんせい"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a2-kyoto",
+  "level": "A2",
+  "title": "京都旅行",
+  "title_en": "A trip to Kyoto",
+  "sentences": [
+   {
+    "t": "先月、友だちと二人で京都へ旅行に行きました。",
+    "e": "Last month I went on a trip to Kyoto with a friend.",
+    "r": "せんげつ、ともだちと ふたりで きょうとへ りょこうに いきました。"
+   },
+   {
+    "t": "東京から新幹線で二時間ぐらいかかりました。",
+    "e": "It took about two hours from Tokyo by shinkansen.",
+    "r": "とうきょうから しんかんせんで にじかん ぐらい かかりました。"
+   },
+   {
+    "t": "一日目は有名なお寺をたくさん見ました。",
+    "e": "On the first day we saw lots of famous temples.",
+    "r": "いちにちめは ゆうめいな おてらを たくさん みました。"
+   },
+   {
+    "t": "人が多くて、写真をとるのが大変でした。",
+    "e": "There were a lot of people, so taking photos was hard.",
+    "r": "ひとが おおくて、しゃしんを とるのが たいへんでした。"
+   },
+   {
+    "t": "二日目は着物を着て、町を歩きました。",
+    "e": "On the second day we wore kimono and walked around the town.",
+    "r": "ふつかめは きものを きて、まちを あるきました。"
+   },
+   {
+    "t": "昼ごはんに食べた豆腐料理がとてもおいしかったです。",
+    "e": "The tofu dish we ate for lunch was very tasty.",
+    "r": "ひるごはんに たべた とうふりょうりが とても おいしかったです。"
+   },
+   {
+    "t": "今度は秋に、紅葉を見に行きたいです。",
+    "e": "Next time I want to go in autumn to see the autumn leaves.",
+    "r": "こんどは あきに、こうようを みに いきたいです。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "だれと京都へ行きましたか。",
+    "e": "Who did they go to Kyoto with?",
+    "o": [
+     "友だち",
+     "家族",
+     "一人で",
+     "会社の人"
+    ]
+   },
+   {
+    "q": "一日目に何が大変でしたか。",
+    "e": "What was difficult on the first day?",
+    "o": [
+     "人が多くて、写真をとること",
+     "お寺をさがすこと",
+     "新幹線に乗ること",
+     "着物を着ること"
+    ]
+   },
+   {
+    "q": "二日目に何をしましたか。",
+    "e": "What did they do on the second day?",
+    "o": [
+     "着物を着て町を歩きました",
+     "お寺をたくさん見ました",
+     "東京へ帰りました",
+     "料理を作りました"
+    ]
+   },
+   {
+    "q": "今度はいつ行きたいですか。",
+    "e": "When do they want to go next time?",
+    "o": [
+     "秋",
+     "春",
+     "夏",
+     "冬"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a2-arubaito",
+  "level": "A2",
+  "title": "はじめてのアルバイト",
+  "title_en": "My first part-time job",
+  "sentences": [
+   {
+    "t": "リーさんは日本の大学で勉強している留学生です。",
+    "e": "Lee is an international student studying at a Japanese university.",
+    "r": "リーさんは にほんの だいがくで べんきょうしている りゅうがくせいです。"
+   },
+   {
+    "t": "先週から、駅の近くのコンビニでアルバイトを始めました。",
+    "e": "Since last week she has started a part-time job at a convenience store near the station.",
+    "r": "せんしゅうから、えきの ちかくの コンビニで アルバイトを はじめました。"
+   },
+   {
+    "t": "はじめは、お客さんの日本語が速くて、よくわかりませんでした。",
+    "e": "At first the customers' Japanese was fast and she didn't understand it well.",
+    "r": "はじめは、おきゃくさんの にほんごが はやくて、よく わかりませんでした。"
+   },
+   {
+    "t": "でも、店長がやさしく教えてくれました。",
+    "e": "But the store manager kindly taught her.",
+    "r": "でも、てんちょうが やさしく おしえて くれました。"
+   },
+   {
+    "t": "今はレジの仕事もできるようになりました。",
+    "e": "Now she has become able to work the register too.",
+    "r": "いまは レジの しごとも できるように なりました。"
+   },
+   {
+    "t": "アルバイトのおかげで、日本語が上手になったと思います。",
+    "e": "She thinks her Japanese has improved thanks to the job.",
+    "r": "アルバイトの おかげで、にほんごが じょうずに なったと おもいます。"
+   },
+   {
+    "t": "でも、夜おそくまで働くので、少しつかれています。",
+    "e": "But because she works until late at night, she is a little tired.",
+    "r": "でも、よる おそくまで はたらくので、すこし つかれています。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "リーさんはどこでアルバイトをしていますか。",
+    "e": "Where does Lee work part-time?",
+    "o": [
+     "駅の近くのコンビニ",
+     "大学の食堂",
+     "レストラン",
+     "本屋"
+    ]
+   },
+   {
+    "q": "はじめは何がむずかしかったですか。",
+    "e": "What was difficult at first?",
+    "o": [
+     "お客さんの日本語が速かったこと",
+     "レジが重かったこと",
+     "店が遠かったこと",
+     "店長がこわかったこと"
+    ]
+   },
+   {
+    "q": "だれが仕事を教えてくれましたか。",
+    "e": "Who taught her the job?",
+    "o": [
+     "店長",
+     "友だち",
+     "大学の先生",
+     "お客さん"
+    ]
+   },
+   {
+    "q": "リーさんはどうしてつかれていますか。",
+    "e": "Why is Lee tired?",
+    "o": [
+     "夜おそくまで働くから",
+     "朝早く起きるから",
+     "大学が遠いから",
+     "勉強が多いから"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a2-ame",
+  "level": "A2",
+  "title": "雨の日",
+  "title_en": "A rainy day",
+  "sentences": [
+   {
+    "t": "今朝、家を出たときは晴れていました。",
+    "e": "When I left home this morning, it was sunny.",
+    "r": "けさ、いえを でた ときは はれていました。"
+   },
+   {
+    "t": "天気予報を見なかったので、かさを持っていきませんでした。",
+    "e": "I didn't check the weather forecast, so I didn't take an umbrella.",
+    "r": "てんきよほうを みなかったので、かさを もって いきませんでした。"
+   },
+   {
+    "t": "でも、午後から急に強い雨がふりはじめました。",
+    "e": "But in the afternoon it suddenly started to rain heavily.",
+    "r": "でも、ごごから きゅうに つよい あめが ふりはじめました。"
+   },
+   {
+    "t": "会社を出るとき、どうしようかと思っていたら、同僚の山田さんがかさを貸してくれました。",
+    "e": "As I was leaving the office wondering what to do, my colleague Yamada lent me an umbrella.",
+    "r": "かいしゃを でる とき、どうしようかと おもっていたら、どうりょうの やまださんが かさを かして くれました。"
+   },
+   {
+    "t": "山田さんはかさを二本持っていたそうです。",
+    "e": "Apparently Yamada had two umbrellas.",
+    "r": "やまださんは かさを にほん もっていた そうです。"
+   },
+   {
+    "t": "明日、お礼にお菓子を持っていくつもりです。",
+    "e": "Tomorrow I plan to bring some sweets as thanks.",
+    "r": "あした、おれいに おかしを もっていく つもりです。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "どうしてかさを持っていきませんでしたか。",
+    "e": "Why didn't they take an umbrella?",
+    "o": [
+     "天気予報を見なかったから",
+     "かさがなかったから",
+     "雨が好きだから",
+     "かさをなくしたから"
+    ]
+   },
+   {
+    "q": "雨はいつからふりはじめましたか。",
+    "e": "When did the rain start?",
+    "o": [
+     "午後から",
+     "朝から",
+     "夜から",
+     "昨日から"
+    ]
+   },
+   {
+    "q": "山田さんはどうしてかさを貸すことができましたか。",
+    "e": "Why could Yamada lend an umbrella?",
+    "o": [
+     "かさを二本持っていたから",
+     "会社にかさがたくさんあったから",
+     "雨がやんだから",
+     "車で帰ったから"
+    ]
+   },
+   {
+    "q": "明日、何をするつもりですか。",
+    "e": "What do they plan to do tomorrow?",
+    "o": [
+     "お礼にお菓子を持っていく",
+     "新しいかさを買う",
+     "会社を休む",
+     "山田さんと食事をする"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a2-tanjoubi",
+  "level": "A2",
+  "title": "友だちの誕生日",
+  "title_en": "A friend's birthday",
+  "sentences": [
+   {
+    "t": "来週の土曜日は、友だちのさくらさんの誕生日です。",
+    "e": "Next Saturday is my friend Sakura's birthday.",
+    "r": "らいしゅうの どようびは、ともだちの さくらさんの たんじょうびです。"
+   },
+   {
+    "t": "みんなでパーティーをすることにしました。",
+    "e": "We decided to have a party together.",
+    "r": "みんなで パーティーを する ことに しました。"
+   },
+   {
+    "t": "わたしはケーキを作る係です。",
+    "e": "I'm in charge of making the cake.",
+    "r": "わたしは ケーキを つくる かかりです。"
+   },
+   {
+    "t": "さくらさんはいちごが好きなので、いちごのケーキを作ろうと思っています。",
+    "e": "Sakura likes strawberries, so I'm thinking of making a strawberry cake.",
+    "r": "さくらさんは いちごが すきなので、いちごの ケーキを つくろうと おもっています。"
+   },
+   {
+    "t": "でも、ケーキを作ったことがないので、少し心配です。",
+    "e": "But I've never made a cake, so I'm a little worried.",
+    "r": "でも、ケーキを つくった ことが ないので、すこし しんぱいです。"
+   },
+   {
+    "t": "それで、今週の週末に一度練習してみるつもりです。",
+    "e": "So I plan to practise once this weekend.",
+    "r": "それで、こんしゅうの しゅうまつに いちど れんしゅうして みる つもりです。"
+   },
+   {
+    "t": "プレゼントは、みんなでお金を出して、きれいなかばんを買いました。",
+    "e": "For the present, we all chipped in and bought a nice bag.",
+    "r": "プレゼントは、みんなで おかねを だして、きれいな かばんを かいました。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "さくらさんの誕生日はいつですか。",
+    "e": "When is Sakura's birthday?",
+    "o": [
+     "来週の土曜日",
+     "今週の土曜日",
+     "来週の日曜日",
+     "明日"
+    ]
+   },
+   {
+    "q": "どんなケーキを作りますか。",
+    "e": "What kind of cake will they make?",
+    "o": [
+     "いちごのケーキ",
+     "チョコレートのケーキ",
+     "チーズケーキ",
+     "まだ決めていない"
+    ]
+   },
+   {
+    "q": "どうして心配ですか。",
+    "e": "Why are they worried?",
+    "o": [
+     "ケーキを作ったことがないから",
+     "いちごが高いから",
+     "時間がないから",
+     "さくらさんがケーキがきらいだから"
+    ]
+   },
+   {
+    "q": "プレゼントは何ですか。",
+    "e": "What is the present?",
+    "o": [
+     "かばん",
+     "ケーキ",
+     "花",
+     "本"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-a2-shumi",
+  "level": "A2",
+  "title": "新しいしゅみ",
+  "title_en": "A new hobby",
+  "sentences": [
+   {
+    "t": "去年から、父は毎朝ジョギングをしています。",
+    "e": "Since last year my father has been jogging every morning.",
+    "r": "きょねんから、ちちは まいあさ ジョギングを しています。"
+   },
+   {
+    "t": "医者に「少し運動したほうがいい」と言われたからです。",
+    "e": "That's because a doctor told him he should exercise a little.",
+    "r": "いしゃに「すこし うんどうした ほうが いい」と いわれたからです。"
+   },
+   {
+    "t": "はじめは十分走るだけでもつかれていました。",
+    "e": "At first he got tired just running for ten minutes.",
+    "r": "はじめは じゅっぷん はしるだけでも つかれていました。"
+   },
+   {
+    "t": "でも、毎日続けたので、今は一時間ぐらい走れるようになりました。",
+    "e": "But because he kept it up every day, now he can run for about an hour.",
+    "r": "でも、まいにち つづけたので、いまは いちじかん ぐらい はしれるように なりました。"
+   },
+   {
+    "t": "体重も五キロへったそうです。",
+    "e": "He says he has also lost five kilos.",
+    "r": "たいじゅうも ごキロ へった そうです。"
+   },
+   {
+    "t": "来年の春には、はじめてマラソン大会に出るつもりだと言っています。",
+    "e": "He says he plans to enter a marathon for the first time next spring.",
+    "r": "らいねんの はるには、はじめて マラソンたいかいに でる つもりだと いっています。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "お父さんはどうしてジョギングを始めましたか。",
+    "e": "Why did the father start jogging?",
+    "o": [
+     "医者に運動したほうがいいと言われたから",
+     "マラソンが好きだったから",
+     "友だちにさそわれたから",
+     "仕事でひつようだから"
+    ]
+   },
+   {
+    "q": "はじめはどうでしたか。",
+    "e": "How was it at first?",
+    "o": [
+     "十分走るだけでもつかれた",
+     "一時間走れた",
+     "とても楽しかった",
+     "足がいたくて走れなかった"
+    ]
+   },
+   {
+    "q": "今はどのくらい走れますか。",
+    "e": "How long can he run now?",
+    "o": [
+     "一時間ぐらい",
+     "十分ぐらい",
+     "三十分ぐらい",
+     "五時間ぐらい"
+    ]
+   },
+   {
+    "q": "来年の春に何をするつもりですか。",
+    "e": "What does he plan to do next spring?",
+    "o": [
+     "マラソン大会に出る",
+     "ジョギングをやめる",
+     "新しいくつを買う",
+     "医者に行く"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b1-hikkoshi",
+  "level": "B1",
+  "title": "引っ越し",
+  "title_en": "Moving house",
+  "sentences": [
+   {
+    "t": "就職をきっかけに、大阪から東京へ引っ越すことになった。",
+    "e": "Getting a job led to my moving from Osaka to Tokyo.",
+    "r": "しゅうしょくを きっかけに、おおさかから とうきょうへ ひっこす ことに なった。"
+   },
+   {
+    "t": "東京は家賃が高いと聞いていたが、実際に部屋を探してみると、想像以上だった。",
+    "e": "I had heard rent in Tokyo was expensive, but when I actually looked for a room it was beyond what I'd imagined.",
+    "r": "とうきょうは やちんが たかいと きいていたが、じっさいに へやを さがして みると、そうぞう いじょうだった。"
+   },
+   {
+    "t": "会社の近くは高すぎるので、電車で四十分ほどの町に決めた。",
+    "e": "Places near the office were too expensive, so I chose a town about forty minutes away by train.",
+    "r": "かいしゃの ちかくは たかすぎるので、でんしゃで よんじゅっぷん ほどの まちに きめた。"
+   },
+   {
+    "t": "部屋は古いが、日当たりがよく、近くに大きな公園もある。",
+    "e": "The room is old, but it gets plenty of sun and there's a big park nearby.",
+    "r": "へやは ふるいが、ひあたりが よく、ちかくに おおきな こうえんも ある。"
+   },
+   {
+    "t": "引っ越しの日、となりに住んでいるおばあさんがあいさつに来てくれた。",
+    "e": "On moving day, the elderly lady living next door came by to say hello.",
+    "r": "ひっこしの ひ、となりに すんでいる おばあさんが あいさつに きて くれた。"
+   },
+   {
+    "t": "東京の人は冷たいと思っていたので、少しおどろいた。",
+    "e": "I had thought people in Tokyo were cold, so I was a little surprised.",
+    "r": "とうきょうの ひとは つめたいと おもっていたので、すこし おどろいた。"
+   },
+   {
+    "t": "この町なら、うまくやっていけそうな気がする。",
+    "e": "I have a feeling I'll get along well in this town.",
+    "r": "この まちなら、うまく やって いけそうな きが する。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "どうして東京へ引っ越しましたか。",
+    "e": "Why did they move to Tokyo?",
+    "o": [
+     "就職したから",
+     "大学に入ったから",
+     "結婚したから",
+     "家族が東京にいるから"
+    ]
+   },
+   {
+    "q": "どうして会社の近くに住まなかったのですか。",
+    "e": "Why didn't they live near the office?",
+    "o": [
+     "家賃が高すぎたから",
+     "部屋がなかったから",
+     "公園がなかったから",
+     "うるさかったから"
+    ]
+   },
+   {
+    "q": "新しい部屋について正しいものはどれですか。",
+    "e": "Which is true about the new room?",
+    "o": [
+     "古いが、日当たりがいい",
+     "新しくて広い",
+     "駅のすぐ前にある",
+     "日当たりが悪い"
+    ]
+   },
+   {
+    "q": "筆者はどうしておどろきましたか。",
+    "e": "Why was the writer surprised?",
+    "o": [
+     "となりの人があいさつに来てくれたから",
+     "部屋が思ったより広かったから",
+     "家賃が安かったから",
+     "電車が速かったから"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b1-konbini",
+  "level": "B1",
+  "title": "コンビニの役割",
+  "title_en": "The role of convenience stores",
+  "sentences": [
+   {
+    "t": "日本には五万をこえるコンビニがあると言われている。",
+    "e": "It is said that there are more than fifty thousand convenience stores in Japan.",
+    "r": "にほんには ごまんを こえる コンビニが あると いわれている。"
+   },
+   {
+    "t": "コンビニでは、食べ物や飲み物を買うだけでなく、荷物を送ったり、料金を払ったりすることもできる。",
+    "e": "At convenience stores you can not only buy food and drinks but also send parcels and pay bills.",
+    "r": "コンビニでは、たべものや のみものを かうだけでなく、にもつを おくったり、りょうきんを はらったり する ことも できる。"
+   },
+   {
+    "t": "多くの店は二十四時間開いているので、夜おそく働く人にとっては特に便利だ。",
+    "e": "Many stores are open twenty-four hours, so they are especially convenient for people who work late at night.",
+    "r": "おおくの みせは にじゅうよじかん あいているので、よる おそく はたらく ひとに とっては とくに べんりだ。"
+   },
+   {
+    "t": "また、大きな地震などの災害のときには、水や食料を届ける場所としての役割も期待されている。",
+    "e": "Also, in disasters such as big earthquakes, they are expected to serve as places that supply water and food.",
+    "r": "また、おおきな じしんなどの さいがいの ときには、みずや しょくりょうを とどける ばしょ としての やくわりも きたいされている。"
+   },
+   {
+    "t": "一方で、最近は働く人が足りず、夜の営業をやめる店も出てきた。",
+    "e": "On the other hand, recently there aren't enough workers, and some stores have stopped opening at night.",
+    "r": "いっぽうで、さいきんは はたらく ひとが たりず、よるの えいぎょうを やめる みせも でてきた。"
+   },
+   {
+    "t": "便利さと働く人の生活のバランスをどう取るかが、これからの課題だろう。",
+    "e": "How to balance convenience with workers' lives will probably be the challenge from now on.",
+    "r": "べんりさと はたらく ひとの せいかつの バランスを どう とるかが、これからの かだいだろう。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "コンビニでできることとして、本文にないものはどれですか。",
+    "e": "Which is NOT mentioned as something you can do at a convenience store?",
+    "o": [
+     "銀行の口座を作る",
+     "荷物を送る",
+     "料金を払う",
+     "飲み物を買う"
+    ]
+   },
+   {
+    "q": "だれにとって特に便利ですか。",
+    "e": "Who is it especially convenient for?",
+    "o": [
+     "夜おそく働く人",
+     "子どもがいる人",
+     "外国人の観光客",
+     "お年寄り"
+    ]
+   },
+   {
+    "q": "災害のとき、コンビニにはどんな役割が期待されていますか。",
+    "e": "What role are convenience stores expected to play in disasters?",
+    "o": [
+     "水や食料を届ける",
+     "けが人を治療する",
+     "情報をテレビで流す",
+     "避難する人をとめる"
+    ]
+   },
+   {
+    "q": "夜の営業をやめる店が出てきたのはなぜですか。",
+    "e": "Why have some stores stopped opening at night?",
+    "o": [
+     "働く人が足りないから",
+     "客がいないから",
+     "法律が変わったから",
+     "電気代が高いから"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b1-hanami",
+  "level": "B1",
+  "title": "お花見",
+  "title_en": "Cherry blossom viewing",
+  "sentences": [
+   {
+    "t": "毎年三月の終わりから四月の初めごろ、日本各地で桜がさく。",
+    "e": "Every year from the end of March to around the beginning of April, cherry trees bloom all over Japan.",
+    "r": "まいとし さんがつの おわりから しがつの はじめごろ、にほん かくちで さくらが さく。"
+   },
+   {
+    "t": "この時期になると、多くの人が公園に集まって、桜の下で食べたり飲んだりする。",
+    "e": "At this time of year many people gather in parks and eat and drink under the cherry trees.",
+    "r": "この じきに なると、おおくの ひとが こうえんに あつまって、さくらの したで たべたり のんだり する。"
+   },
+   {
+    "t": "これが「お花見」だ。",
+    "e": "This is \"ohanami\".",
+    "r": "これが「おはなみ」だ。"
+   },
+   {
+    "t": "会社では、新入社員が朝早くから場所を取りに行くこともある。",
+    "e": "At some companies, new employees even go early in the morning to save a spot.",
+    "r": "かいしゃでは、しんにゅうしゃいんが あさ はやくから ばしょを とりに いく ことも ある。"
+   },
+   {
+    "t": "桜の花はさいてから一週間ほどで散ってしまう。",
+    "e": "Cherry blossoms fall about a week after they bloom.",
+    "r": "さくらの はなは さいてから いっしゅうかん ほどで ちって しまう。"
+   },
+   {
+    "t": "その短さが、昔から日本人の心を引きつけてきたのかもしれない。",
+    "e": "Perhaps it is that brevity that has drawn Japanese people's hearts since long ago.",
+    "r": "その みじかさが、むかしから にほんじんの こころを ひきつけて きたのかも しれない。"
+   },
+   {
+    "t": "最近では、ごみを持ち帰らない人が増えて、問題になっている公園もある。",
+    "e": "Recently, in some parks the number of people who don't take their rubbish home has grown and become a problem.",
+    "r": "さいきんでは、ごみを もちかえらない ひとが ふえて、もんだいに なっている こうえんも ある。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "桜がさくのはいつごろですか。",
+    "e": "Around when do the cherry trees bloom?",
+    "o": [
+     "三月の終わりから四月の初め",
+     "二月の初め",
+     "五月の終わり",
+     "九月ごろ"
+    ]
+   },
+   {
+    "q": "新入社員が朝早く行くのは何のためですか。",
+    "e": "Why do new employees go early in the morning?",
+    "o": [
+     "お花見の場所を取るため",
+     "桜の写真をとるため",
+     "ごみを拾うため",
+     "仕事をするため"
+    ]
+   },
+   {
+    "q": "桜の花はどのくらいで散りますか。",
+    "e": "How long until the blossoms fall?",
+    "o": [
+     "一週間ほど",
+     "一日",
+     "一か月ほど",
+     "三か月"
+    ]
+   },
+   {
+    "q": "最近の問題は何ですか。",
+    "e": "What is the recent problem?",
+    "o": [
+     "ごみを持ち帰らない人が増えたこと",
+     "桜が少なくなったこと",
+     "公園が閉まったこと",
+     "雨が多いこと"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b1-toshokan",
+  "level": "B1",
+  "title": "町の図書館",
+  "title_en": "The town library",
+  "sentences": [
+   {
+    "t": "わたしの町の図書館は、去年新しく建て直された。",
+    "e": "The library in my town was rebuilt last year.",
+    "r": "わたしの まちの としょかんは、きょねん あたらしく たてなおされた。"
+   },
+   {
+    "t": "前の図書館は暗くて静かすぎたので、あまり若い人が来なかった。",
+    "e": "The old library was dark and too quiet, so not many young people came.",
+    "r": "まえの としょかんは くらくて しずかすぎたので、あまり わかい ひとが こなかった。"
+   },
+   {
+    "t": "新しい図書館にはカフェがあり、飲み物を飲みながら本を読むことができる。",
+    "e": "The new library has a café, and you can read books while having a drink.",
+    "r": "あたらしい としょかんには カフェが あり、のみものを のみながら ほんを よむ ことが できる。"
+   },
+   {
+    "t": "また、話してもいい部屋もあるので、学生がグループで勉強するのに使っている。",
+    "e": "There are also rooms where you can talk, so students use them for studying in groups.",
+    "r": "また、はなしても いい へやも あるので、がくせいが グループで べんきょうするのに つかっている。"
+   },
+   {
+    "t": "その結果、利用者は前の二倍以上になったそうだ。",
+    "e": "As a result, the number of users apparently more than doubled.",
+    "r": "その けっか、りようしゃは まえの にばい いじょうに なった そうだ。"
+   },
+   {
+    "t": "ただ、静かに本を読みたいお年寄りの中には、前のほうがよかったと言う人もいる。",
+    "e": "However, some elderly people who want to read quietly say the old one was better.",
+    "r": "ただ、しずかに ほんを よみたい おとしよりの なかには、まえの ほうが よかったと いう ひとも いる。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "前の図書館に若い人があまり来なかった理由は何ですか。",
+    "e": "Why didn't many young people come to the old library?",
+    "o": [
+     "暗くて静かすぎたから",
+     "本が少なかったから",
+     "駅から遠かったから",
+     "お金がかかったから"
+    ]
+   },
+   {
+    "q": "新しい図書館でできることはどれですか。",
+    "e": "Which can you do at the new library?",
+    "o": [
+     "飲み物を飲みながら本を読む",
+     "本を買う",
+     "映画を作る",
+     "料理を習う"
+    ]
+   },
+   {
+    "q": "利用者はどうなりましたか。",
+    "e": "What happened to the number of users?",
+    "o": [
+     "前の二倍以上になった",
+     "半分になった",
+     "変わらなかった",
+     "少しへった"
+    ]
+   },
+   {
+    "q": "前のほうがよかったと言うのはどんな人ですか。",
+    "e": "Who says the old one was better?",
+    "o": [
+     "静かに本を読みたいお年寄り",
+     "グループで勉強する学生",
+     "カフェの店員",
+     "子どもたち"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b1-zaitaku",
+  "level": "B1",
+  "title": "在宅勤務",
+  "title_en": "Working from home",
+  "sentences": [
+   {
+    "t": "数年前から、家で仕事をする「在宅勤務」をする人が増えている。",
+    "e": "For the past few years, the number of people working from home has been growing.",
+    "r": "すうねん まえから、いえで しごとを する「ざいたくきんむ」を する ひとが ふえている。"
+   },
+   {
+    "t": "通勤の時間がなくなったので、その分家族と過ごす時間が増えたという人は多い。",
+    "e": "Many people say that since their commute disappeared, they spend that much more time with family.",
+    "r": "つうきんの じかんが なくなったので、その ぶん かぞくと すごす じかんが ふえたと いう ひとは おおい。"
+   },
+   {
+    "t": "一方で、仕事とプライベートの区別がつきにくくなったという声もある。",
+    "e": "On the other hand, some say it has become harder to separate work from private life.",
+    "r": "いっぽうで、しごとと プライベートの くべつが つきにくく なったと いう こえも ある。"
+   },
+   {
+    "t": "また、同僚と直接話す機会が減ったため、さびしさを感じる人もいるようだ。",
+    "e": "Also, because chances to talk directly with colleagues have decreased, some people seem to feel lonely.",
+    "r": "また、どうりょうと ちょくせつ はなす きかいが へった ため、さびしさを かんじる ひとも いるようだ。"
+   },
+   {
+    "t": "そこで、週に二日だけ会社に行くなど、両方を組み合わせる会社が増えてきた。",
+    "e": "So more companies have started combining the two, for example by having people go to the office only two days a week.",
+    "r": "そこで、しゅうに ふつかだけ かいしゃに いく など、りょうほうを くみあわせる かいしゃが ふえてきた。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "在宅勤務のよい点として本文にあるものはどれですか。",
+    "e": "Which advantage of working from home is in the text?",
+    "o": [
+     "家族と過ごす時間が増えた",
+     "給料が上がった",
+     "仕事が減った",
+     "新しい友だちができた"
+    ]
+   },
+   {
+    "q": "在宅勤務の問題点はどれですか。",
+    "e": "Which is a problem with working from home?",
+    "o": [
+     "仕事とプライベートの区別がつきにくい",
+     "電車がこむ",
+     "昼ごはんが高い",
+     "会社が遠い"
+    ]
+   },
+   {
+    "q": "さびしさを感じるのはなぜですか。",
+    "e": "Why do some feel lonely?",
+    "o": [
+     "同僚と直接話す機会が減ったから",
+     "家族が家にいないから",
+     "友だちが引っ越したから",
+     "仕事が多すぎるから"
+    ]
+   },
+   {
+    "q": "最近増えてきた会社はどんな会社ですか。",
+    "e": "What kind of companies have been increasing?",
+    "o": [
+     "在宅と出社を組み合わせる会社",
+     "毎日出社させる会社",
+     "在宅勤務だけの会社",
+     "週休三日の会社"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b2-akiya",
+  "level": "B2",
+  "title": "空き家問題",
+  "title_en": "The vacant house problem",
+  "sentences": [
+   {
+    "t": "日本では今、誰も住んでいない「空き家」が全国的に増え続けている。",
+    "e": "In Japan today, \"akiya\", houses where nobody lives, keep increasing nationwide.",
+    "r": "にほんでは いま、だれも すんでいない「あきや」が ぜんこくてきに ふえつづけている。"
+   },
+   {
+    "t": "その背景には、人口の減少と高齢化に加え、親の家を相続した子どもが都会に住んでいて、管理できないという事情がある。",
+    "e": "Behind this are population decline and ageing, plus the situation where children who inherit their parents' house live in the city and can't look after it.",
+    "r": "その はいけいには、じんこうの げんしょうと こうれいかに くわえ、おやの いえを そうぞくした こどもが とかいに すんでいて、かんり できないと いう じじょうが ある。"
+   },
+   {
+    "t": "長い間放置された家は傷みやすく、倒壊や放火の危険があるため、近所の住民にとっても不安の種となっている。",
+    "e": "Houses left abandoned for a long time deteriorate easily and pose risks of collapse or arson, so they are also a source of worry for neighbours.",
+    "r": "ながい あいだ ほうちされた いえは いたみやすく、とうかいや ほうかの きけんが ある ため、きんじょの じゅうみんに とっても ふあんの たねと なっている。"
+   },
+   {
+    "t": "こうした中、空き家を安く借りて改装し、カフェや宿泊施設として活用する若者も現れている。",
+    "e": "Amid this, some young people have started renting vacant houses cheaply, renovating them and using them as cafés or guesthouses.",
+    "r": "こうした なか、あきやを やすく かりて かいそうし、カフェや しゅくはく しせつ として かつようする わかものも あらわれている。"
+   },
+   {
+    "t": "自治体の中には、移住者に改装費用を補助するところもある。",
+    "e": "Some local governments even subsidise renovation costs for people who move in.",
+    "r": "じちたいの なかには、いじゅうしゃに かいそう ひようを ほじょする ところも ある。"
+   },
+   {
+    "t": "とはいえ、空き家の数に比べれば、こうした取り組みはまだ一部にとどまっているのが現状だ。",
+    "e": "That said, compared with the number of vacant houses, such efforts are still limited to a small part.",
+    "r": "とは いえ、あきやの かずに くらべれば、こうした とりくみは まだ いちぶに とどまっているのが げんじょうだ。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "空き家が増えている理由として本文にないものはどれですか。",
+    "e": "Which is NOT given as a reason vacant houses are increasing?",
+    "o": [
+     "家を建てる費用が下がったこと",
+     "人口の減少",
+     "高齢化",
+     "相続した子どもが都会に住んでいること"
+    ]
+   },
+   {
+    "q": "放置された空き家はなぜ近所の不安の種になるのですか。",
+    "e": "Why are abandoned houses a worry for neighbours?",
+    "o": [
+     "倒壊や放火の危険があるから",
+     "家賃が上がるから",
+     "観光客が増えるから",
+     "うるさいから"
+    ]
+   },
+   {
+    "q": "若者たちは空き家をどう活用していますか。",
+    "e": "How are young people using vacant houses?",
+    "o": [
+     "改装してカフェや宿泊施設にしている",
+     "取り壊して駐車場にしている",
+     "高く売っている",
+     "倉庫として使っている"
+    ]
+   },
+   {
+    "q": "筆者は現状をどう見ていますか。",
+    "e": "How does the writer view the current situation?",
+    "o": [
+     "取り組みはまだ一部にとどまっている",
+     "問題はほぼ解決した",
+     "空き家は減り始めている",
+     "自治体は何もしていない"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b2-washoku",
+  "level": "B2",
+  "title": "和食と世界",
+  "title_en": "Washoku and the world",
+  "sentences": [
+   {
+    "t": "二〇一三年、「和食」がユネスコの無形文化遺産に登録された。",
+    "e": "In 2013, \"washoku\" was registered as UNESCO Intangible Cultural Heritage.",
+    "r": "にせんじゅうさんねん、「わしょく」が ユネスコの むけい ぶんか いさんに とうろくされた。"
+   },
+   {
+    "t": "ここで評価されたのは、すしや天ぷらといった個々の料理ではなく、季節を大切にし、自然を尊重する食の習慣そのものである。",
+    "e": "What was recognised here was not individual dishes like sushi or tempura, but the food customs themselves, which value the seasons and respect nature.",
+    "r": "ここで ひょうかされたのは、すしや てんぷらと いった ここの りょうりでは なく、きせつを たいせつに し、しぜんを そんちょうする しょくの しゅうかん そのもの である。"
+   },
+   {
+    "t": "たとえば正月のおせち料理には、家族の健康や長寿を願う意味が込められている。",
+    "e": "For example, New Year's osechi dishes carry wishes for the family's health and long life.",
+    "r": "たとえば しょうがつの おせちりょうりには、かぞくの けんこうや ちょうじゅを ねがう いみが こめられている。"
+   },
+   {
+    "t": "皮肉なことに、海外で和食の人気が高まる一方、日本国内では家庭で和食を作る機会が減っていると言われる。",
+    "e": "Ironically, while washoku is growing in popularity abroad, it is said that in Japan people are cooking it at home less often.",
+    "r": "ひにくな ことに、かいがいで わしょくの にんきが たかまる いっぽう、にほん こくないでは かていで わしょくを つくる きかいが へっていると いわれる。"
+   },
+   {
+    "t": "忙しい生活の中で、だしを取るような手間のかかる料理は敬遠されがちだからだ。",
+    "e": "That's because in busy lives, time-consuming cooking, like making dashi stock, tends to be avoided.",
+    "r": "いそがしい せいかつの なかで、だしを とるような てまの かかる りょうりは けいえん されがち だからだ。"
+   },
+   {
+    "t": "登録をきっかけに、学校給食などを通じて子どもたちに食文化を伝えようという動きも広がっている。",
+    "e": "Prompted by the registration, efforts to pass food culture on to children through things like school lunches are also spreading.",
+    "r": "とうろくを きっかけに、がっこう きゅうしょく などを つうじて こどもたちに しょくぶんかを つたえようと いう うごきも ひろがっている。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "ユネスコに評価されたのは何ですか。",
+    "e": "What was recognised by UNESCO?",
+    "o": [
+     "季節や自然を大切にする食の習慣",
+     "すしや天ぷらの作り方",
+     "日本の高級レストラン",
+     "日本の米の品質"
+    ]
+   },
+   {
+    "q": "おせち料理にはどんな意味が込められていますか。",
+    "e": "What meaning do osechi dishes carry?",
+    "o": [
+     "家族の健康や長寿を願う意味",
+     "豊かな収穫への感謝",
+     "新しい仕事の成功",
+     "旅の安全"
+    ]
+   },
+   {
+    "q": "「皮肉なことに」とあるが、何が皮肉なのですか。",
+    "e": "The text says \"ironically\". What is ironic?",
+    "o": [
+     "海外で人気が高まる一方、国内の家庭では作られなくなっていること",
+     "和食が高くなったこと",
+     "外国人が和食を作れないこと",
+     "登録に時間がかかったこと"
+    ]
+   },
+   {
+    "q": "最近広がっている動きは何ですか。",
+    "e": "What movement is spreading recently?",
+    "o": [
+     "給食などで子どもに食文化を伝えること",
+     "和食のレストランを減らすこと",
+     "だしを使わない料理を広めること",
+     "外国の料理を禁止すること"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b2-sns",
+  "level": "B2",
+  "title": "SNSと人間関係",
+  "title_en": "Social media and relationships",
+  "sentences": [
+   {
+    "t": "SNSの普及によって、遠く離れた友人とも気軽につながれるようになった。",
+    "e": "With the spread of social media, it has become easy to stay connected even with friends far away.",
+    "r": "エスエヌエスの ふきゅうに よって、とおく はなれた ゆうじんとも きがるに つながれるように なった。"
+   },
+   {
+    "t": "しかしその一方で、SNS上の人間関係に疲れを感じる若者も少なくない。",
+    "e": "On the other hand, quite a few young people feel worn out by relationships on social media.",
+    "r": "しかし その いっぽうで、エスエヌエス じょうの にんげん かんけいに つかれを かんじる わかものも すくなく ない。"
+   },
+   {
+    "t": "メッセージを読んだのにすぐ返信しないと、相手を怒らせてしまうのではないかと気にしてしまうのだ。",
+    "e": "They worry that if they read a message and don't reply right away, they might make the other person angry.",
+    "r": "メッセージを よんだのに すぐ へんしん しないと、あいてを おこらせて しまうのでは ないかと きに して しまうのだ。"
+   },
+   {
+    "t": "また、他人の楽しそうな投稿を見て、自分の生活と比べて落ち込むという声もよく聞かれる。",
+    "e": "People also often say they feel down after seeing others' happy-looking posts and comparing them with their own life.",
+    "r": "また、たにんの たのしそうな とうこうを みて、じぶんの せいかつと くらべて おちこむと いう こえも よく きかれる。"
+   },
+   {
+    "t": "専門家は、投稿は相手の生活のごく一部を切り取ったものにすぎないと意識することが大切だと指摘する。",
+    "e": "Experts point out that it is important to be aware that posts are merely a small slice of someone's life.",
+    "r": "せんもんかは、とうこうは あいての せいかつの ごく いちぶを きりとった ものに すぎないと いしき する ことが たいせつだと してき する。"
+   },
+   {
+    "t": "通知を切ったり、使う時間を決めたりして、SNSと距離を置く人も増えている。",
+    "e": "More people are also keeping their distance from social media by turning off notifications or setting time limits.",
+    "r": "つうちを きったり、つかう じかんを きめたり して、エスエヌエスと きょりを おく ひとも ふえている。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "SNSのよい点として本文にあるものはどれですか。",
+    "e": "Which benefit of social media is in the text?",
+    "o": [
+     "遠くの友人とも気軽につながれる",
+     "勉強の成績が上がる",
+     "お金がかからない",
+     "新しい仕事が見つかる"
+    ]
+   },
+   {
+    "q": "若者が気にしてしまうことは何ですか。",
+    "e": "What do young people worry about?",
+    "o": [
+     "すぐ返信しないと相手を怒らせるかもしれないこと",
+     "写真がきれいにとれないこと",
+     "フォロワーが多すぎること",
+     "スマホの料金"
+    ]
+   },
+   {
+    "q": "専門家は何が大切だと言っていますか。",
+    "e": "What do experts say is important?",
+    "o": [
+     "投稿は生活のごく一部にすぎないと意識すること",
+     "毎日投稿すること",
+     "SNSを完全にやめること",
+     "友人を増やすこと"
+    ]
+   },
+   {
+    "q": "SNSと距離を置く方法として挙げられているのはどれですか。",
+    "e": "Which is given as a way to keep distance from social media?",
+    "o": [
+     "通知を切る",
+     "スマホを売る",
+     "アカウントを増やす",
+     "夜だけ使う"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b2-hatarakikata",
+  "level": "B2",
+  "title": "働き方の変化",
+  "title_en": "Changing ways of working",
+  "sentences": [
+   {
+    "t": "かつて日本では、一つの会社に定年まで勤めることが当たり前とされていた。",
+    "e": "In the past in Japan, working at one company until retirement was considered the norm.",
+    "r": "かつて にほんでは、ひとつの かいしゃに ていねんまで つとめる ことが あたりまえと されていた。"
+   },
+   {
+    "t": "長時間働くことは会社への忠誠心の表れとみなされ、残業を断るのは難しかった。",
+    "e": "Working long hours was seen as a sign of loyalty to the company, and it was hard to refuse overtime.",
+    "r": "ちょうじかん はたらく ことは かいしゃへの ちゅうせいしんの あらわれと みなされ、ざんぎょうを ことわるのは むずかしかった。"
+   },
+   {
+    "t": "しかし、過労による健康被害が社会問題となったことを受け、国は残業時間に上限を設けた。",
+    "e": "However, after health damage from overwork became a social issue, the government set an upper limit on overtime hours.",
+    "r": "しかし、かろうに よる けんこう ひがいが しゃかい もんだいと なった ことを うけ、くには ざんぎょう じかんに じょうげんを もうけた。"
+   },
+   {
+    "t": "また、若い世代を中心に、給料よりも自由な時間を重視する人が増えている。",
+    "e": "Also, mainly among the younger generation, more people value free time over salary.",
+    "r": "また、わかい せだいを ちゅうしんに、きゅうりょう よりも じゆうな じかんを じゅうし する ひとが ふえている。"
+   },
+   {
+    "t": "転職や副業も以前ほど珍しいものではなくなった。",
+    "e": "Changing jobs and having side jobs are no longer as unusual as before.",
+    "r": "てんしょくや ふくぎょうも いぜん ほど めずらしい もの では なく なった。"
+   },
+   {
+    "t": "ただし、制度が変わっても職場の雰囲気がすぐに変わるとは限らず、実際には休みを取りにくいと感じる人も多い。",
+    "e": "However, even if the system changes, workplace atmosphere doesn't necessarily change right away, and in reality many people still feel it's hard to take time off.",
+    "r": "ただし、せいどが かわっても しょくばの ふんいきが すぐに かわるとは かぎらず、じっさいには やすみを とりにくいと かんじる ひとも おおい。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "かつて当たり前とされていたことは何ですか。",
+    "e": "What used to be considered the norm?",
+    "o": [
+     "一つの会社に定年まで勤めること",
+     "何度も転職すること",
+     "副業をすること",
+     "家で仕事をすること"
+    ]
+   },
+   {
+    "q": "国が残業時間に上限を設けたきっかけは何ですか。",
+    "e": "What prompted the government to cap overtime?",
+    "o": [
+     "過労による健康被害が社会問題になったこと",
+     "会社の利益が減ったこと",
+     "若者が増えたこと",
+     "外国から批判されたこと"
+    ]
+   },
+   {
+    "q": "若い世代の特徴として本文にあるものはどれですか。",
+    "e": "Which characteristic of the younger generation is in the text?",
+    "o": [
+     "給料よりも自由な時間を重視する",
+     "残業を好む",
+     "一つの会社にずっといたい",
+     "副業を嫌う"
+    ]
+   },
+   {
+    "q": "筆者が最後に指摘していることは何ですか。",
+    "e": "What does the writer point out at the end?",
+    "o": [
+     "制度が変わっても職場の雰囲気はすぐには変わらない",
+     "問題はすべて解決した",
+     "残業はなくなった",
+     "休みは取りやすくなった"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-b2-chihou",
+  "level": "B2",
+  "title": "地方へ移住する若者",
+  "title_en": "Young people moving to the countryside",
+  "sentences": [
+   {
+    "t": "近年、都会での生活に区切りをつけ、地方へ移住する若者が注目を集めている。",
+    "e": "In recent years, young people who leave city life behind and move to the countryside have been drawing attention.",
+    "r": "きんねん、とかいでの せいかつに くぎりを つけ、ちほうへ いじゅう する わかものが ちゅうもくを あつめている。"
+   },
+   {
+    "t": "インターネットさえあればどこでも働ける職種が増えたことが、その流れを後押ししている。",
+    "e": "The growth in jobs you can do anywhere as long as you have internet is driving this trend.",
+    "r": "インターネット さえ あれば どこでも はたらける しょくしゅが ふえた ことが、その ながれを あとおし している。"
+   },
+   {
+    "t": "移住者の多くは、豊かな自然や広い住まい、そして地域の人とのつながりを魅力として挙げる。",
+    "e": "Many who move cite rich nature, spacious homes and connections with local people as the appeal.",
+    "r": "いじゅうしゃの おおくは、ゆたかな しぜんや ひろい すまい、そして ちいきの ひととの つながりを みりょく として あげる。"
+   },
+   {
+    "t": "しかし、すべてが理想どおりにいくわけではない。",
+    "e": "But not everything goes as ideally planned.",
+    "r": "しかし、すべてが りそう どおりに いく わけ では ない。"
+   },
+   {
+    "t": "車がなければ買い物にも行けない地域が多く、病院が遠いことに不安を覚える人もいる。",
+    "e": "In many areas you can't even go shopping without a car, and some feel uneasy that hospitals are far away.",
+    "r": "くるまが なければ かいものにも いけない ちいきが おおく、びょういんが とおい ことに ふあんを おぼえる ひとも いる。"
+   },
+   {
+    "t": "また、地域の行事への参加を当然のように求められ、戸惑うケースも少なくないという。",
+    "e": "It is also said that there are quite a few cases where people are puzzled at being expected, as a matter of course, to take part in local events.",
+    "r": "また、ちいきの ぎょうじへの さんかを とうぜんの ように もとめられ、とまどう ケースも すくなく ないと いう。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "移住の流れを後押ししているものは何ですか。",
+    "e": "What is driving the move to the countryside?",
+    "o": [
+     "どこでも働ける職種が増えたこと",
+     "地方の給料が上がったこと",
+     "都会の家賃が下がったこと",
+     "新しい鉄道ができたこと"
+    ]
+   },
+   {
+    "q": "移住者が挙げる魅力として本文にないものはどれですか。",
+    "e": "Which is NOT an appeal cited by those who move?",
+    "o": [
+     "便利な交通",
+     "豊かな自然",
+     "広い住まい",
+     "地域の人とのつながり"
+    ]
+   },
+   {
+    "q": "移住者が感じる不安の一つは何ですか。",
+    "e": "What is one worry people who move feel?",
+    "o": [
+     "病院が遠いこと",
+     "物価が高いこと",
+     "仕事が多すぎること",
+     "人が多すぎること"
+    ]
+   },
+   {
+    "q": "移住者が戸惑うのはどんなときですか。",
+    "e": "When are people who move puzzled?",
+    "o": [
+     "地域の行事への参加を当然のように求められるとき",
+     "インターネットが使えないとき",
+     "家が広すぎるとき",
+     "自然が少ないとき"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-c1-ma",
+  "level": "C1",
+  "title": "「間」の文化",
+  "title_en": "The culture of \"ma\"",
+  "sentences": [
+   {
+    "t": "日本語の「間」という言葉は、単に物と物とのあいだの空間を指すだけではない。",
+    "e": "The Japanese word \"ma\" does not simply refer to the space between things.",
+    "r": "にほんごの「ま」と いう ことばは、たんに ものと ものとの あいだの くうかんを さす だけ では ない。"
+   },
+   {
+    "t": "会話における沈黙や、音楽の音と音のあいだの静けさもまた「間」と呼ばれ、そこにこそ意味が宿ると考えられてきた。",
+    "e": "Silence in conversation and the stillness between notes in music are also called \"ma\", and it has long been thought that meaning resides precisely there.",
+    "r": "かいわに おける ちんもくや、おんがくの おとと おとの あいだの しずけさも また「ま」と よばれ、そこにこそ いみが やどると かんがえられて きた。"
+   },
+   {
+    "t": "たとえば落語では、話の内容そのものよりも、間の取り方ひとつで客席の笑いが大きく左右されるという。",
+    "e": "In rakugo, for example, it is said that the audience's laughter depends far more on the timing of pauses than on the content of the story itself.",
+    "r": "たとえば らくごでは、はなしの ないよう そのもの よりも、まの とりかた ひとつで きゃくせきの わらいが おおきく さゆう されると いう。"
+   },
+   {
+    "t": "「間が悪い」「間抜け」といった表現が否定的な意味で使われるのも、適切な間を感じ取る力がそれだけ重んじられてきたことの裏返しであろう。",
+    "e": "That expressions like \"ma ga warui\" (bad timing) and \"manuke\" (fool) are used negatively is probably the flip side of how highly the ability to sense the right \"ma\" has been valued.",
+    "r": "「まが わるい」「まぬけ」と いった ひょうげんが ひていてきな いみで つかわれるのも、てきせつな まを かんじとる ちからが それだけ おもんじられて きた ことの うらがえし で あろう。"
+   },
+   {
+    "t": "情報が絶え間なく流れ込む現代においては、沈黙は気まずいものとして埋められがちだ。",
+    "e": "In modern times, with information flowing in without pause, silence tends to be filled as something awkward.",
+    "r": "じょうほうが たえまなく ながれこむ げんだいに おいては、ちんもくは きまずい もの として うめられがちだ。"
+   },
+   {
+    "t": "だが、あえて何もない時間を残すことで初めて見えてくるものもあるのではないか。",
+    "e": "Yet might there not be things that only become visible by deliberately leaving time empty?",
+    "r": "だが、あえて なにも ない じかんを のこす ことで はじめて みえて くる ものも あるのでは ないか。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "本文によると「間」とは何ですか。",
+    "e": "According to the text, what is \"ma\"?",
+    "o": [
+     "物の間の空間だけでなく、沈黙や静けさも含むもの",
+     "部屋の大きさを表す単位",
+     "音楽の速さのこと",
+     "会話の内容のこと"
+    ]
+   },
+   {
+    "q": "落語で客席の笑いを大きく左右するものは何ですか。",
+    "e": "In rakugo, what largely determines the audience's laughter?",
+    "o": [
+     "間の取り方",
+     "話の内容",
+     "着物の色",
+     "客席の広さ"
+    ]
+   },
+   {
+    "q": "「間抜け」が否定的に使われることから、筆者は何を読み取っていますか。",
+    "e": "What does the writer infer from \"manuke\" being used negatively?",
+    "o": [
+     "適切な間を感じ取る力が重んじられてきたこと",
+     "日本人は沈黙が嫌いなこと",
+     "言葉の意味が変わったこと",
+     "落語が人気を失ったこと"
+    ]
+   },
+   {
+    "q": "筆者が最後に問いかけていることは何ですか。",
+    "e": "What does the writer ask at the end?",
+    "o": [
+     "何もない時間を残すことで見えるものがあるのではないか",
+     "沈黙はすべて埋めるべきではないか",
+     "情報をもっと増やすべきではないか",
+     "落語を学校で教えるべきではないか"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-c1-benri",
+  "level": "C1",
+  "title": "便利さの代償",
+  "title_en": "The price of convenience",
+  "sentences": [
+   {
+    "t": "ボタン一つで翌日には商品が届き、地図アプリが目的地まで最短の道を示してくれる。",
+    "e": "Press a button and the goods arrive the next day; a map app shows you the shortest route to your destination.",
+    "r": "ボタン ひとつで よくじつには しょうひんが とどき、ちず アプリが もくてきちまで さいたんの みちを しめして くれる。"
+   },
+   {
+    "t": "私たちの生活はかつてないほど便利になった。",
+    "e": "Our lives have become more convenient than ever before.",
+    "r": "わたしたちの せいかつは かつて ない ほど べんりに なった。"
+   },
+   {
+    "t": "しかし、その便利さと引き換えに、何かを手放してはいないだろうか。",
+    "e": "But in exchange for that convenience, might we not be giving something up?",
+    "r": "しかし、その べんりさと ひきかえに、なにかを てばなして は いない だろうか。"
+   },
+   {
+    "t": "道に迷いながら偶然見つけた小さな店や、店主との何気ない会話は、効率を最優先する仕組みの中では生まれにくい。",
+    "e": "The small shop you happen upon while lost, or a casual chat with its owner, rarely arise within systems that put efficiency first.",
+    "r": "みちに まよいながら ぐうぜん みつけた ちいさな みせや、てんしゅとの なにげない かいわは、こうりつを さいゆうせん する しくみの なかでは うまれにくい。"
+   },
+   {
+    "t": "さらに、翌日配達を支えているのは、深夜まで働く物流の現場であることも忘れてはならない。",
+    "e": "We also must not forget that what supports next-day delivery is logistics workers labouring late into the night.",
+    "r": "さらに、よくじつ はいたつを ささえているのは、しんやまで はたらく ぶつりゅうの げんば で ある ことも わすれては ならない。"
+   },
+   {
+    "t": "便利さを否定する必要はないが、その裏側に目を向け、ときには不便を選ぶ余裕を持ちたいものである。",
+    "e": "There is no need to reject convenience, but we should look at what lies behind it and leave ourselves room to sometimes choose inconvenience.",
+    "r": "べんりさを ひてい する ひつようは ないが、その うらがわに めを むけ、ときには ふべんを えらぶ よゆうを もちたい もの で ある。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "筆者が問題にしているのは何ですか。",
+    "e": "What issue does the writer raise?",
+    "o": [
+     "便利さと引き換えに何かを手放していないか",
+     "アプリの使い方が難しいこと",
+     "商品の値段が高いこと",
+     "道が分かりにくいこと"
+    ]
+   },
+   {
+    "q": "効率を最優先する仕組みの中で生まれにくいものは何ですか。",
+    "e": "What rarely arises in systems that put efficiency first?",
+    "o": [
+     "偶然の発見や何気ない会話",
+     "新しい商品",
+     "速い配達",
+     "正確な地図"
+    ]
+   },
+   {
+    "q": "翌日配達を支えているものとして筆者が挙げているのは何ですか。",
+    "e": "What does the writer say supports next-day delivery?",
+    "o": [
+     "深夜まで働く物流の現場",
+     "最新のロボット",
+     "安い燃料",
+     "地図アプリ"
+    ]
+   },
+   {
+    "q": "筆者の結論に最も近いものはどれですか。",
+    "e": "Which is closest to the writer's conclusion?",
+    "o": [
+     "便利さの裏側に目を向け、ときには不便を選ぶ余裕を持つべきだ",
+     "便利なものはすべて捨てるべきだ",
+     "もっと便利な社会を目指すべきだ",
+     "地図アプリを使うべきではない"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-c1-honyaku",
+  "level": "C1",
+  "title": "翻訳という営み",
+  "title_en": "The work of translation",
+  "sentences": [
+   {
+    "t": "翻訳とは、ある言語の言葉を別の言語の言葉に置き換える作業だと考えられがちである。",
+    "e": "Translation tends to be thought of as the task of replacing words in one language with words in another.",
+    "r": "ほんやくとは、ある げんごの ことばを べつの げんごの ことばに おきかえる さぎょう だと かんがえられがち で ある。"
+   },
+   {
+    "t": "だが実際には、一対一で対応する言葉が存在しないことのほうがむしろ多い。",
+    "e": "In reality, however, it is actually more common for no one-to-one equivalent to exist.",
+    "r": "だが じっさいには、いったいいちで たいおう する ことばが そんざい しない ことの ほうが むしろ おおい。"
+   },
+   {
+    "t": "たとえば日本語の「よろしくお願いします」は、場面によって意味が大きく変わるため、英語に訳すたびに翻訳者は頭を悩ませる。",
+    "e": "For example, \"yoroshiku onegaishimasu\" changes meaning greatly depending on the situation, so translators agonise over it every time they render it into English.",
+    "r": "たとえば にほんごの「よろしく おねがい します」は、ばめんに よって いみが おおきく かわる ため、えいごに やくす たびに ほんやくしゃは あたまを なやませる。"
+   },
+   {
+    "t": "ある翻訳家は、翻訳とは「原文を一度自分の中で溶かし、別の形に固め直すこと」だと述べている。",
+    "e": "One translator has described translation as \"melting the original once inside yourself and recasting it in another form\".",
+    "r": "ある ほんやくかは、ほんやくとは「げんぶんを いちど じぶんの なかで とかし、べつの かたちに かため なおす こと」だと のべている。"
+   },
+   {
+    "t": "機械翻訳の精度が飛躍的に向上した今日でも、文学作品の翻訳に人間の手が欠かせないとされるのは、そのためだろう。",
+    "e": "That is probably why, even today when machine translation has improved dramatically, human hands are still considered indispensable for translating literature.",
+    "r": "きかい ほんやくの せいどが ひやくてきに こうじょう した こんにち でも、ぶんがく さくひんの ほんやくに にんげんの てが かかせないと されるのは、その ため だろう。"
+   },
+   {
+    "t": "言葉の背後にある文化や感情までを読み取ってこそ、真の意味で「伝わる」翻訳になるのである。",
+    "e": "Only by reading even the culture and emotions behind the words does a translation truly \"get across\".",
+    "r": "ことばの はいごに ある ぶんかや かんじょう までを よみとって こそ、しんの いみで「つたわる」ほんやくに なるので ある。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "一般に翻訳はどのような作業だと考えられがちですか。",
+    "e": "What is translation generally thought to be?",
+    "o": [
+     "言葉を別の言語の言葉に置き換える作業",
+     "原文を書き直す作業",
+     "文化を研究する作業",
+     "辞書を作る作業"
+    ]
+   },
+   {
+    "q": "「よろしくお願いします」が訳しにくいのはなぜですか。",
+    "e": "Why is \"yoroshiku onegaishimasu\" hard to translate?",
+    "o": [
+     "場面によって意味が大きく変わるから",
+     "長すぎるから",
+     "古い言葉だから",
+     "敬語が使われていないから"
+    ]
+   },
+   {
+    "q": "ある翻訳家は翻訳をどのように表現していますか。",
+    "e": "How does one translator describe translation?",
+    "o": [
+     "原文を一度溶かし、別の形に固め直すこと",
+     "言葉を正確に数えること",
+     "原文をそのまま写すこと",
+     "機械に任せること"
+    ]
+   },
+   {
+    "q": "文学の翻訳に人間が欠かせない理由として、筆者の考えに最も近いものはどれですか。",
+    "e": "Which is closest to the writer's view on why humans are indispensable for literary translation?",
+    "o": [
+     "言葉の背後の文化や感情まで読み取る必要があるから",
+     "機械翻訳は高すぎるから",
+     "文学作品は短いから",
+     "読者が機械を信用しないから"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-c1-kodoku",
+  "level": "C1",
+  "title": "都市と孤独",
+  "title_en": "Cities and loneliness",
+  "sentences": [
+   {
+    "t": "人口が密集する大都市でこそ、人は孤独を感じやすいという逆説がある。",
+    "e": "There is a paradox that it is precisely in densely populated big cities that people tend to feel lonely.",
+    "r": "じんこうが みっしゅう する だいとしで こそ、ひとは こどくを かんじやすいと いう ぎゃくせつが ある。"
+   },
+   {
+    "t": "満員電車で見知らぬ人と肩を寄せ合っていても、言葉を交わすことはほとんどない。",
+    "e": "Even pressed shoulder to shoulder with strangers on a packed train, people barely exchange a word.",
+    "r": "まんいん でんしゃで みしらぬ ひとと かたを よせあって いても、ことばを かわす ことは ほとんど ない。"
+   },
+   {
+    "t": "隣の部屋に誰が住んでいるのかさえ知らないという人も珍しくない。",
+    "e": "It is not unusual for people not even to know who lives next door.",
+    "r": "となりの へやに だれが すんでいるのか さえ しらないと いう ひとも めずらしく ない。"
+   },
+   {
+    "t": "近年では、孤独が健康に与える悪影響は喫煙にも匹敵するという研究結果も報告され、個人の問題ではなく社会全体で取り組むべき課題として認識されつつある。",
+    "e": "Recently, studies have reported that loneliness harms health as much as smoking, and it is increasingly recognised not as an individual problem but as an issue society as a whole must tackle.",
+    "r": "きんねんでは、こどくが けんこうに あたえる あくえいきょうは きつえんにも ひってき すると いう けんきゅう けっかも ほうこく され、こじんの もんだい では なく しゃかい ぜんたいで とりくむ べき かだい として にんしき され つつ ある。"
+   },
+   {
+    "t": "実際、孤独対策を担当する大臣を置いた国もある。",
+    "e": "Indeed, some countries have even appointed a minister responsible for tackling loneliness.",
+    "r": "じっさい、こどく たいさくを たんとう する だいじんを おいた くにも ある。"
+   },
+   {
+    "t": "もっとも、一人で過ごす時間そのものが悪いわけではない。",
+    "e": "That said, time spent alone is not bad in itself.",
+    "r": "もっとも、ひとりで すごす じかん そのものが わるい わけ では ない。"
+   },
+   {
+    "t": "問題は、望まない孤立に陥ったとき、手を差し伸べてくれる人がいないことなのだ。",
+    "e": "The problem is when, having fallen into unwanted isolation, there is no one to reach out a hand.",
+    "r": "もんだいは、のぞまない こりつに おちいった とき、てを さしのべて くれる ひとが いない こと なのだ。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "本文の「逆説」とはどのようなことですか。",
+    "e": "What is the \"paradox\" in the text?",
+    "o": [
+     "人が多い大都市でこそ孤独を感じやすいこと",
+     "田舎の人ほど友人が多いこと",
+     "電車が混むほど会話が増えること",
+     "一人の時間が健康によいこと"
+    ]
+   },
+   {
+    "q": "孤独の健康への悪影響は何に匹敵するとされていますか。",
+    "e": "What is the health impact of loneliness said to be comparable to?",
+    "o": [
+     "喫煙",
+     "睡眠不足",
+     "運動不足",
+     "飲酒"
+    ]
+   },
+   {
+    "q": "孤独は現在どのような課題として認識されつつありますか。",
+    "e": "How is loneliness increasingly recognised?",
+    "o": [
+     "社会全体で取り組むべき課題",
+     "個人だけの問題",
+     "若者だけの問題",
+     "解決済みの問題"
+    ]
+   },
+   {
+    "q": "筆者が考える本当の問題は何ですか。",
+    "e": "What does the writer see as the real problem?",
+    "o": [
+     "望まない孤立に陥ったとき助けてくれる人がいないこと",
+     "一人で過ごす時間があること",
+     "都市に人が多すぎること",
+     "隣人の名前を知らないこと"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ja-c1-gengo",
+  "level": "C1",
+  "title": "言語は思考を形づくるか",
+  "title_en": "Does language shape thought?",
+  "sentences": [
+   {
+    "t": "話す言語によって、ものの見方や考え方は変わるのだろうか。",
+    "e": "Does the way we see and think about things change depending on the language we speak?",
+    "r": "はなす げんごに よって、ものの みかたや かんがえかたは かわるの だろうか。"
+   },
+   {
+    "t": "この問いは古くから議論されてきたが、近年は実験によって検証されるようになっている。",
+    "e": "This question has been debated for a long time, but in recent years it has come to be tested through experiments.",
+    "r": "この といは ふるくから ぎろん されて きたが、きんねんは じっけんに よって けんしょう される ように なっている。"
+   },
+   {
+    "t": "たとえば、方角を「右・左」ではなく「東・西」で表す言語の話し手は、見知らぬ場所でも方角を正確に把握できる傾向があるという。",
+    "e": "For instance, speakers of languages that express direction with \"east/west\" rather than \"right/left\" reportedly tend to grasp direction accurately even in unfamiliar places.",
+    "r": "たとえば、ほうがくを「みぎ・ひだり」では なく「ひがし・にし」で あらわす げんごの はなしては、みしらぬ ばしょ でも ほうがくを せいかくに はあく できる けいこうが あると いう。"
+   },
+   {
+    "t": "また、青の濃淡を別々の単語で呼び分ける言語の話し手は、その色の違いをわずかに速く識別できたという報告もある。",
+    "e": "There are also reports that speakers of languages with separate words for shades of blue could distinguish those colours slightly faster.",
+    "r": "また、あおの のうたんを べつべつの たんごで よびわける げんごの はなしては、その いろの ちがいを わずかに はやく しきべつ できたと いう ほうこくも ある。"
+   },
+   {
+    "t": "ただし、こうした差は限定的であり、言語が思考を完全に決定するという強い主張は、今日ではほとんど支持されていない。",
+    "e": "However, such differences are limited, and the strong claim that language fully determines thought has very little support today.",
+    "r": "ただし、こうした さは げんていてき で あり、げんごが しこうを かんぜんに けってい すると いう つよい しゅちょうは、こんにち では ほとんど しじ されて いない。"
+   },
+   {
+    "t": "むしろ言語は、私たちが注意を向けやすい方向を少しだけ傾ける、いわばレンズのようなものだと考えるのが妥当だろう。",
+    "e": "It is more reasonable to think of language as something like a lens that slightly tilts the direction our attention is drawn to.",
+    "r": "むしろ げんごは、わたしたちが ちゅういを むけやすい ほうこうを すこし だけ かたむける、いわば レンズの ような もの だと かんがえるのが だとう だろう。"
+   }
+  ],
+  "questions": [
+   {
+    "q": "近年、この問いはどのように扱われるようになりましたか。",
+    "e": "How has this question come to be handled recently?",
+    "o": [
+     "実験によって検証されるようになった",
+     "議論されなくなった",
+     "哲学者だけが考えるようになった",
+     "答えが出て終わった"
+    ]
+   },
+   {
+    "q": "方角を東西で表す言語の話し手にはどんな傾向がありますか。",
+    "e": "What tendency do speakers of languages using east/west for direction have?",
+    "o": [
+     "見知らぬ場所でも方角を正確に把握できる",
+     "色の違いを速く識別できる",
+     "道に迷いやすい",
+     "右と左を間違えやすい"
+    ]
+   },
+   {
+    "q": "「言語が思考を完全に決定する」という主張は今日どう見られていますか。",
+    "e": "How is the claim that language fully determines thought viewed today?",
+    "o": [
+     "ほとんど支持されていない",
+     "広く支持されている",
+     "証明された",
+     "まだ誰も検証していない"
+    ]
+   },
+   {
+    "q": "筆者は言語を何にたとえていますか。",
+    "e": "What does the writer compare language to?",
+    "o": [
+     "注意の方向を少し傾けるレンズ",
+     "思考を閉じこめる牢屋",
+     "情報を運ぶ道",
+     "文化を写す鏡"
+    ]
+   }
+  ]
+ }
+]

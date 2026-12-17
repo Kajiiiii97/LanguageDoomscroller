@@ -1,27 +1,28 @@
 # LangScroll
 
-A doomscroll feed for learning Japanese and German. The top half of the screen plays a short clip from a
-real YouTube video; the bottom half shows the subtitles as a live transcript that follows along.
+A scroll feed of short reading passages for learning Japanese and German. Swipe up for the next
+passage: the top half is the text, the bottom half is multiple-choice questions about it.
 
 ## Features
 
 - **Japanese and German**, switch with the button in the top left.
-- **Categories** per language (daily life, food, travel, easy/learner content, comedy, news, games, culture), plus a Mix.
-- **Subtitle modes**: target language only, dual (target + English), tap to reveal English, English only.
-  Cycle them with the subtitle button or pick one in settings.
-- **Clips**: long videos are cut to a random 30 s / 1 min / 2 min clip that loops, or play the full video.
-- Tap a line to jump to it, replay the current line, 0.75x slow mode, tap the video to pause.
-- Hold a line (or use the bookmark button) to save it. Saved phrases are under the bookmarks icon.
-- No account, no API key, no paywall.
+- **Levels A1, A2, B1, B2, C1** (Japanese also shows the matching JLPT level, N5 to N1), or All.
+- **Questions** one at a time with instant feedback, then your score. Retry any time.
+- **Tap a sentence** to see its English (and the kana reading for Japanese), and bookmark it.
+- **Translate button** shows the whole passage sentence by sentence with English underneath.
+- Progress per level, unread passages come first. Works fully offline.
 
-## How it works
+## Content
 
-- Videos are found by searching YouTube in the target language using
-  [NewPipe Extractor](https://github.com/TeamNewPipe/NewPipeExtractor) (the library behind NewPipe).
-- Only videos with subtitles in the target language are kept. If a video has auto-generated subtitles in another
-  language, it is skipped, because that means the audio isn't in your target language.
-- English lines come from YouTube's own subtitle translation of the same track, so the timing lines up.
-- Playback uses Media3/ExoPlayer with DASH manifests built from YouTube's streams.
+Passages live in `tools/passages_ja.py` and `tools/passages_de.py`. The first option of every
+question is the correct one (the app shuffles them). After editing, run:
+
+```
+python3 tools/build_passages.py
+```
+
+It checks every question has 4 distinct options and every Japanese sentence with kanji has a kana
+reading, then writes `app/src/main/assets/passages/*.json`.
 
 ## Building
 
@@ -29,17 +30,6 @@ real YouTube video; the bottom half shows the subtitles as a live transcript tha
 ./gradlew assembleRelease
 # -> app/build/outputs/apk/release/app-release.apk
 ```
-
-Every push also builds the APK in GitHub Actions (download it from the run's artifacts).
-
-The release build is signed with the debug key so it installs directly. Enable
-"install unknown apps" for your browser or file manager on the phone.
-
-## Notes
-
-YouTube changes things often. If videos stop loading, bumping the `NewPipeExtractor` version in
-`app/build.gradle.kts` usually fixes it. If the feed is empty, the message at the bottom of the
-feed shows why candidates were skipped (no subs, subs blocked, etc).
 
 ## Download
 

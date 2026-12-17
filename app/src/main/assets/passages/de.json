@@ -1,0 +1,2004 @@
+[
+ {
+  "id": "de-a1-familie",
+  "level": "A1",
+  "title": "Marias Familie",
+  "title_en": "Maria's family",
+  "sentences": [
+   {
+    "t": "Das ist Maria.",
+    "e": "This is Maria."
+   },
+   {
+    "t": "Maria ist zwanzig Jahre alt und wohnt in Hamburg.",
+    "e": "Maria is twenty years old and lives in Hamburg."
+   },
+   {
+    "t": "Sie hat einen Vater, eine Mutter und eine Schwester.",
+    "e": "She has a father, a mother and a sister."
+   },
+   {
+    "t": "Ihr Vater heißt Peter. Er ist Lehrer.",
+    "e": "Her father is called Peter. He is a teacher."
+   },
+   {
+    "t": "Ihre Mutter heißt Anna. Sie kocht sehr gern.",
+    "e": "Her mother is called Anna. She really likes cooking."
+   },
+   {
+    "t": "Die Schwester heißt Lena und ist zehn Jahre alt.",
+    "e": "The sister is called Lena and is ten years old."
+   },
+   {
+    "t": "Maria liest gern Bücher.",
+    "e": "Maria likes reading books."
+   },
+   {
+    "t": "Am Wochenende spielt sie mit Lena Fußball im Park.",
+    "e": "At the weekend she plays football with Lena in the park."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo wohnt Maria?",
+    "e": "Where does Maria live?",
+    "o": [
+     "In Hamburg",
+     "In Berlin",
+     "In München",
+     "In Köln"
+    ]
+   },
+   {
+    "q": "Was ist Marias Vater von Beruf?",
+    "e": "What is Maria's father's job?",
+    "o": [
+     "Lehrer",
+     "Koch",
+     "Arzt",
+     "Fußballspieler"
+    ]
+   },
+   {
+    "q": "Was macht Maria gern?",
+    "e": "What does Maria like doing?",
+    "o": [
+     "Bücher lesen",
+     "Kochen",
+     "Fernsehen",
+     "Tanzen"
+    ]
+   },
+   {
+    "q": "Welche Familienmitglieder hat Maria?",
+    "e": "Which family members does Maria have?",
+    "o": [
+     "Vater, Mutter und Schwester",
+     "Vater, Mutter und Bruder",
+     "Nur eine Mutter",
+     "Zwei Brüder und eine Schwester"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a1-tag",
+  "level": "A1",
+  "title": "Toms Tag",
+  "title_en": "Tom's day",
+  "sentences": [
+   {
+    "t": "Tom steht jeden Tag um sieben Uhr auf.",
+    "e": "Tom gets up at seven o'clock every day."
+   },
+   {
+    "t": "Er trinkt einen Kaffee und isst ein Brot mit Käse.",
+    "e": "He drinks a coffee and eats bread with cheese."
+   },
+   {
+    "t": "Um acht Uhr fährt er mit dem Bus zur Arbeit.",
+    "e": "At eight o'clock he takes the bus to work."
+   },
+   {
+    "t": "Tom arbeitet in einem Büro.",
+    "e": "Tom works in an office."
+   },
+   {
+    "t": "Mittags isst er mit seiner Kollegin Sara.",
+    "e": "At lunchtime he eats with his colleague Sara."
+   },
+   {
+    "t": "Um fünf Uhr geht er nach Hause.",
+    "e": "At five o'clock he goes home."
+   },
+   {
+    "t": "Am Abend kocht er Nudeln und sieht fern.",
+    "e": "In the evening he cooks pasta and watches TV."
+   },
+   {
+    "t": "Um elf Uhr geht er ins Bett.",
+    "e": "At eleven o'clock he goes to bed."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wann steht Tom auf?",
+    "e": "When does Tom get up?",
+    "o": [
+     "Um sieben Uhr",
+     "Um acht Uhr",
+     "Um fünf Uhr",
+     "Um elf Uhr"
+    ]
+   },
+   {
+    "q": "Wie fährt Tom zur Arbeit?",
+    "e": "How does Tom get to work?",
+    "o": [
+     "Mit dem Bus",
+     "Mit dem Auto",
+     "Mit dem Fahrrad",
+     "Mit dem Zug"
+    ]
+   },
+   {
+    "q": "Mit wem isst Tom mittags?",
+    "e": "Who does Tom eat lunch with?",
+    "o": [
+     "Mit Sara",
+     "Mit seiner Mutter",
+     "Allein",
+     "Mit seinem Chef"
+    ]
+   },
+   {
+    "q": "Was kocht Tom am Abend?",
+    "e": "What does Tom cook in the evening?",
+    "o": [
+     "Nudeln",
+     "Suppe",
+     "Fisch",
+     "Reis"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a1-supermarkt",
+  "level": "A1",
+  "title": "Im Supermarkt",
+  "title_en": "At the supermarket",
+  "sentences": [
+   {
+    "t": "Heute ist Samstag.",
+    "e": "Today is Saturday."
+   },
+   {
+    "t": "Jonas geht in den Supermarkt.",
+    "e": "Jonas goes to the supermarket."
+   },
+   {
+    "t": "Er braucht Milch, Eier, Äpfel und Brot.",
+    "e": "He needs milk, eggs, apples and bread."
+   },
+   {
+    "t": "Die Äpfel sind heute billig.",
+    "e": "The apples are cheap today."
+   },
+   {
+    "t": "Er kauft sechs Äpfel.",
+    "e": "He buys six apples."
+   },
+   {
+    "t": "Leider gibt es kein Brot mehr.",
+    "e": "Unfortunately there is no bread left."
+   },
+   {
+    "t": "Dann geht Jonas zur Bäckerei.",
+    "e": "Then Jonas goes to the bakery."
+   },
+   {
+    "t": "Dort kauft er ein Brot und zwei Brötchen.",
+    "e": "There he buys a loaf of bread and two bread rolls."
+   },
+   {
+    "t": "Alles kostet zusammen zwölf Euro.",
+    "e": "Everything costs twelve euros together."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Welcher Tag ist heute?",
+    "e": "What day is it today?",
+    "o": [
+     "Samstag",
+     "Sonntag",
+     "Montag",
+     "Freitag"
+    ]
+   },
+   {
+    "q": "Was ist heute billig?",
+    "e": "What is cheap today?",
+    "o": [
+     "Die Äpfel",
+     "Die Milch",
+     "Die Eier",
+     "Das Brot"
+    ]
+   },
+   {
+    "q": "Warum geht Jonas zur Bäckerei?",
+    "e": "Why does Jonas go to the bakery?",
+    "o": [
+     "Im Supermarkt gibt es kein Brot",
+     "Er braucht Eier",
+     "Die Bäckerei ist billiger",
+     "Er möchte Kaffee trinken"
+    ]
+   },
+   {
+    "q": "Wie viel kostet alles zusammen?",
+    "e": "How much does everything cost together?",
+    "o": [
+     "Zwölf Euro",
+     "Sechs Euro",
+     "Zwanzig Euro",
+     "Zwei Euro"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a1-wohnung",
+  "level": "A1",
+  "title": "Meine Wohnung",
+  "title_en": "My flat",
+  "sentences": [
+   {
+    "t": "Ich heiße Emma und ich wohne in Leipzig.",
+    "e": "My name is Emma and I live in Leipzig."
+   },
+   {
+    "t": "Meine Wohnung ist klein, aber schön.",
+    "e": "My flat is small but nice."
+   },
+   {
+    "t": "Sie hat zwei Zimmer, eine Küche und ein Bad.",
+    "e": "It has two rooms, a kitchen and a bathroom."
+   },
+   {
+    "t": "Im Wohnzimmer steht ein großes Sofa.",
+    "e": "There is a big sofa in the living room."
+   },
+   {
+    "t": "Das Schlafzimmer ist hell, denn es hat ein großes Fenster.",
+    "e": "The bedroom is bright because it has a big window."
+   },
+   {
+    "t": "Die Küche ist sehr klein.",
+    "e": "The kitchen is very small."
+   },
+   {
+    "t": "Ich habe auch einen Balkon mit vielen Blumen.",
+    "e": "I also have a balcony with lots of flowers."
+   },
+   {
+    "t": "Mein Lieblingsplatz ist der Balkon.",
+    "e": "My favourite place is the balcony."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo wohnt Emma?",
+    "e": "Where does Emma live?",
+    "o": [
+     "In Leipzig",
+     "In Dresden",
+     "In Hamburg",
+     "In Wien"
+    ]
+   },
+   {
+    "q": "Wie viele Zimmer hat die Wohnung?",
+    "e": "How many rooms does the flat have?",
+    "o": [
+     "Zwei",
+     "Eins",
+     "Drei",
+     "Vier"
+    ]
+   },
+   {
+    "q": "Warum ist das Schlafzimmer hell?",
+    "e": "Why is the bedroom bright?",
+    "o": [
+     "Es hat ein großes Fenster",
+     "Es hat viele Lampen",
+     "Es ist sehr groß",
+     "Die Wände sind weiß"
+    ]
+   },
+   {
+    "q": "Was ist Emmas Lieblingsplatz?",
+    "e": "What is Emma's favourite place?",
+    "o": [
+     "Der Balkon",
+     "Die Küche",
+     "Das Sofa",
+     "Das Bad"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a1-wetter",
+  "level": "A1",
+  "title": "Das Wochenende",
+  "title_en": "The weekend",
+  "sentences": [
+   {
+    "t": "Am Samstag scheint die Sonne.",
+    "e": "On Saturday the sun is shining."
+   },
+   {
+    "t": "Es ist warm, fünfundzwanzig Grad.",
+    "e": "It is warm, twenty-five degrees."
+   },
+   {
+    "t": "Paul und seine Freundin Mia fahren mit dem Fahrrad an den See.",
+    "e": "Paul and his girlfriend Mia cycle to the lake."
+   },
+   {
+    "t": "Sie schwimmen und essen ein Eis.",
+    "e": "They swim and eat an ice cream."
+   },
+   {
+    "t": "Am Sonntag regnet es.",
+    "e": "On Sunday it rains."
+   },
+   {
+    "t": "Paul und Mia bleiben zu Hause.",
+    "e": "Paul and Mia stay at home."
+   },
+   {
+    "t": "Sie spielen Karten und backen einen Kuchen.",
+    "e": "They play cards and bake a cake."
+   },
+   {
+    "t": "Am Abend kommt Mias Bruder zu Besuch.",
+    "e": "In the evening Mia's brother comes to visit."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wie ist das Wetter am Samstag?",
+    "e": "What is the weather like on Saturday?",
+    "o": [
+     "Sonnig und warm",
+     "Es regnet",
+     "Es schneit",
+     "Kalt und windig"
+    ]
+   },
+   {
+    "q": "Wie fahren Paul und Mia an den See?",
+    "e": "How do Paul and Mia get to the lake?",
+    "o": [
+     "Mit dem Fahrrad",
+     "Mit dem Auto",
+     "Mit dem Bus",
+     "Zu Fuß"
+    ]
+   },
+   {
+    "q": "Was machen sie am Sonntag?",
+    "e": "What do they do on Sunday?",
+    "o": [
+     "Karten spielen und backen",
+     "Schwimmen gehen",
+     "Fahrrad fahren",
+     "Ins Kino gehen"
+    ]
+   },
+   {
+    "q": "Wer kommt am Abend zu Besuch?",
+    "e": "Who comes to visit in the evening?",
+    "o": [
+     "Mias Bruder",
+     "Pauls Mutter",
+     "Mias Freundin",
+     "Pauls Chef"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a2-urlaub",
+  "level": "A2",
+  "title": "Urlaub an der Ostsee",
+  "title_en": "Holiday on the Baltic Sea",
+  "sentences": [
+   {
+    "t": "Letzten Sommer war Familie Schneider zwei Wochen an der Ostsee.",
+    "e": "Last summer the Schneider family spent two weeks on the Baltic Sea."
+   },
+   {
+    "t": "Sie haben in einer kleinen Ferienwohnung direkt am Strand gewohnt.",
+    "e": "They stayed in a small holiday flat right on the beach."
+   },
+   {
+    "t": "Jeden Morgen sind die Kinder ins Meer gesprungen, obwohl das Wasser ziemlich kalt war.",
+    "e": "Every morning the children jumped into the sea, although the water was quite cold."
+   },
+   {
+    "t": "Der Vater hat lieber Bücher gelesen und die Mutter ist viel gewandert.",
+    "e": "The father preferred reading books and the mother went hiking a lot."
+   },
+   {
+    "t": "An einem Tag hat es den ganzen Tag geregnet.",
+    "e": "One day it rained all day long."
+   },
+   {
+    "t": "Deshalb sind sie in ein Museum über Schiffe gegangen.",
+    "e": "So they went to a museum about ships."
+   },
+   {
+    "t": "Am letzten Abend haben sie frischen Fisch in einem Restaurant am Hafen gegessen.",
+    "e": "On the last evening they ate fresh fish in a restaurant at the harbour."
+   },
+   {
+    "t": "Alle wollen nächstes Jahr wiederkommen.",
+    "e": "Everyone wants to come back next year."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wie lange war die Familie an der Ostsee?",
+    "e": "How long was the family on the Baltic Sea?",
+    "o": [
+     "Zwei Wochen",
+     "Eine Woche",
+     "Ein Wochenende",
+     "Einen Monat"
+    ]
+   },
+   {
+    "q": "Wie war das Wasser?",
+    "e": "What was the water like?",
+    "o": [
+     "Ziemlich kalt",
+     "Sehr warm",
+     "Schmutzig",
+     "Zu tief"
+    ]
+   },
+   {
+    "q": "Was haben sie gemacht, als es geregnet hat?",
+    "e": "What did they do when it rained?",
+    "o": [
+     "Sie sind in ein Museum gegangen",
+     "Sie sind trotzdem geschwommen",
+     "Sie sind nach Hause gefahren",
+     "Sie haben geschlafen"
+    ]
+   },
+   {
+    "q": "Was hat die Mutter im Urlaub oft gemacht?",
+    "e": "What did the mother often do on holiday?",
+    "o": [
+     "Sie ist gewandert",
+     "Sie hat gelesen",
+     "Sie hat gekocht",
+     "Sie hat gearbeitet"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a2-job",
+  "level": "A2",
+  "title": "Der erste Arbeitstag",
+  "title_en": "The first day at work",
+  "sentences": [
+   {
+    "t": "Gestern hatte Ahmed seinen ersten Arbeitstag in einem Hotel in Frankfurt.",
+    "e": "Yesterday Ahmed had his first day of work at a hotel in Frankfurt."
+   },
+   {
+    "t": "Er war sehr nervös und ist deshalb schon um sechs Uhr aufgestanden.",
+    "e": "He was very nervous and so he got up at six o'clock."
+   },
+   {
+    "t": "Seine Chefin, Frau Berger, war sehr freundlich.",
+    "e": "His boss, Ms Berger, was very friendly."
+   },
+   {
+    "t": "Sie hat ihm das ganze Hotel gezeigt und ihm seine Kollegen vorgestellt.",
+    "e": "She showed him the whole hotel and introduced him to his colleagues."
+   },
+   {
+    "t": "Am Vormittag hat Ahmed an der Rezeption gearbeitet und Gäste begrüßt.",
+    "e": "In the morning Ahmed worked at reception and greeted guests."
+   },
+   {
+    "t": "Ein Gast aus Spanien hatte ein Problem mit seinem Zimmer, weil die Heizung kaputt war.",
+    "e": "A guest from Spain had a problem with his room because the heating was broken."
+   },
+   {
+    "t": "Ahmed spricht Spanisch und konnte ihm helfen.",
+    "e": "Ahmed speaks Spanish and was able to help him."
+   },
+   {
+    "t": "Am Abend war er müde, aber sehr zufrieden.",
+    "e": "In the evening he was tired but very happy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wo arbeitet Ahmed?",
+    "e": "Where does Ahmed work?",
+    "o": [
+     "In einem Hotel",
+     "In einem Restaurant",
+     "In einer Schule",
+     "In einem Krankenhaus"
+    ]
+   },
+   {
+    "q": "Warum ist Ahmed so früh aufgestanden?",
+    "e": "Why did Ahmed get up so early?",
+    "o": [
+     "Er war nervös",
+     "Er musste weit fahren",
+     "Sein Wecker war kaputt",
+     "Er wollte Sport machen"
+    ]
+   },
+   {
+    "q": "Was war das Problem des Gastes?",
+    "e": "What was the guest's problem?",
+    "o": [
+     "Die Heizung war kaputt",
+     "Das Zimmer war zu klein",
+     "Er hatte keinen Schlüssel",
+     "Das Frühstück war kalt"
+    ]
+   },
+   {
+    "q": "Warum konnte Ahmed dem Gast helfen?",
+    "e": "Why could Ahmed help the guest?",
+    "o": [
+     "Er spricht Spanisch",
+     "Er ist Techniker",
+     "Seine Chefin war da",
+     "Er kennt den Gast"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a2-arzt",
+  "level": "A2",
+  "title": "Beim Arzt",
+  "title_en": "At the doctor's",
+  "sentences": [
+   {
+    "t": "Seit drei Tagen hat Julia Halsschmerzen und Fieber.",
+    "e": "Julia has had a sore throat and a fever for three days."
+   },
+   {
+    "t": "Heute Morgen hat sie beim Arzt angerufen und einen Termin bekommen.",
+    "e": "This morning she called the doctor's and got an appointment."
+   },
+   {
+    "t": "Im Wartezimmer musste sie fast eine Stunde warten.",
+    "e": "She had to wait almost an hour in the waiting room."
+   },
+   {
+    "t": "Der Arzt hat ihren Hals untersucht und gesagt, dass sie eine Erkältung hat.",
+    "e": "The doctor examined her throat and said that she has a cold."
+   },
+   {
+    "t": "Sie soll viel Tee trinken und drei Tage im Bett bleiben.",
+    "e": "She should drink lots of tea and stay in bed for three days."
+   },
+   {
+    "t": "Außerdem hat er ihr Tabletten gegen das Fieber verschrieben.",
+    "e": "He also prescribed her tablets for the fever."
+   },
+   {
+    "t": "Für ihre Arbeit hat Julia eine Krankmeldung bekommen.",
+    "e": "Julia got a sick note for her work."
+   },
+   {
+    "t": "Auf dem Weg nach Hause hat sie die Tabletten in der Apotheke geholt.",
+    "e": "On the way home she picked up the tablets at the pharmacy."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Seit wann ist Julia krank?",
+    "e": "How long has Julia been ill?",
+    "o": [
+     "Seit drei Tagen",
+     "Seit gestern",
+     "Seit einer Woche",
+     "Seit heute Morgen"
+    ]
+   },
+   {
+    "q": "Wie lange musste sie warten?",
+    "e": "How long did she have to wait?",
+    "o": [
+     "Fast eine Stunde",
+     "Zehn Minuten",
+     "Drei Stunden",
+     "Gar nicht"
+    ]
+   },
+   {
+    "q": "Was soll Julia machen?",
+    "e": "What should Julia do?",
+    "o": [
+     "Tee trinken und im Bett bleiben",
+     "Sofort arbeiten gehen",
+     "Viel Sport machen",
+     "Ins Krankenhaus gehen"
+    ]
+   },
+   {
+    "q": "Wo hat Julia die Tabletten geholt?",
+    "e": "Where did Julia get the tablets?",
+    "o": [
+     "In der Apotheke",
+     "Beim Arzt",
+     "Im Supermarkt",
+     "Bei ihrer Mutter"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a2-geburtstag",
+  "level": "A2",
+  "title": "Eine Überraschungsparty",
+  "title_en": "A surprise party",
+  "sentences": [
+   {
+    "t": "Am Freitag hatte Lukas Geburtstag und ist dreißig geworden.",
+    "e": "On Friday it was Lukas's birthday and he turned thirty."
+   },
+   {
+    "t": "Seine Freunde wollten ihn überraschen.",
+    "e": "His friends wanted to surprise him."
+   },
+   {
+    "t": "Seine Freundin Sophie hat ihn ins Kino eingeladen, damit die anderen die Wohnung schmücken konnten.",
+    "e": "His girlfriend Sophie invited him to the cinema so that the others could decorate the flat."
+   },
+   {
+    "t": "Als Lukas und Sophie nach Hause gekommen sind, war es ganz dunkel.",
+    "e": "When Lukas and Sophie came home, it was completely dark."
+   },
+   {
+    "t": "Plötzlich ist das Licht angegangen und alle haben „Überraschung!“ gerufen.",
+    "e": "Suddenly the light came on and everyone shouted \"Surprise!\""
+   },
+   {
+    "t": "Lukas war so überrascht, dass er zuerst nichts sagen konnte.",
+    "e": "Lukas was so surprised that at first he couldn't say anything."
+   },
+   {
+    "t": "Es gab einen großen Schokoladenkuchen und viel Musik.",
+    "e": "There was a big chocolate cake and lots of music."
+   },
+   {
+    "t": "Die Party hat bis drei Uhr nachts gedauert.",
+    "e": "The party went on until three in the morning."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wie alt ist Lukas geworden?",
+    "e": "How old did Lukas turn?",
+    "o": [
+     "Dreißig",
+     "Zwanzig",
+     "Vierzig",
+     "Dreiunddreißig"
+    ]
+   },
+   {
+    "q": "Warum ist Sophie mit Lukas ins Kino gegangen?",
+    "e": "Why did Sophie go to the cinema with Lukas?",
+    "o": [
+     "Damit die Freunde die Wohnung schmücken konnten",
+     "Weil Lukas den Film sehen wollte",
+     "Weil es geregnet hat",
+     "Weil sie Tickets gewonnen hatte"
+    ]
+   },
+   {
+    "q": "Wie hat Lukas zuerst reagiert?",
+    "e": "How did Lukas react at first?",
+    "o": [
+     "Er konnte nichts sagen",
+     "Er hat gelacht",
+     "Er war wütend",
+     "Er hat geweint"
+    ]
+   },
+   {
+    "q": "Bis wann hat die Party gedauert?",
+    "e": "Until when did the party last?",
+    "o": [
+     "Bis drei Uhr nachts",
+     "Bis Mitternacht",
+     "Bis zum Morgen",
+     "Bis zehn Uhr"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-a2-zug",
+  "level": "A2",
+  "title": "Mit dem Zug nach Berlin",
+  "title_en": "By train to Berlin",
+  "sentences": [
+   {
+    "t": "Klara wollte ihre Oma in Berlin besuchen und hat ein Zugticket gekauft.",
+    "e": "Klara wanted to visit her grandma in Berlin and bought a train ticket."
+   },
+   {
+    "t": "Der Zug sollte um neun Uhr in München abfahren.",
+    "e": "The train was supposed to leave Munich at nine o'clock."
+   },
+   {
+    "t": "Leider hatte er vierzig Minuten Verspätung.",
+    "e": "Unfortunately it was forty minutes late."
+   },
+   {
+    "t": "Klara hat am Bahnhof einen Kaffee getrunken und ihrer Oma eine Nachricht geschrieben.",
+    "e": "Klara drank a coffee at the station and wrote her grandma a message."
+   },
+   {
+    "t": "Im Zug hat sie neben einem älteren Mann gesessen, der auch nach Berlin wollte.",
+    "e": "On the train she sat next to an older man who was also going to Berlin."
+   },
+   {
+    "t": "Er hat ihr viel über die Stadt erzählt, weil er dort früher gewohnt hat.",
+    "e": "He told her a lot about the city because he used to live there."
+   },
+   {
+    "t": "Die Fahrt hat insgesamt fünf Stunden gedauert.",
+    "e": "The journey took five hours in total."
+   },
+   {
+    "t": "Ihre Oma hat am Bahnsteig auf sie gewartet.",
+    "e": "Her grandma was waiting for her on the platform."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wen besucht Klara in Berlin?",
+    "e": "Who is Klara visiting in Berlin?",
+    "o": [
+     "Ihre Oma",
+     "Ihre Schwester",
+     "Einen Freund",
+     "Ihren Vater"
+    ]
+   },
+   {
+    "q": "Wie viel Verspätung hatte der Zug?",
+    "e": "How late was the train?",
+    "o": [
+     "Vierzig Minuten",
+     "Zehn Minuten",
+     "Zwei Stunden",
+     "Fünf Stunden"
+    ]
+   },
+   {
+    "q": "Warum wusste der Mann viel über Berlin?",
+    "e": "Why did the man know a lot about Berlin?",
+    "o": [
+     "Er hat früher dort gewohnt",
+     "Er ist Reiseführer",
+     "Er hat ein Buch gelesen",
+     "Er arbeitet bei der Bahn"
+    ]
+   },
+   {
+    "q": "Wie lange hat die Fahrt gedauert?",
+    "e": "How long did the journey take?",
+    "o": [
+     "Fünf Stunden",
+     "Drei Stunden",
+     "Vierzig Minuten",
+     "Einen Tag"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b1-homeoffice",
+  "level": "B1",
+  "title": "Arbeiten von zu Hause",
+  "title_en": "Working from home",
+  "sentences": [
+   {
+    "t": "Seit zwei Jahren arbeitet Markus drei Tage pro Woche im Homeoffice.",
+    "e": "For two years Markus has been working from home three days a week."
+   },
+   {
+    "t": "Am Anfang fand er das ideal, weil er morgens nicht mehr eine Stunde im Stau stehen musste.",
+    "e": "At first he found it ideal because he no longer had to sit in traffic for an hour in the morning."
+   },
+   {
+    "t": "Mit der Zeit hat er aber gemerkt, dass ihm der Kontakt zu seinen Kollegen fehlt.",
+    "e": "Over time, however, he noticed that he misses contact with his colleagues."
+   },
+   {
+    "t": "Außerdem fällt es ihm schwer, abends mit der Arbeit aufzuhören, wenn der Laptop auf dem Küchentisch steht.",
+    "e": "He also finds it hard to stop working in the evening when the laptop is on the kitchen table."
+   },
+   {
+    "t": "Deshalb hat er sich ein paar Regeln überlegt.",
+    "e": "So he came up with a few rules."
+   },
+   {
+    "t": "Er arbeitet jetzt nur noch an einem Schreibtisch im Gästezimmer und macht um achtzehn Uhr den Computer aus.",
+    "e": "He now only works at a desk in the guest room and switches off the computer at six p.m."
+   },
+   {
+    "t": "In der Mittagspause geht er eine halbe Stunde spazieren.",
+    "e": "In his lunch break he goes for a half-hour walk."
+   },
+   {
+    "t": "Mit diesen Regeln ist er viel zufriedener als vorher.",
+    "e": "With these rules he is much happier than before."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was fand Markus am Homeoffice zuerst gut?",
+    "e": "What did Markus first like about working from home?",
+    "o": [
+     "Er musste nicht mehr im Stau stehen",
+     "Er konnte länger schlafen",
+     "Er verdiente mehr Geld",
+     "Er hatte weniger Arbeit"
+    ]
+   },
+   {
+    "q": "Was fehlt ihm mit der Zeit?",
+    "e": "What does he miss over time?",
+    "o": [
+     "Der Kontakt zu den Kollegen",
+     "Sein altes Büro",
+     "Die Fahrt zur Arbeit",
+     "Ein guter Laptop"
+    ]
+   },
+   {
+    "q": "Welches Problem hatte er abends?",
+    "e": "What problem did he have in the evening?",
+    "o": [
+     "Er konnte schwer aufhören zu arbeiten",
+     "Er konnte nicht schlafen",
+     "Der Laptop war zu langsam",
+     "Seine Familie war zu laut"
+    ]
+   },
+   {
+    "q": "Was macht Markus jetzt in der Mittagspause?",
+    "e": "What does Markus do now in his lunch break?",
+    "o": [
+     "Er geht spazieren",
+     "Er kocht",
+     "Er schläft",
+     "Er telefoniert mit Kollegen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b1-umzug",
+  "level": "B1",
+  "title": "Neu in der Stadt",
+  "title_en": "New in town",
+  "sentences": [
+   {
+    "t": "Vor sechs Monaten ist Nina für ihr Studium von einem kleinen Dorf nach Köln gezogen.",
+    "e": "Six months ago Nina moved from a small village to Cologne for her studies."
+   },
+   {
+    "t": "Die ersten Wochen waren schwieriger, als sie erwartet hatte.",
+    "e": "The first weeks were harder than she had expected."
+   },
+   {
+    "t": "Sie kannte niemanden, und die Stadt kam ihr laut und anonym vor.",
+    "e": "She didn't know anyone, and the city seemed loud and anonymous to her."
+   },
+   {
+    "t": "Eine Kommilitonin hat ihr dann vorgeschlagen, in einen Chor einzutreten.",
+    "e": "A fellow student then suggested she join a choir."
+   },
+   {
+    "t": "Obwohl Nina nicht besonders gut singt, hat sie es ausprobiert.",
+    "e": "Although Nina doesn't sing particularly well, she gave it a try."
+   },
+   {
+    "t": "Im Chor hat sie schnell Leute kennengelernt, mit denen sie jetzt auch am Wochenende etwas unternimmt.",
+    "e": "In the choir she quickly met people she now also does things with at the weekend."
+   },
+   {
+    "t": "Inzwischen fühlt sie sich in Köln zu Hause.",
+    "e": "By now she feels at home in Cologne."
+   },
+   {
+    "t": "Nur das Essen ihrer Mutter vermisst sie immer noch.",
+    "e": "Only her mother's cooking is something she still misses."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum ist Nina nach Köln gezogen?",
+    "e": "Why did Nina move to Cologne?",
+    "o": [
+     "Für ihr Studium",
+     "Für eine Arbeit",
+     "Wegen ihres Freundes",
+     "Wegen ihrer Familie"
+    ]
+   },
+   {
+    "q": "Wie fand sie die Stadt am Anfang?",
+    "e": "How did she find the city at first?",
+    "o": [
+     "Laut und anonym",
+     "Ruhig und freundlich",
+     "Zu klein",
+     "Sehr günstig"
+    ]
+   },
+   {
+    "q": "Was hat ihr geholfen, Leute kennenzulernen?",
+    "e": "What helped her get to know people?",
+    "o": [
+     "Ein Chor",
+     "Ein Sportverein",
+     "Ihre Nachbarn",
+     "Eine Party"
+    ]
+   },
+   {
+    "q": "Was vermisst Nina immer noch?",
+    "e": "What does Nina still miss?",
+    "o": [
+     "Das Essen ihrer Mutter",
+     "Ihr Dorf",
+     "Ihre alte Schule",
+     "Die Ruhe"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b1-ehrenamt",
+  "level": "B1",
+  "title": "Lesen mit Kindern",
+  "title_en": "Reading with children",
+  "sentences": [
+   {
+    "t": "Herr Wagner ist seit letztem Jahr in Rente.",
+    "e": "Mr Wagner has been retired since last year."
+   },
+   {
+    "t": "Weil ihm zu Hause langweilig wurde, suchte er nach einer sinnvollen Beschäftigung.",
+    "e": "Because he was getting bored at home, he looked for something meaningful to do."
+   },
+   {
+    "t": "Jetzt geht er jeden Dienstag in eine Grundschule und liest dort mit Kindern, die Schwierigkeiten beim Lesen haben.",
+    "e": "Now he goes to a primary school every Tuesday and reads with children who struggle with reading."
+   },
+   {
+    "t": "Viele dieser Kinder sprechen zu Hause eine andere Sprache als Deutsch.",
+    "e": "Many of these children speak a language other than German at home."
+   },
+   {
+    "t": "Herr Wagner bringt oft Comics mit, weil die Kinder sie spannender finden als Schulbücher.",
+    "e": "Mr Wagner often brings comics because the children find them more exciting than school books."
+   },
+   {
+    "t": "Am meisten freut er sich, wenn ein Kind plötzlich ein ganzes Buch allein liest.",
+    "e": "He is happiest when a child suddenly reads a whole book on their own."
+   },
+   {
+    "t": "Er sagt, dass er von den Kindern genauso viel lernt wie sie von ihm.",
+    "e": "He says he learns as much from the children as they do from him."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum hat Herr Wagner eine Beschäftigung gesucht?",
+    "e": "Why did Mr Wagner look for something to do?",
+    "o": [
+     "Ihm war zu Hause langweilig",
+     "Er brauchte Geld",
+     "Die Schule hat ihn gefragt",
+     "Sein Enkel geht dort zur Schule"
+    ]
+   },
+   {
+    "q": "Mit welchen Kindern liest er?",
+    "e": "Which children does he read with?",
+    "o": [
+     "Mit Kindern, die Schwierigkeiten beim Lesen haben",
+     "Mit den besten Schülern",
+     "Mit seinen Enkeln",
+     "Mit Kindern aus dem Kindergarten"
+    ]
+   },
+   {
+    "q": "Warum bringt er Comics mit?",
+    "e": "Why does he bring comics?",
+    "o": [
+     "Die Kinder finden sie spannender",
+     "Sie sind billiger",
+     "Er hat keine Bücher",
+     "Die Lehrerin will es so"
+    ]
+   },
+   {
+    "q": "Worüber freut er sich am meisten?",
+    "e": "What makes him happiest?",
+    "o": [
+     "Wenn ein Kind allein ein ganzes Buch liest",
+     "Wenn die Kinder pünktlich sind",
+     "Wenn er Geschenke bekommt",
+     "Wenn die Stunde vorbei ist"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b1-fahrrad",
+  "level": "B1",
+  "title": "Mit dem Rad zur Arbeit",
+  "title_en": "Cycling to work",
+  "sentences": [
+   {
+    "t": "Immer mehr Menschen in deutschen Städten fahren mit dem Fahrrad zur Arbeit.",
+    "e": "More and more people in German cities cycle to work."
+   },
+   {
+    "t": "Für viele ist das nicht nur gesünder, sondern auch schneller als mit dem Auto, weil sie keinen Parkplatz suchen müssen.",
+    "e": "For many it is not only healthier but also faster than driving, because they don't have to look for a parking space."
+   },
+   {
+    "t": "Trotzdem gibt es Probleme.",
+    "e": "Still, there are problems."
+   },
+   {
+    "t": "In manchen Städten fehlen sichere Radwege, sodass Radfahrer auf der Straße zwischen Autos und Bussen fahren müssen.",
+    "e": "In some cities safe cycle lanes are missing, so cyclists have to ride on the road between cars and buses."
+   },
+   {
+    "t": "Außerdem werden Fahrräder häufig gestohlen.",
+    "e": "Bicycles are also frequently stolen."
+   },
+   {
+    "t": "Einige Firmen unterstützen ihre Mitarbeiter deshalb mit sicheren Abstellplätzen und Duschen im Büro.",
+    "e": "Some companies therefore support their employees with secure bike parking and showers at the office."
+   },
+   {
+    "t": "Andere bieten ein Dienstfahrrad an, das die Mitarbeiter günstig leasen können.",
+    "e": "Others offer a company bike that employees can lease cheaply."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Warum ist das Fahrrad oft schneller als das Auto?",
+    "e": "Why is the bike often faster than the car?",
+    "o": [
+     "Man muss keinen Parkplatz suchen",
+     "Fahrräder haben eigene Ampeln",
+     "Die Wege sind kürzer",
+     "Autos dürfen nicht in die Stadt"
+    ]
+   },
+   {
+    "q": "Welches Problem gibt es in manchen Städten?",
+    "e": "What problem is there in some cities?",
+    "o": [
+     "Es fehlen sichere Radwege",
+     "Es gibt zu viele Radwege",
+     "Fahrräder sind verboten",
+     "Fahrräder sind zu teuer"
+    ]
+   },
+   {
+    "q": "Wie helfen manche Firmen ihren Mitarbeitern?",
+    "e": "How do some companies help their employees?",
+    "o": [
+     "Mit Abstellplätzen und Duschen",
+     "Mit kostenlosen Autos",
+     "Mit kürzeren Arbeitszeiten",
+     "Mit Bustickets"
+    ]
+   },
+   {
+    "q": "Was ist ein Dienstfahrrad laut Text?",
+    "e": "What is a company bike according to the text?",
+    "o": [
+     "Ein Rad, das Mitarbeiter günstig leasen können",
+     "Ein Rad nur für den Chef",
+     "Ein gestohlenes Rad",
+     "Ein Rad für Touristen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b1-beschwerde",
+  "level": "B1",
+  "title": "Eine Beschwerde",
+  "title_en": "A complaint",
+  "sentences": [
+   {
+    "t": "Sehr geehrte Damen und Herren,",
+    "e": "Dear Sir or Madam,"
+   },
+   {
+    "t": "am 3. Mai habe ich in Ihrem Online-Shop eine Kaffeemaschine bestellt.",
+    "e": "On 3 May I ordered a coffee machine from your online shop."
+   },
+   {
+    "t": "Laut Ihrer Website sollte die Lieferung innerhalb von drei Tagen ankommen.",
+    "e": "According to your website, the delivery should arrive within three days."
+   },
+   {
+    "t": "Das Paket ist jedoch erst nach zwei Wochen gekommen, und die Maschine war beschädigt.",
+    "e": "However, the parcel only arrived after two weeks, and the machine was damaged."
+   },
+   {
+    "t": "Ich habe bereits zweimal bei Ihrem Kundenservice angerufen, aber niemand konnte mir helfen.",
+    "e": "I have already called your customer service twice, but nobody could help me."
+   },
+   {
+    "t": "Ich bitte Sie daher, mir das Geld zurückzuzahlen oder eine neue Maschine zu schicken.",
+    "e": "I therefore ask you to refund the money or send me a new machine."
+   },
+   {
+    "t": "Falls ich bis Ende des Monats keine Antwort erhalte, werde ich mich an die Verbraucherzentrale wenden.",
+    "e": "If I do not receive a reply by the end of the month, I will contact the consumer advice centre."
+   },
+   {
+    "t": "Mit freundlichen Grüßen, Sabine Koch",
+    "e": "Yours sincerely, Sabine Koch"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was hat Frau Koch bestellt?",
+    "e": "What did Ms Koch order?",
+    "o": [
+     "Eine Kaffeemaschine",
+     "Einen Computer",
+     "Ein Handy",
+     "Eine Waschmaschine"
+    ]
+   },
+   {
+    "q": "Was war mit der Lieferung los?",
+    "e": "What was wrong with the delivery?",
+    "o": [
+     "Sie kam zu spät und die Maschine war kaputt",
+     "Sie kam gar nicht",
+     "Es war das falsche Produkt",
+     "Sie war zu teuer"
+    ]
+   },
+   {
+    "q": "Was möchte Frau Koch?",
+    "e": "What does Ms Koch want?",
+    "o": [
+     "Ihr Geld zurück oder eine neue Maschine",
+     "Einen Rabatt beim nächsten Kauf",
+     "Einen Anruf vom Chef",
+     "Eine Entschuldigung per Post"
+    ]
+   },
+   {
+    "q": "Was macht sie, wenn sie keine Antwort bekommt?",
+    "e": "What will she do if she gets no reply?",
+    "o": [
+     "Sie wendet sich an die Verbraucherzentrale",
+     "Sie kauft nie wieder dort",
+     "Sie schreibt eine Bewertung",
+     "Sie ruft noch einmal an"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b2-digital",
+  "level": "B2",
+  "title": "Digitale Auszeit",
+  "title_en": "A digital detox",
+  "sentences": [
+   {
+    "t": "Laut aktuellen Studien schauen viele Erwachsene mehr als hundertmal am Tag auf ihr Smartphone.",
+    "e": "According to recent studies, many adults look at their smartphone more than a hundred times a day."
+   },
+   {
+    "t": "Was als praktisches Werkzeug begonnen hat, ist für manche zu einer regelrechten Gewohnheit geworden, die sie kaum noch kontrollieren können.",
+    "e": "What began as a practical tool has become, for some, a real habit they can hardly control any more."
+   },
+   {
+    "t": "Als Reaktion darauf entscheiden sich immer mehr Menschen für eine sogenannte digitale Auszeit.",
+    "e": "In response, more and more people are opting for a so-called digital detox."
+   },
+   {
+    "t": "Dabei verzichten sie für ein Wochenende oder sogar mehrere Wochen bewusst auf soziale Medien.",
+    "e": "They deliberately go without social media for a weekend or even several weeks."
+   },
+   {
+    "t": "Teilnehmer berichten häufig, dass sie besser schlafen und sich länger konzentrieren können.",
+    "e": "Participants often report that they sleep better and can concentrate for longer."
+   },
+   {
+    "t": "Kritiker wenden allerdings ein, dass solche Pausen das eigentliche Problem nicht lösen, solange man danach in alte Muster zurückfällt.",
+    "e": "Critics object, however, that such breaks don't solve the actual problem as long as people fall back into old patterns afterwards."
+   },
+   {
+    "t": "Sinnvoller sei es, dauerhaft feste Regeln einzuführen, etwa kein Handy beim Essen oder im Schlafzimmer.",
+    "e": "It would be more sensible, they say, to introduce permanent fixed rules, such as no phone at meals or in the bedroom."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was ist eine „digitale Auszeit“?",
+    "e": "What is a \"digital detox\"?",
+    "o": [
+     "Ein bewusster Verzicht auf soziale Medien für eine Zeit",
+     "Ein neues Handy kaufen",
+     "Ein Kurs über Computer",
+     "Ein Urlaub ohne Familie"
+    ]
+   },
+   {
+    "q": "Welche positiven Effekte berichten Teilnehmer?",
+    "e": "What positive effects do participants report?",
+    "o": [
+     "Besserer Schlaf und mehr Konzentration",
+     "Mehr Freunde online",
+     "Mehr Geld",
+     "Weniger Arbeit"
+    ]
+   },
+   {
+    "q": "Was kritisieren Kritiker?",
+    "e": "What do critics criticise?",
+    "o": [
+     "Man fällt danach oft in alte Muster zurück",
+     "Die Pausen sind zu teuer",
+     "Smartphones werden verboten",
+     "Die Studien sind falsch"
+    ]
+   },
+   {
+    "q": "Was halten die Kritiker für sinnvoller?",
+    "e": "What do the critics consider more sensible?",
+    "o": [
+     "Dauerhafte feste Regeln",
+     "Längere Pausen",
+     "Gar kein Smartphone",
+     "Mehr Apps zur Kontrolle"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b2-viertagewoche",
+  "level": "B2",
+  "title": "Die Vier-Tage-Woche",
+  "title_en": "The four-day week",
+  "sentences": [
+   {
+    "t": "In den letzten Jahren haben mehrere Unternehmen in Deutschland die Vier-Tage-Woche getestet.",
+    "e": "In recent years several companies in Germany have tested the four-day week."
+   },
+   {
+    "t": "Die Mitarbeiter arbeiten dabei bei vollem Gehalt nur noch an vier Tagen, ohne die Stunden an den übrigen Tagen zu verlängern.",
+    "e": "Employees work only four days on full pay, without extending their hours on the remaining days."
+   },
+   {
+    "t": "Befürworter argumentieren, dass ausgeruhte Mitarbeiter produktiver sind und seltener krank werden.",
+    "e": "Supporters argue that rested employees are more productive and fall ill less often."
+   },
+   {
+    "t": "Tatsächlich zeigen erste Ergebnisse, dass die Produktivität in vielen Betrieben gleich geblieben oder sogar gestiegen ist.",
+    "e": "Indeed, initial results show that productivity in many firms has stayed the same or even risen."
+   },
+   {
+    "t": "Gleichzeitig fiel es Unternehmen leichter, neue Fachkräfte zu finden.",
+    "e": "At the same time, companies found it easier to find new skilled workers."
+   },
+   {
+    "t": "Skeptiker geben jedoch zu bedenken, dass das Modell nicht für alle Branchen geeignet ist.",
+    "e": "Sceptics, however, point out that the model is not suitable for every sector."
+   },
+   {
+    "t": "In Krankenhäusern oder in der Pflege etwa lässt sich die Arbeit kaum verdichten, ohne dass die Qualität darunter leidet.",
+    "e": "In hospitals or care work, for example, the work can hardly be compressed without quality suffering."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was bedeutet die Vier-Tage-Woche im Text?",
+    "e": "What does the four-day week mean in the text?",
+    "o": [
+     "Vier Arbeitstage bei vollem Gehalt",
+     "Vier Tage mit längeren Stunden",
+     "Weniger Gehalt für weniger Arbeit",
+     "Vier Wochen Urlaub im Jahr"
+    ]
+   },
+   {
+    "q": "Was zeigen erste Ergebnisse?",
+    "e": "What do initial results show?",
+    "o": [
+     "Die Produktivität blieb gleich oder stieg",
+     "Die Produktivität sank stark",
+     "Viele Mitarbeiter kündigten",
+     "Die Kosten stiegen"
+    ]
+   },
+   {
+    "q": "Welcher weitere Vorteil wird genannt?",
+    "e": "What further advantage is mentioned?",
+    "o": [
+     "Es war leichter, Fachkräfte zu finden",
+     "Die Büros wurden kleiner",
+     "Die Mitarbeiter verdienten mehr",
+     "Die Firmen zahlten weniger Steuern"
+    ]
+   },
+   {
+    "q": "Warum passt das Modell laut Skeptikern nicht überall?",
+    "e": "Why, according to sceptics, doesn't the model fit everywhere?",
+    "o": [
+     "In manchen Branchen leidet sonst die Qualität",
+     "Es ist zu teuer",
+     "Die Mitarbeiter wollen es nicht",
+     "Es ist gesetzlich verboten"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b2-fastfashion",
+  "level": "B2",
+  "title": "Mode zum Wegwerfen",
+  "title_en": "Throwaway fashion",
+  "sentences": [
+   {
+    "t": "Noch nie war Kleidung so billig wie heute.",
+    "e": "Clothing has never been as cheap as it is today."
+   },
+   {
+    "t": "Große Modeketten bringen inzwischen fast jede Woche neue Kollektionen in die Läden.",
+    "e": "Large fashion chains now bring new collections into the shops almost every week."
+   },
+   {
+    "t": "Die Folge ist, dass viele Kleidungsstücke nur wenige Male getragen und dann weggeworfen werden.",
+    "e": "The consequence is that many items of clothing are worn only a few times and then thrown away."
+   },
+   {
+    "t": "Die Umweltbelastung ist enorm: Für die Herstellung eines einzigen Baumwoll-T-Shirts werden mehrere tausend Liter Wasser benötigt.",
+    "e": "The environmental impact is enormous: producing a single cotton T-shirt takes several thousand litres of water."
+   },
+   {
+    "t": "Hinzu kommen oft schlechte Arbeitsbedingungen in den Produktionsländern.",
+    "e": "On top of that there are often poor working conditions in the producing countries."
+   },
+   {
+    "t": "Als Gegenbewegung gewinnen Second-Hand-Läden und Kleidertauschpartys an Beliebtheit.",
+    "e": "As a countermovement, second-hand shops and clothes-swap parties are gaining popularity."
+   },
+   {
+    "t": "Experten betonen jedoch, dass der wirksamste Schritt schlicht darin besteht, weniger zu kaufen und Kleidung länger zu tragen.",
+    "e": "Experts stress, however, that the most effective step is simply to buy less and wear clothes for longer."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was ist eine Folge der billigen Mode?",
+    "e": "What is one consequence of cheap fashion?",
+    "o": [
+     "Kleidung wird schnell weggeworfen",
+     "Kleidung hält länger",
+     "Es gibt weniger Läden",
+     "Mode wird langweiliger"
+    ]
+   },
+   {
+    "q": "Welches Umweltproblem nennt der Text?",
+    "e": "Which environmental problem does the text name?",
+    "o": [
+     "Hoher Wasserverbrauch",
+     "Zu viel Plastik in Läden",
+     "Lange Transportwege",
+     "Lärm in den Fabriken"
+    ]
+   },
+   {
+    "q": "Was ist die „Gegenbewegung“?",
+    "e": "What is the \"countermovement\"?",
+    "o": [
+     "Second-Hand-Läden und Kleidertausch",
+     "Neue Modeketten",
+     "Teurere Kleidung",
+     "Online-Shopping"
+    ]
+   },
+   {
+    "q": "Was ist laut Experten am wirksamsten?",
+    "e": "What is most effective according to experts?",
+    "o": [
+     "Weniger kaufen und länger tragen",
+     "Nur Baumwolle kaufen",
+     "Kleidung selbst nähen",
+     "Bei Tauschpartys einkaufen"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b2-mehrsprachig",
+  "level": "B2",
+  "title": "Mit zwei Sprachen aufwachsen",
+  "title_en": "Growing up with two languages",
+  "sentences": [
+   {
+    "t": "Lange Zeit glaubte man, dass Kinder verwirrt würden, wenn sie gleichzeitig zwei Sprachen lernen.",
+    "e": "For a long time people believed children would get confused if they learned two languages at once."
+   },
+   {
+    "t": "Eltern wurde deshalb manchmal geraten, mit ihren Kindern nur die Landessprache zu sprechen.",
+    "e": "Parents were therefore sometimes advised to speak only the national language with their children."
+   },
+   {
+    "t": "Heute weiß man, dass diese Sorge unbegründet ist.",
+    "e": "Today we know that this worry is unfounded."
+   },
+   {
+    "t": "Zwar mischen zweisprachige Kinder anfangs manchmal Wörter aus beiden Sprachen, doch das ist eine normale Phase.",
+    "e": "Bilingual children do sometimes mix words from both languages at first, but that is a normal phase."
+   },
+   {
+    "t": "Studien deuten sogar darauf hin, dass Mehrsprachigkeit bestimmte geistige Fähigkeiten fördert, zum Beispiel das schnelle Wechseln zwischen Aufgaben.",
+    "e": "Studies even suggest that multilingualism promotes certain mental abilities, such as switching quickly between tasks."
+   },
+   {
+    "t": "Entscheidend ist allerdings, dass beide Sprachen regelmäßig und in echten Situationen verwendet werden.",
+    "e": "What matters, though, is that both languages are used regularly and in real situations."
+   },
+   {
+    "t": "Wer die Familiensprache nur selten hört, verliert sie oft im Jugendalter wieder.",
+    "e": "Anyone who rarely hears the family language often loses it again in adolescence."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was glaubte man früher über zweisprachige Kinder?",
+    "e": "What did people used to believe about bilingual children?",
+    "o": [
+     "Sie würden verwirrt werden",
+     "Sie würden besser rechnen",
+     "Sie würden schneller sprechen",
+     "Sie hätten mehr Freunde"
+    ]
+   },
+   {
+    "q": "Wie bewertet der Text das Mischen von Wörtern?",
+    "e": "How does the text judge the mixing of words?",
+    "o": [
+     "Als normale Phase",
+     "Als ernstes Problem",
+     "Als Zeichen von Faulheit",
+     "Als Grund, eine Sprache aufzugeben"
+    ]
+   },
+   {
+    "q": "Welche Fähigkeit kann Mehrsprachigkeit fördern?",
+    "e": "Which ability can multilingualism promote?",
+    "o": [
+     "Schnelles Wechseln zwischen Aufgaben",
+     "Besseres Gedächtnis für Zahlen",
+     "Musikalisches Talent",
+     "Schnelleres Lesen"
+    ]
+   },
+   {
+    "q": "Wann verlieren Kinder die Familiensprache oft?",
+    "e": "When do children often lose the family language?",
+    "o": [
+     "Wenn sie sie nur selten hören",
+     "Wenn sie in die Schule kommen",
+     "Wenn sie zu früh lesen lernen",
+     "Wenn die Eltern streng sind"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-b2-wohnen",
+  "level": "B2",
+  "title": "Wohnungsnot in Großstädten",
+  "title_en": "Housing shortage in big cities",
+  "sentences": [
+   {
+    "t": "Wer in München, Berlin oder Frankfurt eine bezahlbare Wohnung sucht, braucht oft viel Geduld.",
+    "e": "Anyone looking for an affordable flat in Munich, Berlin or Frankfurt often needs a lot of patience."
+   },
+   {
+    "t": "Zu Besichtigungen kommen nicht selten über hundert Interessenten.",
+    "e": "It is not unusual for over a hundred people to turn up to viewings."
+   },
+   {
+    "t": "Ein Grund dafür ist, dass immer mehr Menschen in die Städte ziehen, während zu wenig neu gebaut wird.",
+    "e": "One reason is that more and more people are moving to the cities while too little new housing is being built."
+   },
+   {
+    "t": "Zudem steigen die Baukosten seit Jahren, was neue Wohnungen zusätzlich verteuert.",
+    "e": "Construction costs have also been rising for years, which makes new flats even more expensive."
+   },
+   {
+    "t": "Die Politik versucht, mit einer Mietpreisbremse gegenzusteuern, die starke Mieterhöhungen bei neuen Verträgen begrenzen soll.",
+    "e": "Politicians are trying to counter this with a rent cap meant to limit steep rent increases in new contracts."
+   },
+   {
+    "t": "Kritiker bemängeln jedoch, dass sie häufig umgangen wird und das Grundproblem, den Mangel an Wohnraum, nicht löst.",
+    "e": "Critics complain, however, that it is often circumvented and does not solve the basic problem, the shortage of housing."
+   },
+   {
+    "t": "Manche junge Menschen weichen deshalb in Wohngemeinschaften oder ins Umland aus und nehmen längere Pendelzeiten in Kauf.",
+    "e": "Some young people therefore move into shared flats or out to the surrounding area and accept longer commutes."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was passiert oft bei Wohnungsbesichtigungen?",
+    "e": "What often happens at flat viewings?",
+    "o": [
+     "Es kommen über hundert Interessenten",
+     "Niemand kommt",
+     "Die Wohnungen sind schon vermietet",
+     "Man muss Geld bezahlen"
+    ]
+   },
+   {
+    "q": "Welchen Grund für die Wohnungsnot nennt der Text?",
+    "e": "What reason for the housing shortage does the text give?",
+    "o": [
+     "Viele ziehen in die Städte, aber es wird wenig gebaut",
+     "Viele Wohnungen stehen leer",
+     "Die Mieten sind gesunken",
+     "Es gibt zu viele Hotels"
+    ]
+   },
+   {
+    "q": "Was soll die Mietpreisbremse tun?",
+    "e": "What is the rent cap supposed to do?",
+    "o": [
+     "Starke Mieterhöhungen bei neuen Verträgen begrenzen",
+     "Neue Wohnungen bauen",
+     "Die Baukosten senken",
+     "Wohngemeinschaften verbieten"
+    ]
+   },
+   {
+    "q": "Wie reagieren manche junge Menschen?",
+    "e": "How do some young people react?",
+    "o": [
+     "Sie ziehen in WGs oder ins Umland",
+     "Sie kaufen Häuser",
+     "Sie bleiben bei den Eltern im Ausland",
+     "Sie protestieren jeden Tag"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-c1-aufmerksamkeit",
+  "level": "C1",
+  "title": "Die Ökonomie der Aufmerksamkeit",
+  "title_en": "The attention economy",
+  "sentences": [
+   {
+    "t": "In einer Welt, in der Informationen im Überfluss vorhanden sind, wird nicht das Wissen selbst, sondern die menschliche Aufmerksamkeit zum knappen Gut.",
+    "e": "In a world where information is abundant, it is not knowledge itself but human attention that becomes the scarce commodity."
+   },
+   {
+    "t": "Dieser Gedanke, der bereits in den Siebzigerjahren formuliert wurde, hat durch die Digitalisierung eine ungeahnte Aktualität erlangt.",
+    "e": "This idea, already formulated in the 1970s, has gained unexpected relevance through digitalisation."
+   },
+   {
+    "t": "Plattformen, deren Geschäftsmodell auf Werbung beruht, verdienen umso mehr, je länger Nutzer verweilen.",
+    "e": "Platforms whose business model is based on advertising earn more the longer users stay."
+   },
+   {
+    "t": "Folglich sind ihre Oberflächen darauf ausgelegt, das Bedürfnis nach Neuem immer wieder anzustacheln, etwa durch endlose Feeds oder unregelmäßige Belohnungen in Form von Likes.",
+    "e": "Consequently their interfaces are designed to keep stirring up the craving for novelty, for instance through endless feeds or irregular rewards in the form of likes."
+   },
+   {
+    "t": "Kritiker sprechen in diesem Zusammenhang von einer schleichenden Entmündigung des Einzelnen, dessen Zeit gewissermaßen zur Ware gemacht wird.",
+    "e": "In this context critics speak of a creeping loss of autonomy for the individual, whose time is in a sense turned into a commodity."
+   },
+   {
+    "t": "Andere halten dem entgegen, dass Menschen keineswegs wehrlos seien und sehr wohl lernen könnten, bewusst mit solchen Angeboten umzugehen.",
+    "e": "Others counter that people are by no means defenceless and are perfectly capable of learning to deal with such offerings consciously."
+   },
+   {
+    "t": "Unstrittig ist lediglich, dass die Frage, wem unsere Aufmerksamkeit gehört, längst keine rein private mehr ist.",
+    "e": "The only undisputed point is that the question of who owns our attention has long ceased to be a purely private one."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was ist laut Text in der heutigen Welt knapp?",
+    "e": "According to the text, what is scarce in today's world?",
+    "o": [
+     "Die menschliche Aufmerksamkeit",
+     "Das Wissen",
+     "Die Informationen",
+     "Die Werbung"
+    ]
+   },
+   {
+    "q": "Warum sind Plattformen an langer Nutzungsdauer interessiert?",
+    "e": "Why are platforms interested in long usage?",
+    "o": [
+     "Ihr Geschäftsmodell beruht auf Werbung",
+     "Sie wollen Nutzer bilden",
+     "Sie bekommen staatliches Geld",
+     "Sie verkaufen Geräte"
+    ]
+   },
+   {
+    "q": "Was meinen Kritiker mit der „Entmündigung des Einzelnen“?",
+    "e": "What do critics mean by the \"loss of autonomy for the individual\"?",
+    "o": [
+     "Die Zeit des Menschen wird zur Ware",
+     "Menschen verlieren ihr Wahlrecht",
+     "Kinder dürfen keine Handys haben",
+     "Nutzer müssen für Apps bezahlen"
+    ]
+   },
+   {
+    "q": "Welche Position vertreten die „anderen“?",
+    "e": "What position do the \"others\" take?",
+    "o": [
+     "Menschen können einen bewussten Umgang lernen",
+     "Plattformen sollten verboten werden",
+     "Werbung ist ungefährlich",
+     "Likes sollten abgeschafft werden"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-c1-schlaf",
+  "level": "C1",
+  "title": "Warum wir schlafen",
+  "title_en": "Why we sleep",
+  "sentences": [
+   {
+    "t": "Obwohl der Mensch rund ein Drittel seines Lebens verschläft, gibt der Schlaf der Forschung bis heute Rätsel auf.",
+    "e": "Although humans spend about a third of their lives asleep, sleep still poses puzzles for researchers today."
+   },
+   {
+    "t": "Lange galt er als ein passiver Zustand, in dem der Körper sich lediglich erholt.",
+    "e": "For a long time it was considered a passive state in which the body merely recovers."
+   },
+   {
+    "t": "Inzwischen ist jedoch belegt, dass das Gehirn im Schlaf höchst aktiv ist: Es sortiert Erlebtes, festigt Gelerntes und entsorgt Stoffwechselprodukte, die sich tagsüber angesammelt haben.",
+    "e": "It has now been established, however, that the brain is highly active during sleep: it sorts experiences, consolidates what has been learned and disposes of metabolic waste that built up during the day."
+   },
+   {
+    "t": "Wer dauerhaft zu wenig schläft, riskiert daher nicht nur Konzentrationsprobleme, sondern auf lange Sicht auch ernsthafte Erkrankungen.",
+    "e": "Anyone who regularly sleeps too little therefore risks not only concentration problems but, in the long run, serious illnesses as well."
+   },
+   {
+    "t": "Bemerkenswert ist, dass sich das Schlafbedürfnis im Laufe des Lebens verschiebt.",
+    "e": "It is remarkable that the need for sleep shifts over the course of a lifetime."
+   },
+   {
+    "t": "So neigen Jugendliche aus biologischen Gründen dazu, später einzuschlafen, was mit frühen Schulzeiten kollidiert.",
+    "e": "Teenagers, for instance, tend for biological reasons to fall asleep later, which clashes with early school hours."
+   },
+   {
+    "t": "Einige Schulen haben daraufhin den Unterrichtsbeginn verschoben und berichten von aufmerksameren Schülern und besseren Noten.",
+    "e": "Some schools have since moved the start of lessons later and report more attentive pupils and better marks."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Wie wurde Schlaf früher gesehen?",
+    "e": "How was sleep seen in the past?",
+    "o": [
+     "Als passiver Erholungszustand",
+     "Als gefährlich",
+     "Als Zeitverschwendung",
+     "Als Krankheit"
+    ]
+   },
+   {
+    "q": "Was macht das Gehirn laut Text im Schlaf?",
+    "e": "What does the brain do during sleep, according to the text?",
+    "o": [
+     "Es festigt Gelerntes und entsorgt Abfallstoffe",
+     "Es ruht vollständig",
+     "Es produziert neue Zellen im Körper",
+     "Es plant den nächsten Tag"
+    ]
+   },
+   {
+    "q": "Warum haben Jugendliche Probleme mit frühen Schulzeiten?",
+    "e": "Why do teenagers have problems with early school hours?",
+    "o": [
+     "Sie schlafen aus biologischen Gründen später ein",
+     "Sie spielen zu lange am Handy",
+     "Sie brauchen weniger Schlaf",
+     "Sie haben zu viele Hausaufgaben"
+    ]
+   },
+   {
+    "q": "Was berichten Schulen mit späterem Unterrichtsbeginn?",
+    "e": "What do schools with a later start report?",
+    "o": [
+     "Aufmerksamere Schüler und bessere Noten",
+     "Mehr Verspätungen",
+     "Kürzere Schultage",
+     "Unzufriedene Eltern"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-c1-erinnerung",
+  "level": "C1",
+  "title": "Stolpersteine",
+  "title_en": "Stumbling stones",
+  "sentences": [
+   {
+    "t": "Wer durch deutsche Städte geht, stößt mitunter auf kleine Messingplatten, die in den Gehweg eingelassen sind.",
+    "e": "Anyone walking through German towns may come across small brass plates set into the pavement."
+   },
+   {
+    "t": "Diese sogenannten Stolpersteine erinnern an Menschen, die während der NS-Zeit verfolgt, deportiert oder ermordet wurden.",
+    "e": "These so-called stumbling stones commemorate people who were persecuted, deported or murdered during the Nazi era."
+   },
+   {
+    "t": "Jeder Stein trägt den Namen, das Geburtsjahr und das Schicksal einer Person und liegt vor dem Haus, in dem sie zuletzt freiwillig gewohnt hat.",
+    "e": "Each stone bears the name, year of birth and fate of one person and lies in front of the house where they last lived by choice."
+   },
+   {
+    "t": "Das Projekt, das ein Künstler in den Neunzigerjahren ins Leben rief, umfasst mittlerweile zehntausende Steine in ganz Europa.",
+    "e": "The project, launched by an artist in the 1990s, now comprises tens of thousands of stones across Europe."
+   },
+   {
+    "t": "Sein Grundgedanke ist, das Gedenken aus abstrakten Zahlen herauszulösen und in den Alltag zurückzuholen.",
+    "e": "Its basic idea is to free remembrance from abstract numbers and bring it back into everyday life."
+   },
+   {
+    "t": "Nicht alle begrüßen diese Form der Erinnerung: Manche empfinden es als unwürdig, dass Passanten buchstäblich über die Namen der Opfer hinweggehen.",
+    "e": "Not everyone welcomes this form of remembrance: some find it undignified that passers-by literally walk over the victims' names."
+   },
+   {
+    "t": "Befürworter entgegnen, dass man sich, um die Inschrift zu lesen, zwangsläufig verneigen müsse.",
+    "e": "Supporters reply that in order to read the inscription, one inevitably has to bow."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Woran erinnern die Stolpersteine?",
+    "e": "What do the stumbling stones commemorate?",
+    "o": [
+     "An Opfer der NS-Zeit",
+     "An berühmte Künstler",
+     "An alte Stadtmauern",
+     "An Kriegssoldaten"
+    ]
+   },
+   {
+    "q": "Wo liegt ein Stolperstein?",
+    "e": "Where is a stumbling stone placed?",
+    "o": [
+     "Vor dem letzten frei gewählten Wohnort der Person",
+     "Auf einem Friedhof",
+     "In einem Museum",
+     "Vor dem Rathaus"
+    ]
+   },
+   {
+    "q": "Was ist der Grundgedanke des Projekts?",
+    "e": "What is the basic idea of the project?",
+    "o": [
+     "Das Gedenken in den Alltag zurückholen",
+     "Touristen in die Städte locken",
+     "Straßen schöner machen",
+     "Geld für Museen sammeln"
+    ]
+   },
+   {
+    "q": "Wie antworten Befürworter auf die Kritik?",
+    "e": "How do supporters respond to the criticism?",
+    "o": [
+     "Zum Lesen muss man sich verneigen",
+     "Die Steine sind sehr teuer",
+     "Niemand bemerkt die Steine",
+     "Die Opfer wollten es so"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-c1-wahl",
+  "level": "C1",
+  "title": "Die Qual der Wahl",
+  "title_en": "Spoilt for choice",
+  "sentences": [
+   {
+    "t": "Gemeinhin gilt eine große Auswahl als Ausdruck von Freiheit und Wohlstand.",
+    "e": "A wide choice is commonly regarded as an expression of freedom and prosperity."
+   },
+   {
+    "t": "Psychologische Experimente legen jedoch nahe, dass zu viele Optionen eher lähmen als befreien.",
+    "e": "Psychological experiments suggest, however, that too many options paralyse rather than liberate."
+   },
+   {
+    "t": "In einer viel zitierten Studie wurden Kunden in einem Supermarkt entweder sechs oder vierundzwanzig Marmeladensorten angeboten.",
+    "e": "In a much-cited study, customers in a supermarket were offered either six or twenty-four kinds of jam."
+   },
+   {
+    "t": "Zwar blieben am größeren Stand mehr Menschen stehen, gekauft wurde jedoch deutlich häufiger am kleineren.",
+    "e": "Although more people stopped at the larger stand, purchases were made far more often at the smaller one."
+   },
+   {
+    "t": "Die Forscher erklärten dies damit, dass die Angst, eine falsche Entscheidung zu treffen, mit der Zahl der Möglichkeiten wächst.",
+    "e": "The researchers explained this by saying that the fear of making the wrong decision grows with the number of possibilities."
+   },
+   {
+    "t": "Hinzu komme, dass man nach einer Wahl umso unzufriedener sei, je mehr Alternativen man ausgeschlagen habe.",
+    "e": "On top of this, they argued, the more alternatives one has turned down, the less satisfied one is after choosing."
+   },
+   {
+    "t": "Spätere Untersuchungen konnten den Effekt allerdings nicht immer bestätigen, was darauf hindeutet, dass er stark vom Kontext abhängt.",
+    "e": "Later studies, however, could not always confirm the effect, which suggests that it depends heavily on context."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Was legen die Experimente nahe?",
+    "e": "What do the experiments suggest?",
+    "o": [
+     "Zu viele Optionen können lähmen",
+     "Mehr Auswahl macht immer glücklicher",
+     "Menschen mögen keine Marmelade",
+     "Kleine Läden sind teurer"
+    ]
+   },
+   {
+    "q": "Was geschah am Stand mit vierundzwanzig Sorten?",
+    "e": "What happened at the stand with twenty-four kinds?",
+    "o": [
+     "Mehr blieben stehen, aber weniger kauften",
+     "Es wurde am meisten gekauft",
+     "Niemand blieb stehen",
+     "Die Marmelade war ausverkauft"
+    ]
+   },
+   {
+    "q": "Wie erklärten die Forscher das Ergebnis?",
+    "e": "How did the researchers explain the result?",
+    "o": [
+     "Die Angst vor falschen Entscheidungen wächst",
+     "Die Preise waren zu hoch",
+     "Der Stand war schlecht sichtbar",
+     "Die Kunden hatten keine Zeit"
+    ]
+   },
+   {
+    "q": "Was zeigen spätere Untersuchungen?",
+    "e": "What do later studies show?",
+    "o": [
+     "Der Effekt hängt stark vom Kontext ab",
+     "Der Effekt ist noch stärker",
+     "Die Studie war gefälscht",
+     "Nur Kinder zeigen den Effekt"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "de-c1-ki",
+  "level": "C1",
+  "title": "Maschinen, die schreiben",
+  "title_en": "Machines that write",
+  "sentences": [
+   {
+    "t": "Seit Sprachmodelle in der Lage sind, Texte zu verfassen, die von menschlichen kaum zu unterscheiden sind, wird über ihre Folgen für Bildung und Arbeitswelt heftig gestritten.",
+    "e": "Since language models became able to write texts that are barely distinguishable from human ones, their consequences for education and work have been hotly debated."
+   },
+   {
+    "t": "Schulen stehen vor der Frage, wie sie Hausaufgaben bewerten sollen, wenn nicht mehr eindeutig ist, wer sie geschrieben hat.",
+    "e": "Schools face the question of how to assess homework when it is no longer clear who wrote it."
+   },
+   {
+    "t": "Manche Lehrkräfte setzen deshalb verstärkt auf mündliche Prüfungen, andere integrieren die Werkzeuge bewusst in den Unterricht.",
+    "e": "Some teachers are therefore relying more on oral exams; others are deliberately integrating the tools into lessons."
+   },
+   {
+    "t": "In der Arbeitswelt wiederum hoffen Unternehmen auf Effizienzgewinne, während Beschäftigte in Übersetzung oder Journalismus um ihre Stellen bangen.",
+    "e": "In the working world, meanwhile, companies hope for efficiency gains, while people working in translation or journalism fear for their jobs."
+   },
+   {
+    "t": "Fachleute warnen zudem davor, die scheinbare Sicherheit der Antworten mit Verlässlichkeit zu verwechseln, denn die Modelle erfinden mitunter Fakten.",
+    "e": "Experts also warn against confusing the apparent confidence of the answers with reliability, since the models sometimes invent facts."
+   },
+   {
+    "t": "Ob die Technologie letztlich eher als Werkzeug oder als Ersatz menschlicher Fähigkeiten dient, dürfte weniger von ihr selbst abhängen als davon, wie die Gesellschaft sie einsetzt.",
+    "e": "Whether the technology ultimately serves more as a tool or as a replacement for human abilities is likely to depend less on the technology itself than on how society uses it."
+   }
+  ],
+  "questions": [
+   {
+    "q": "Vor welchem Problem stehen Schulen?",
+    "e": "What problem do schools face?",
+    "o": [
+     "Unklar ist, wer Hausaufgaben geschrieben hat",
+     "Es gibt zu wenige Computer",
+     "Schüler lesen nicht mehr",
+     "Lehrkräfte verlieren ihre Stelle"
+    ]
+   },
+   {
+    "q": "Wie reagieren manche Lehrkräfte?",
+    "e": "How do some teachers react?",
+    "o": [
+     "Mit mehr mündlichen Prüfungen",
+     "Sie verbieten das Internet",
+     "Sie geben keine Noten mehr",
+     "Sie kündigen"
+    ]
+   },
+   {
+    "q": "Wovor warnen Fachleute?",
+    "e": "What do experts warn about?",
+    "o": [
+     "Sichere Antworten mit Verlässlichkeit zu verwechseln",
+     "Zu viel Geld für Technik auszugeben",
+     "Computer zu oft auszuschalten",
+     "Texte zu lang zu schreiben"
+    ]
+   },
+   {
+    "q": "Wovon hängt die Rolle der Technologie laut Text ab?",
+    "e": "According to the text, what does the technology's role depend on?",
+    "o": [
+     "Davon, wie die Gesellschaft sie einsetzt",
+     "Von der Technik selbst",
+     "Von den Preisen",
+     "Von der Politik anderer Länder"
+    ]
+   }
+  ]
+ }
+]

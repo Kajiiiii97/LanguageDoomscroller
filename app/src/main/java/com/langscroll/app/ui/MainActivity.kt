@@ -1,7 +1,6 @@
 package com.langscroll.app.ui
 
 import android.os.Bundle
-import android.view.WindowManager
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
@@ -17,7 +16,6 @@ class MainActivity : ComponentActivity() {
             statusBarStyle = SystemBarStyle.dark(android.graphics.Color.BLACK),
             navigationBarStyle = SystemBarStyle.dark(android.graphics.Color.BLACK),
         )
-        window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         setContent {
             MaterialTheme(
                 colorScheme = darkColorScheme(
@@ -29,7 +27,7 @@ class MainActivity : ComponentActivity() {
                     surfaceContainerLow = Color(0xFF111114),
                 ),
             ) {
-                FeedScreen()
+                ReaderScreen()
             }
         }
     }
