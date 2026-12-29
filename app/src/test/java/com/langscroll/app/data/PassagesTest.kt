@@ -43,4 +43,21 @@ class PassagesTest {
         val positions = a.flatMap { p -> p.questions.map { it.answer } }.toSet()
         assertTrue("answers should land in different positions", positions.size >= 3)
     }
+
+    @Test
+    fun everyWordIsTappableAndTokensRebuildTheSentence() {
+        for (lang in LearnLanguage.entries) {
+            for (p in PassageLibrary.parse(raw(lang), lang)) {
+                for (s in p.sentences) {
+                    assertEquals(p.id, s.text, s.tokens.joinToString("") { it.text })
+                    val words = s.tokens.filter { it.word != null }
+                    assertTrue("${p.id}: ${s.text}", words.isNotEmpty())
+                    // anything with letters or kana/kanji in it should be a word with a meaning
+                    s.tokens.filter { it.word == null }.forEach {
+                        assertTrue("${p.id}: untappable '${it.text}'", it.text.none { c -> c.isLetter() })
+                    }
+                }
+            }
+        }
+    }
 }

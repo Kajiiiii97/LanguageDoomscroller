@@ -1,6 +1,7 @@
 package com.langscroll.app.ui
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -20,6 +21,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -48,12 +53,29 @@ fun SavedScreen(onClose: () -> Unit) {
                 IconButton(onClick = onClose) {
                     Icon(Icons.AutoMirrored.Filled.ArrowBack, "Back", tint = Color.White)
                 }
-                Text("Saved sentences", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
+                Text("Saved", color = Color.White, fontSize = 20.sp, fontWeight = FontWeight.Bold)
             }
-            if (Prefs.saved.isEmpty()) {
+            var words by remember { mutableStateOf(true) }
+            Row(Modifier.padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                listOf(true to "Words", false to "Sentences").forEach { (w, label) ->
+                    val n = Prefs.saved.count { it.isWord == w }
+                    Box(
+                        Modifier
+                            .clip(RoundedCornerShape(50))
+                            .background(if (words == w) Accent else Color(0xFF1C1C21))
+                            .clickable { words = w }
+                            .padding(horizontal = 14.dp, vertical = 6.dp)
+                    ) {
+                        Text("$label ($n)", color = Color.White, fontSize = 14.sp, fontWeight = FontWeight.SemiBold)
+                    }
+                }
+            }
+            val list = Prefs.saved.filter { it.isWord == words }
+            if (list.isEmpty()) {
                 Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
                     Text(
-                        "Tap a sentence in a passage, then the bookmark button, to save it here.",
+                        if (words) "Tap a word in a passage, then the bookmark button, to save it here."
+                        else "Tap a word in a passage, then the bookmark next to the sentence, to save the whole sentence.",
                         color = Color(0xFF999999),
                     )
                 }
@@ -62,7 +84,7 @@ fun SavedScreen(onClose: () -> Unit) {
                     contentPadding = PaddingValues(12.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp),
                 ) {
-                    items(Prefs.saved, key = { it.text }) { s ->
+                    items(list, key = { it.key }) { s ->
                         Row(
                             Modifier
                                 .fillMaxWidth()
@@ -75,6 +97,9 @@ fun SavedScreen(onClose: () -> Unit) {
                                 Text(s.text, color = Color.White, fontSize = 18.sp)
                                 if (s.reading != null) Text(s.reading, color = Color(0xFF8A8A90), fontSize = 12.sp)
                                 Text(s.english, color = Highlight, fontSize = 14.sp)
+                                if (s.context != null) {
+                                    Text(s.context, color = Color(0xFFBBBBC2), fontSize = 12.sp, maxLines = 2)
+                                }
                                 Text(
                                     "${LearnLanguage.fromCode(s.language).flag} ${s.passageTitle}",
                                     color = Color(0xFF777777), fontSize = 11.sp, maxLines = 1,

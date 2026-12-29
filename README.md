@@ -18,6 +18,7 @@ Passages live in `tools/passages_ja.py` and `tools/passages_de.py`. The first op
 question is the correct one (the app shuffles them). After editing, run:
 
 ```
+pip install -r tools/requirements.txt
 python3 tools/build_passages.py
 ```
 
@@ -34,3 +35,10 @@ reading, then writes `app/src/main/assets/passages/*.json`.
 ## Download
 
 Latest APK: https://github.com/Kajiiiii97/LanguageDoomscroller/raw/claude/determined-curie-j4je35/apk/LangScroll.apk
+
+## Tapping words
+
+Every word in a passage can be tapped to see its meaning (and its kana reading and dictionary form for Japanese).
+`tools/words.py` splits the sentences into words: SudachiPy for Japanese, simplemma for German base forms.
+The meanings live in `tools/glossary_ja.txt` and `tools/glossary_de.txt`. The build fails and lists any word that
+has no meaning yet, so new passages need their new words added there.

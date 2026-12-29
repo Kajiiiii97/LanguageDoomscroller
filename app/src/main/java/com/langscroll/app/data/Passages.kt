@@ -21,8 +21,22 @@ enum class Level(val jlpt: String) {
     fun label(lang: LearnLanguage) = if (lang == LearnLanguage.JAPANESE) "$name · $jlpt" else name
 }
 
-/** One sentence of a passage. [reading] is the kana reading for Japanese sentences with kanji. */
-data class Sentence(val text: String, val english: String, val reading: String?)
+/** What a tappable word means. [dictForm] is the base form when it differs from the word as written. */
+data class Word(val meaning: String, val dictForm: String?, val dictReading: String?)
+
+/** A piece of a sentence: a tappable [word], or punctuation and spaces when [word] is null. */
+data class Token(val text: String, val word: Word?, val reading: String?)
+
+/**
+ * One sentence of a passage. [reading] is the kana reading for Japanese sentences with kanji.
+ * [tokens] split the text into words; joined together they give back [text].
+ */
+data class Sentence(
+    val text: String,
+    val english: String,
+    val reading: String?,
+    val tokens: List<Token> = listOf(Token(text, null, null)),
+)
 
 /** A multiple-choice question. Options are already shuffled; [answer] indexes into them. */
 data class Question(
@@ -61,6 +75,9 @@ object PassageLibrary {
             val o = arr.getJSONObject(i)
             val id = o.getString("id")
             val rnd = Random(id.hashCode())
+            val words = (o.optJSONArray("words") ?: JSONArray()).objects().map {
+                Word(it.getString("m"), it.optString("d").ifBlank { null }, it.optString("dr").ifBlank { null })
+            }
             Passage(
                 id = id,
                 language = lang,
@@ -68,7 +85,14 @@ object PassageLibrary {
                 title = o.getString("title"),
                 titleEnglish = o.optString("title_en"),
                 sentences = o.getJSONArray("sentences").objects().map {
-                    Sentence(it.getString("t"), it.getString("e"), it.optString("r").ifBlank { null })
+                    val text = it.getString("t")
+                    val k = it.optJSONArray("k")
+                    val tokens = if (k == null) listOf(Token(text, null, null)) else List(k.length()) { i ->
+                        val a = k.optJSONArray(i)
+                        if (a == null) Token(k.getString(i), null, null)
+                        else Token(a.getString(0), words.getOrNull(a.getInt(1)), a.optString(2).ifBlank { null })
+                    }
+                    Sentence(text, it.getString("e"), it.optString("r").ifBlank { null }, tokens)
                 },
                 questions = o.getJSONArray("questions").objects().map { q ->
                     val opts = q.getJSONArray("o").let { a -> List(a.length()) { a.getString(it) } }

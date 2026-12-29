@@ -1,0 +1,952 @@
+# German word meanings for the tappable words in the passages.
+# "base = meaning" is looked up by the dictionary form, "form > base" fixes the lemmatizer.
+
+# lemmatizer fixes
+Jeden > jeder
+gegessen > essen
+fällt > fallen
+heiße > heißen
+schicken > schicken
+vermisst > vermissen
+riskiert > riskieren
+entsorgt > entsorgen
+deportiert > deportieren
+Erlebtes > Erlebtes
+Gelerntes > Gelerntes
+Große > groß
+Spätere > später
+Manche > mancher
+Andere > anderer
+Fachleute > Fachleute
+Passanten > Passant
+Entscheidend > entscheidend
+Sinnvoller > sinnvoll
+lieber > lieber
+gesünder > gesund
+Mias > Mia
+Mittags > mittags
+Hause > Hause
+Ausgeruhte > ausgeruht
+Einzelnen > Einzelne
+Laut > laut
+Lange > lange
+Erwachsene > Erwachsene
+Jugendliche > Jugendliche
+Beschäftigte > Beschäftigte
+geehrte > geehrt
+Letzten > letzter
+letzten > letzter
+letztem > letzter
+Mehrere > mehrere
+mehrere > mehrere
+Nudeln > Nudel
+Kleidertauschpartys > Kleidertauschparty
+Modeketten > Modekette
+Halsschmerzen > Halsschmerzen
+Grüßen > Gruß
+nächstes > nächster
+erste > erster
+ersten > erster
+einzutreten > eintreten
+aufzuhören > aufhören
+Zu > zu
+gelesen > lesen
+vierzig > vierzig
+bitte > bitten
+wohl > wohl
+weiß > wissen
+gilt > gelten
+galt > gelten
+
+# function words
+der = the (masc.); also "who / which / that" in a relative clause
+sein = to be; also "his / its"
+und = and
+in = in, into
+sie = she; they; (Sie) you (formal)
+haben = to have; helps form the past ("hat gemacht")
+ein = a, an; one
+ihr = her; their; (Ihr) your (formal)
+er = he; it (for masculine nouns)
+sehr = very
+gern = gladly; "etwas gern tun" = to like doing something
+am = an dem: at the, on the ("am Wochenende")
+mit = with; by (train, bus)
+im = in dem: in the
+jeder = every, each
+um = at (time: "um sieben Uhr"); around; "um ... zu" = in order to
+auf = on, onto; open; up
+zur = zu der: to the
+nach = after; to (a city/country); "nach Hause" = home
+ins = in das: into the
+es = it; "es gibt" = there is / there are
+kein = no, not a, none
+mehr = more; "nicht mehr" = no longer
+dann = then
+dort = there
+alle = all, everyone; "alles" = everything
+zusammen = together
+ich = I
+mein = my
+aber = but
+denn = because (joins two main clauses)
+auch = also, too
+viel = much, a lot; "viele" = many
+an = at, on (a side), by
+zu = to; too (zu kalt); closed; "zu Hause" = at home
+obwohl = although
+ganz = whole, entire; quite
+deshalb = that's why, therefore
+über = over, about, above
+schon = already
+aus = from, out of; made of
+weil = because (verb goes to the end)
+seit = since, for (time)
+dass = that (conjunction)
+außerdem = besides, also
+gegen = against; around (time)
+für = for
+damit = so that; with it
+als = when (in the past); as; than
+so = so, like this
+zuerst = first, at first
+nichts = nothing
+bis = until, till; by
+nachts = at night
+neben = next to, beside
+früher = earlier; in the past, used to
+insgesamt = in total, altogether
+wenn = when, whenever; if
+sich = oneself, himself, herself, themselves
+paar = "ein paar" = a few, a couple
+jetzt = now
+nur = only, just
+noch = still; yet; "noch nie" = never yet
+dieser = this, these
+vorher = before, beforehand
+vor = before, in front of; ago ("vor zwei Monaten")
+von = from, of, by
+niemand = nobody, no one
+besonders = especially, particularly
+etwas = something; a little
+inzwischen = meanwhile; by now
+immer = always; "immer mehr" = more and more
+oft = often
+wie = how; like, as
+sondern = but rather (after "nicht")
+trotzdem = still, nevertheless
+mancher = some, many a
+sodass = so that
+zwischen = between
+einige = some, a few
+bei = at, with, near; at someone's place
+oder = or
+falls = in case, if
+was = what; something
+darauf = on it; to it, for it
+dabei = while doing so; at the same time
+sogar = even
+allerdings = however, though
+solcher = such
+solange = as long as
+man = one, you, people (in general)
+danach = afterwards, after that
+etwa = about, roughly; for example
+ohne = without
+nie = never
+wenig = little, few; "weniger" = less, fewer
+hinzu = in addition ("hinzu kommen" = on top of that come...)
+darin = in it, in that
+zwar = "zwar ... aber" = admittedly ... but
+doch = but, yet; after all
+hin = there, towards
+zum = zu dem: to the, for the
+wer = who; whoever
+wieder = again
+dafür = for it; in return; on the other hand
+während = while; during
+zudem = moreover, in addition
+durch = through, by
+umso = all the more ("je ... umso" = the more ... the more)
+je = the (more); each, per
+entgegen = against, contrary to
+keineswegs = by no means, not at all
+lediglich = merely, only
+längst = long since, for a long time
+rund = round; around, about (numbers)
+höchst = highly, extremely
+dazu = to it, for it; in addition
+daraufhin = as a result, thereupon
+mitunter = sometimes, at times
+zuletzt = last, finally; most recently
+mittlerweile = by now, meanwhile
+buchstäblich = literally
+zwangsläufig = inevitably, necessarily
+gemeinhin = commonly, generally
+nahe = near, close; "nahelegen" = to suggest
+eher = rather, more likely
+entweder = "entweder ... oder" = either ... or
+vom = von dem: from the, of the
+ob = whether, if
+davor = before it; "warnen davor" = warn against it
+davon = of it, from it
+letztlich = ultimately, in the end
+wiederum = in turn, on the other hand
+verstärkt = increasingly, more strongly
+eindeutig = clearly, unambiguously
+jedoch = however
+bereits = already
+daher = therefore, that's why
+innerhalb = within
+pro = per
+morgens = in the mornings
+abends = in the evenings
+mittags = at noon, at lunchtime
+tagsüber = during the day
+anfangs = at first, initially
+manchmal = sometimes
+genauso = just the same, just as
+allein = alone
+selbst = self (myself, himself...); even
+tatsächlich = actually, indeed
+gleichzeitig = at the same time
+regelrecht = downright, real
+gewissermaßen = so to speak, in a way
+fast = almost
+kaum = hardly, barely
+leider = unfortunately
+heute = today
+gestern = yesterday
+plötzlich = suddenly
+ziemlich = quite, fairly
+direkt = directly, right (by)
+fern = far; "fernsehen" = to watch TV
+schlicht = simply, plainly
+häufig = often, frequent
+selten = rare; rarely
+bewusst = consciously, deliberately
+eigentlich = actually, really
+wohl = probably; well
+hundertmal = a hundred times
+zweimal = twice
+dauerhaft = permanently, lasting
+lieber = rather, preferably ("lieber tun" = prefer to do)
+Hause = "nach Hause" = home; "zu Hause" = at home
+
+# numbers and time
+zwanzig = twenty
+zehn = ten
+sieben = seven
+acht = eight
+fünf = five
+elf = eleven
+sechs = six
+zwei = two
+zwölf = twelve
+fünfundzwanzig = twenty-five
+drei = three
+dreißig = thirty
+neun = nine
+vierzig = forty
+achtzehn = eighteen
+vier = four
+tausend = thousand
+hundert = hundred
+vierundzwanzig = twenty-four
+Zehntausend = ten thousand; "zehntausende" = tens of thousands
+halb = half
+Uhr = o'clock; clock (die)
+Euro = euro (der)
+Grad = degree(s) (der)
+Liter = litre (der)
+Drittel = third (das)
+Stunde = hour (die)
+Minute = minute (die)
+Woche = week (die)
+Monat = month (der)
+Jahr = year (das)
+Tag = day (der)
+Mal = time, occasion (das): "zum ersten Mal" = for the first time
+Samstag = Saturday (der)
+Sonntag = Sunday (der)
+Dienstag = Tuesday (der)
+Freitag = Friday (der)
+Mai = May (der)
+Sommer = summer (der)
+Morgen = morning (der); "morgen" = tomorrow
+Abend = evening (der)
+Mittag = noon, midday (der)
+Vormittag = morning, before noon (der)
+Wochenende = weekend (das)
+Anfang = beginning, start (der)
+Ende = end (das)
+Zeit = time (die)
+Siebzigerjahre = the seventies (die)
+Neunzigerjahre = the nineties (die)
+
+# names and places
+Maria = Maria (name)
+Hamburg = Hamburg (city)
+Peter = Peter (name)
+Anna = Anna (name)
+Lena = Lena (name)
+Tom = Tom (name)
+Sara = Sara (name)
+Jonas = Jonas (name)
+Emma = Emma (name)
+Leipzig = Leipzig (city)
+Paul = Paul (name)
+Mia = Mia (name)
+Schneider = Schneider (family name)
+Ostsee = Baltic Sea (die)
+Ahmed = Ahmed (name)
+Frankfurt = Frankfurt (city)
+Berger = Berger (family name)
+Spanien = Spain
+Julia = Julia (name)
+Lukas = Lukas (name)
+Sophie = Sophie (name)
+Klara = Klara (name)
+Berlin = Berlin (city)
+München = Munich
+Markus = Markus (name)
+Nina = Nina (name)
+Köln = Cologne
+Wagner = Wagner (family name)
+Sabine = Sabine (name)
+Koch = Koch (family name); cook (der)
+Deutschland = Germany
+Europa = Europe
+NS-Zeit = the Nazi era (die)
+
+# verbs
+wohnen = to live (somewhere)
+heißen = to be called
+kochen = to cook
+lesen = to read
+spielen = to play
+stehen = to stand; "aufstehen" = to get up
+trinken = to drink
+essen = to eat
+fahren = to go (by vehicle), to drive, to ride
+arbeiten = to work
+gehen = to go, to walk
+sehen = to see; "fernsehen" = to watch TV
+brauchen = to need
+kaufen = to buy
+geben = to give; "es gibt" = there is/are
+kosten = to cost
+heiß = hot
+scheinen = to shine; to seem
+schwimmen = to swim
+regnen = to rain
+bleiben = to stay, to remain
+backen = to bake
+kommen = to come
+springen = to jump
+wandern = to hike
+wollen = to want
+wiederkommen = to come back
+aufstehen = to get up
+zeigen = to show
+vorstellen = to introduce; "sich vorstellen" = to imagine
+begrüßen = to greet, to welcome
+sprechen = to speak
+können = can, to be able to
+helfen = to help
+anrufen = to call (on the phone)
+bekommen = to get, to receive
+müssen = must, to have to
+warten = to wait
+untersuchen = to examine
+sagen = to say
+sollen = should, to be supposed to
+verschreiben = to prescribe
+holen = to fetch, to pick up
+werden = to become; will (future); is done (passive)
+überraschen = to surprise
+einladen = to invite
+schmücken = to decorate
+angehen = to come on, to switch on (light)
+rufen = to call, to shout
+dauern = to last, to take (time)
+besuchen = to visit
+abfahren = to depart, to leave
+schreiben = to write
+sitzen = to sit
+erzählen = to tell
+finden = to find; to think, to consider
+fehlen = to be missing, to be lacking
+fallen = to fall; "schwer fallen" = to be hard (for someone)
+aufhören = to stop
+überlegen = to think about, to consider
+machen = to make, to do
+spazieren = "spazieren gehen" = to go for a walk
+ziehen = to move (house); to pull
+erwarten = to expect
+kennen = to know (a person or place)
+vorschlagen = to suggest
+eintreten = to join, to enter
+singen = to sing
+ausprobieren = to try out
+kennenlernen = to get to know, to meet
+unternehmen = to do (something together), to undertake
+fühlen = to feel
+vermissen = to miss
+suchen = to look for, to search
+bringen = to bring
+freuen = "sich freuen" = to be glad, to look forward to
+lernen = to learn
+stehlen = to steal
+unterstützen = to support
+bieten = to offer
+leasen = to lease
+bestellen = to order
+ankommen = to arrive
+beschädigen = to damage
+bitten = to ask (for), to request; "bitte" = please
+zurückzahlen = to pay back, to refund
+schicken = to send
+erhalten = to receive, to get
+wenden = "sich wenden an" = to turn to, to contact
+schauen = to look
+beginnen = to begin
+kontrollieren = to control
+verzichten = to do without, to give up
+berichten = to report
+schlafen = to sleep
+konzentrieren = "sich konzentrieren" = to concentrate
+lösen = to solve
+zurückfallen = to fall back
+einführen = to introduce
+testen = to test
+verlängern = to extend, to lengthen
+argumentieren = to argue
+steigen = to rise, to climb
+bedenken = to consider; "zu bedenken geben" = to point out
+lassen = to let, to allow; to leave
+verdichten = to compress, to intensify
+leiden = to suffer
+tragen = to wear; to carry
+wegwerfen = to throw away
+benötigen = to need, to require
+gewinnen = to win, to gain
+betonen = to emphasise
+bestehen = to exist; "bestehen in/darin" = to consist in
+glauben = to believe, to think
+verwirren = to confuse
+geraten = to get into (a situation)
+wissen = to know (a fact)
+mischen = to mix
+deuten = "hindeuten auf" = to point to, to indicate
+bestimmen = to determine; "bestimmte" = certain
+fördern = to promote, to encourage
+verwenden = to use
+hören = to hear, to listen
+verlieren = to lose
+bauen = to build
+verteuern = to make more expensive
+versuchen = to try
+gegensteuern = to counteract
+begrenzen = to limit
+bemängeln = to criticise, to complain about
+umgehen = to get around, to bypass; "umgehen mit" = to deal with
+nehmen = to take
+formulieren = to formulate, to put into words
+erlangen = to gain, to attain
+beruhen = "beruhen auf" = to be based on
+verdienen = to earn
+verweilen = to stay, to linger
+auslegen = to design (for)
+anstacheln = to spur on, to stir up
+halten = to hold; "halten für" = to consider
+verschlafen = to sleep through
+gelten = to be considered; to apply
+erholen = "sich erholen" = to recover, to rest
+belegen = to prove, to show
+sortieren = to sort
+festigen = to consolidate, to strengthen
+entsorgen = to dispose of
+ansammeln = to accumulate, to build up
+riskieren = to risk
+verschieben = to shift, to postpone
+neigen = "neigen zu" = to tend to
+einschlafen = to fall asleep
+kollidieren = to clash, to collide
+stoßen = "stoßen auf" = to come across, to meet with
+einlassen = to set into, to embed
+erinnern = to remind; "sich erinnern" = to remember
+verfolgen = to persecute; to follow
+deportieren = to deport
+ermorden = to murder
+liegen = to lie, to be located
+umfassen = to include, to comprise
+herauslösen = to detach, to pull out
+zurückholen = to bring back
+empfinden = to feel, to find
+hinweggehen = to walk over
+entgegnen = to reply, to counter
+verneigen = "sich verneigen" = to bow
+legen = to lay, to put; "nahelegen" = to suggest
+lähmen = to paralyse
+befreien = to free, to liberate
+zitieren = to quote, to cite
+anbieten = to offer
+erklären = to explain
+treffen = to meet; "eine Entscheidung treffen" = to make a decision
+wachsen = to grow
+ausschlagen = to turn down, to reject
+bestätigen = to confirm
+hindeuten = "hindeuten auf" = to point to, to suggest
+abhängen = "abhängen von" = to depend on
+verfassen = to write, to compose
+unterscheiden = to distinguish
+streiten = to argue, to quarrel
+bewerten = to grade, to assess
+setzen = to put, to set; "setzen auf" = to rely on
+integrieren = to integrate
+hoffen = to hope
+bangen = to fear for, to worry about
+warnen = to warn
+verwechseln = to confuse, to mix up
+erfinden = to invent, to make up
+dienen = to serve
+dürfen = may, to be allowed to; "dürfte" = is likely to
+einsetzen = to use, to deploy
+testen = to test
+lieb = dear, kind; "lieber" = rather
+
+# nouns
+Vater = father (der)
+Mutter = mother (die)
+Schwester = sister (die)
+Lehrer = teacher (der)
+Buch = book (das)
+Fußball = football, soccer (der)
+Park = park (der)
+Kaffee = coffee (der)
+Brot = bread (das)
+Käse = cheese (der)
+Bus = bus (der)
+Arbeit = work, job (die)
+Büro = office (das)
+Kollegin = colleague, female (die)
+Haus = house (das)
+Nudel = noodle; "Nudeln" = pasta (die)
+Bett = bed (das)
+Supermarkt = supermarket (der)
+Milch = milk (die)
+Ei = egg (das)
+Apfel = apple (der)
+Bäckerei = bakery (die)
+Brötchen = bread roll (das)
+Wohnung = flat, apartment (die)
+Zimmer = room (das)
+Küche = kitchen (die)
+Bad = bathroom (das)
+Wohnzimmer = living room (das)
+Sofa = sofa (das)
+Schlafzimmer = bedroom (das)
+Fenster = window (das)
+Balkon = balcony (der)
+Blume = flower (die)
+Lieblingsplatz = favourite spot (der)
+Sonne = sun (die)
+Freundin = (girl)friend, female friend (die)
+Fahrrad = bicycle (das)
+See = lake (der); sea (die)
+Eis = ice cream; ice (das)
+Karte = card; ticket; map (die); "Karten spielen" = to play cards
+Kuchen = cake (der)
+Bruder = brother (der)
+Besuch = visit (der); "zu Besuch kommen" = to come to visit
+Familie = family (die)
+Ferienwohnung = holiday flat (die)
+Strand = beach (der)
+Kind = child (das)
+Meer = sea (das)
+Wasser = water (das)
+Museum = museum (das)
+Schiff = ship (das)
+Fisch = fish (der)
+Restaurant = restaurant (das)
+Hafen = harbour, port (der)
+Arbeitstag = working day (der)
+Hotel = hotel (das)
+Chefin = boss, female (die)
+Frau = woman; Mrs; wife (die)
+Kollege = colleague (der)
+Rezeption = reception (die)
+Gast = guest (der)
+Problem = problem (das)
+Heizung = heating (die)
+Spanisch = Spanish (language)
+Halsschmerzen = sore throat (plural)
+Fieber = fever (das)
+Arzt = doctor (der)
+Termin = appointment (der)
+Wartezimmer = waiting room (das)
+Hals = throat, neck (der)
+Erkältung = cold (illness) (die)
+Tee = tea (der)
+Tablette = tablet, pill (die)
+Krankmeldung = sick note (die)
+Weg = way, path (der); "auf dem Weg" = on the way
+Apotheke = pharmacy (die)
+Geburtstag = birthday (der)
+Freund = friend; boyfriend (der)
+Kino = cinema (das)
+Licht = light (das)
+Überraschung = surprise (die)
+Schokoladenkuchen = chocolate cake (der)
+Musik = music (die)
+Party = party (die)
+Oma = grandma (die)
+Zugticket = train ticket (das)
+Zug = train (der)
+Verspätung = delay (die)
+Bahnhof = train station (der)
+Nachricht = message; news (die)
+Mann = man; husband (der)
+Stadt = city, town (die)
+Fahrt = journey, ride (die)
+Bahnsteig = platform (der)
+Homeoffice = working from home (das)
+Stau = traffic jam (der)
+Kontakt = contact (der)
+Laptop = laptop (der)
+Küchentisch = kitchen table (der)
+Regel = rule (die)
+Schreibtisch = desk (der)
+Gästezimmer = guest room (das)
+Computer = computer (der)
+Mittagspause = lunch break (die)
+Studium = (university) studies (das)
+Dorf = village (das)
+Kommilitonin = fellow student, female (die)
+Chor = choir (der)
+Leute = people (plural)
+Essen = food; meal (das)
+Herr = Mr; gentleman (der)
+Rente = retirement; pension (die)
+Beschäftigung = activity, occupation (die)
+Grundschule = primary school (die)
+Schwierigkeit = difficulty (die)
+Lesen = reading (das)
+Sprache = language (die)
+Deutsch = German (language)
+Comic = comic (der)
+Schulbuch = school book (das)
+Mensch = person, human (der); "Menschen" = people
+Auto = car (das)
+Parkplatz = parking space (der)
+Radweg = cycle path (der)
+Radfahrer = cyclist (der)
+Straße = street, road (die)
+Firma = company, firm (die)
+Mitarbeiter = employee (der)
+Abstellplatz = parking space (for bikes) (der)
+Dusche = shower (die)
+Dienstfahrrad = company bike (das)
+Dame = lady (die); "Sehr geehrte Damen und Herren" = Dear Sir or Madam
+Online-Shop = online shop (der)
+Kaffeemaschine = coffee machine (die)
+Website = website (die)
+Lieferung = delivery (die)
+Paket = parcel, package (das)
+Maschine = machine (die)
+Kundenservice = customer service (der)
+Geld = money (das)
+Antwort = answer, reply (die)
+Verbraucherzentrale = consumer advice centre (die)
+Gruß = greeting (der); "Mit freundlichen Grüßen" = Kind regards
+Studie = study (research) (die)
+Erwachsene = adults (plural)
+Smartphone = smartphone (das)
+Werkzeug = tool (das)
+Gewohnheit = habit (die)
+Reaktion = reaction (die)
+Auszeit = time out, break (die)
+Medium = medium; "soziale Medien" = social media (das)
+Teilnehmer = participant (der)
+Kritiker = critic (der)
+Pause = break, pause (die)
+Muster = pattern (das)
+Handy = mobile phone (das)
+Unternehmen = company, business (das)
+Vier-Tage-Woche = four-day week (die)
+Gehalt = salary (das)
+Befürworter = supporter, advocate (der)
+Ergebnis = result (das)
+Produktivität = productivity (die)
+Betrieb = company, business (der)
+Fachkraft = skilled worker (die)
+Skeptiker = sceptic (der)
+Modell = model (das)
+Branche = industry, sector (die)
+Krankenhaus = hospital (das)
+Pflege = care, nursing (die)
+Qualität = quality (die)
+Kleidung = clothing, clothes (die)
+Modekette = fashion chain (die)
+Kollektion = collection (die)
+Laden = shop (der)
+Folge = consequence; "in Folge" = in a row (die)
+Kleidungsstück = item of clothing (das)
+Umweltbelastung = environmental damage, pollution (die)
+Herstellung = production, manufacture (die)
+Baumwoll-T-Shirt = cotton T-shirt (das)
+Arbeitsbedingung = working condition (die)
+Produktionsland = country of production (das)
+Gegenbewegung = countermovement (die)
+Second-Hand-Laden = second-hand shop (der)
+Kleidertauschparty = clothes-swap party (die)
+Beliebtheit = popularity (die)
+Experte = expert (der)
+Schritt = step (der)
+Eltern = parents (plural)
+Landessprache = national language (die)
+Sorge = worry (die)
+Wort = word (das)
+Phase = phase (die)
+Mehrsprachigkeit = multilingualism (die)
+Fähigkeit = ability, skill (die)
+Beispiel = example (das); "zum Beispiel" = for example
+Wechsel = switch, change (der)
+Aufgabe = task (die)
+Situation = situation (die)
+Familiensprache = family language (die)
+Jugendalter = adolescence, teenage years (das)
+Geduld = patience (die)
+Besichtigung = viewing (of a flat) (die)
+Interessent = interested party, applicant (der)
+Grund = reason; ground (der)
+Baukosten = building costs (plural)
+Politik = politics; policy (die)
+Mietpreisbremse = rent cap (die)
+Mieterhöhung = rent increase (die)
+Vertrag = contract (der)
+Grundproblem = basic problem (das)
+Mangel = shortage, lack (der)
+Wohnraum = housing, living space (der)
+Wohngemeinschaft = shared flat (die)
+Umland = surrounding area (das)
+Pendelzeiten = commuting times (plural)
+Kauf = purchase; "in Kauf nehmen" = to accept, to put up with (der)
+Welt = world (die)
+Information = information (die)
+Überfluss = abundance, excess (der)
+Wissen = knowledge (das)
+Aufmerksamkeit = attention (die)
+Gut = good, asset (das)
+Gedanke = thought, idea (der)
+Digitalisierung = digitalisation (die)
+Aktualität = relevance, topicality (die)
+Plattform = platform (die)
+Geschäftsmodell = business model (das)
+Werbung = advertising (die)
+Nutzer = user (der)
+Oberfläche = interface; surface (die)
+Bedürfnis = need (das)
+Feed = feed (der)
+Belohnung = reward (die)
+Form = form, shape (die)
+Like = like (on social media) (das)
+Zusammenhang = context, connection (der)
+Entmündigung = loss of self-determination, incapacitation (die)
+Einzelne = the individual (der/die)
+Ware = goods, product (die)
+Angebot = offer, range on offer (das)
+Frage = question (die)
+Leben = life (das)
+Schlaf = sleep (der)
+Forschung = research (die)
+Rätsel = puzzle, mystery (das)
+Zustand = state, condition (der)
+Körper = body (der)
+Gehirn = brain (das)
+Erlebtes = what has been experienced
+Gelerntes = what has been learned
+Stoffwechselprodukt = metabolic waste product (das)
+Konzentrationsprobleme = concentration problems (plural)
+Sicht = view; "auf lange Sicht" = in the long run (die)
+Erkrankung = illness, disease (die)
+Schlafbedürfnis = need for sleep (das)
+Lauf = course; "im Laufe" = in the course of (der)
+Jugendliche = young people, teenagers (plural)
+Schulzeit = school hours (die)
+Schule = school (die)
+Unterrichtsbeginn = start of lessons (der)
+Schüler = pupil, student (der)
+Note = grade, mark (die)
+Messingplatte = brass plate (die)
+Gehweg = pavement, sidewalk (der)
+Stolperstein = "stumbling stone", a small memorial plaque (der)
+Stein = stone (der)
+Name = name (der)
+Geburtsjahr = year of birth (das)
+Schicksal = fate (das)
+Person = person (die)
+Projekt = project (das)
+Künstler = artist (der)
+Grundgedanke = basic idea (der)
+Gedenken = remembrance (das)
+Zahl = number (die)
+Alltag = everyday life (der)
+Erinnerung = memory, remembrance (die)
+Passant = passer-by (der)
+Opfer = victim (das)
+Inschrift = inscription (die)
+Auswahl = choice, selection (die)
+Ausdruck = expression (der)
+Freiheit = freedom (die)
+Wohlstand = prosperity (der)
+Experiment = experiment (das)
+Option = option (die)
+Kunde = customer (der)
+Marmeladensorte = kind of jam (die)
+Stand = stand, stall (der)
+Forscher = researcher (der)
+Angst = fear (die)
+Entscheidung = decision (die)
+Möglichkeit = possibility (die)
+Wahl = choice (die)
+Alternative = alternative (die)
+Untersuchung = study, investigation (die)
+Effekt = effect (der)
+Kontext = context (der)
+Sprachmodell = language model (das)
+Lage = position; "in der Lage sein" = to be able to (die)
+Text = text (der)
+Bildung = education (die)
+Arbeitswelt = world of work (die)
+Hausaufgabe = homework (die)
+Lehrkraft = teacher (die)
+Prüfung = exam (die)
+Unterricht = lessons, teaching (der)
+Effizienzgewinn = efficiency gain (der)
+Beschäftigte = employees (plural)
+Übersetzung = translation (die)
+Journalismus = journalism (der)
+Stelle = job, position; place (die)
+Fachleute = experts (plural)
+Sicherheit = certainty; safety (die)
+Verlässlichkeit = reliability (die)
+Faktum = fact; "Fakten" = facts (das)
+Technologie = technology (die)
+Ersatz = replacement, substitute (der)
+Gesellschaft = society (die)
+
+# adjectives and adverbs
+alt = old
+billig = cheap
+klein = small, little
+schön = beautiful, nice
+groß = big, large, tall
+hell = bright, light
+warm = warm
+kalt = cold
+frisch = fresh
+nächster = next
+erster = first
+letzter = last
+nervös = nervous
+freundlich = friendly; "mit freundlichen Grüßen" = kind regards
+kaputt = broken
+müde = tired
+zufrieden = satisfied, happy
+anderer = other, different
+dunkel = dark
+ideal = ideal
+schwer = hard, difficult; heavy
+schwierig = difficult
+laut = loud, noisy; according to (laut + noun)
+anonym = anonymous
+gut = good, well
+schnell = fast, quick
+sinnvoll = meaningful, sensible
+langweilig = boring
+spannend = exciting
+meist = most; "die meisten" = most (people)
+deutsch = German
+gesund = healthy
+sicher = safe; sure
+günstig = cheap, affordable
+geehrt = honoured; "Sehr geehrte ..." = Dear ... (formal letter)
+neu = new
+aktuell = current, recent
+praktisch = practical, handy
+entscheidend = crucial, decisive
+sogenannt = so-called
+digital = digital
+sozial = social
+lang = long
+fest = fixed, firm
+voll = full
+übrig = remaining, left over
+ausgeruht = rested
+produktiv = productive
+krank = ill, sick
+gleich = same; right away
+leicht = easy; light
+geeignet = suitable
+schlecht = bad
+wirksam = effective
+lange = for a long time
+zweisprachig = bilingual
+normal = normal
+geistig = mental, intellectual
+regelmäßig = regular(ly)
+echt = real, genuine
+unbegründet = unfounded
+bezahlbar = affordable
+zusätzlich = additional(ly)
+stark = strong
+jung = young
+weich = soft; "ausweichen" = to dodge
+vorhanden = available, present
+menschlich = human
+knapp = scarce, limited
+ungeahnt = unexpected, undreamt-of
+folglich = consequently
+endlos = endless
+unregelmäßig = irregular
+schleichend = creeping, gradual
+wehrlos = defenceless
+unstrittig = undisputed
+rein = purely; clean
+privat = private
+passiv = passive
+aktiv = active
+ernsthaft = serious
+bemerkenswert = remarkable
+biologisch = biological
+spät = late
+früh = early
+aufmerksam = attentive
+freiwillig = voluntary
+abstrakt = abstract
+unwürdig = undignified, unworthy
+deutlich = clearly, distinctly
+falsch = wrong
+unzufrieden = dissatisfied
+heftig = fierce, heavy
+mündlich = oral, spoken
+scheinbar = seeming, apparent
+psychologisch = psychological
+enorm = enormous
+einzig = single, only
+mehrere = several
+
+# passage specific
+de-c1-schlaf:verschläft = sleeps away (verschlafen)
+beim = bei dem: at the, while (doing)
+nicht = not
+merken = to notice
+erst = only, not until; first
+entscheiden = to decide
+ausgeruhte > ausgeruht
+darunter = under it; among them
+beide = both
+unser = our
+später = later

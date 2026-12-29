@@ -23,6 +23,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.BookmarkAdd
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.filled.Translate
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
@@ -55,6 +56,8 @@ import com.langscroll.app.data.LearnLanguage
 import com.langscroll.app.data.Passage
 import com.langscroll.app.data.Prefs
 import com.langscroll.app.data.SavedSentence
+import com.langscroll.app.data.Sentence
+import com.langscroll.app.data.Token
 
 private val Good = Color(0xFF3DDC84)
 private val Bad = Color(0xFFFF5370)
@@ -66,9 +69,10 @@ fun PassagePage(
     answers: List<Int?>,
     onAnswers: (List<Int?>) -> Unit,
     modifier: Modifier = Modifier.fillMaxSize(),
+    initialWord: Pair<Int, Int>? = null,
 ) {
     Column(modifier) {
-        PassageText(passage, Modifier.weight(1f))
+        PassageText(passage, Modifier.weight(1f), initialWord)
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF26262C)))
         QuestionPanel(passage, answers, onAnswers, Modifier.weight(1f))
     }
@@ -76,100 +80,186 @@ fun PassagePage(
 
 // ---------------------------------------------------------------- top half: the passage
 
+/** Which word is selected: sentence index and token index inside it. */
+private data class Pick(val sentence: Int, val token: Int)
+
 @Composable
-private fun PassageText(passage: Passage, modifier: Modifier) {
-    val context = LocalContext.current
+private fun PassageText(passage: Passage, modifier: Modifier, initialWord: Pair<Int, Int>?) {
     val scale = Prefs.textScale
     val japanese = passage.language == LearnLanguage.JAPANESE
-    var selected by remember(passage.id) { mutableIntStateOf(-1) }
+    var pick by remember(passage.id) { mutableStateOf(initialWord?.let { Pick(it.first, it.second) }) }
     var showAll by remember(passage.id) { mutableStateOf(Prefs.showEnglish) }
     LaunchedEffect(Prefs.showEnglish) { showAll = Prefs.showEnglish }
+    val onWord: (Pick) -> Unit = { pick = if (pick == it) null else it }
 
-    Column(
-        modifier
-            .fillMaxWidth()
-            .verticalScroll(rememberScrollState())
-            .padding(horizontal = 18.dp, vertical = 12.dp),
-    ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Box(
-                Modifier
-                    .clip(RoundedCornerShape(6.dp))
-                    .background(Accent.copy(alpha = 0.18f))
-                    .padding(horizontal = 8.dp, vertical = 2.dp)
-            ) {
-                Text(passage.level.label(passage.language), color = Accent, fontSize = 12.sp, fontWeight = FontWeight.Bold)
-            }
-            Spacer(Modifier.width(10.dp))
-            Column(Modifier.weight(1f)) {
-                Text(passage.title, color = Color.White, fontSize = (19 * scale).sp, fontWeight = FontWeight.Bold)
-                if (showAll && passage.titleEnglish.isNotEmpty()) {
-                    Text(passage.titleEnglish, color = Highlight, fontSize = 13.sp)
-                }
-            }
-            IconButton(onClick = { showAll = !showAll; selected = -1 }) {
-                Icon(
-                    Icons.Filled.Translate, "Show English",
-                    tint = if (showAll) Accent else Color.White,
-                )
-            }
-        }
-        Spacer(Modifier.height(10.dp))
-
-        if (showAll) {
-            // Sentence by sentence with the English underneath.
-            passage.sentences.forEach { s ->
-                Text(s.text, color = Color.White, fontSize = (18 * scale).sp, lineHeight = (28 * scale).sp)
-                if (s.reading != null) {
-                    Text(s.reading, color = Muted, fontSize = (12 * scale).sp)
-                }
-                Text(s.english, color = Highlight, fontSize = (14 * scale).sp, lineHeight = (19 * scale).sp)
-                Spacer(Modifier.height(10.dp))
-            }
-        } else {
-            // One flowing paragraph; tap a sentence to look it up.
-            val text = buildAnnotatedString {
-                passage.sentences.forEachIndexed { i, s ->
-                    if (i > 0 && !japanese) append(" ")
-                    withLink(
-                        LinkAnnotation.Clickable(
-                            tag = "s$i",
-                            styles = TextLinkStyles(style = SpanStyle(color = Color.White)),
-                            linkInteractionListener = { selected = if (selected == i) -1 else i },
-                        )
-                    ) {
-                        if (i == selected) {
-                            withStyle(SpanStyle(background = Accent.copy(alpha = 0.35f))) { append(s.text) }
-                        } else append(s.text)
-                    }
-                }
-            }
-            Text(text, color = Color.White, fontSize = (19 * scale).sp, lineHeight = (31 * scale).sp)
-
-            val s = passage.sentences.getOrNull(selected)
-            Spacer(Modifier.height(12.dp))
-            if (s != null) {
-                Row(
+    Column(modifier.fillMaxWidth()) {
+        Column(
+            Modifier
+                .weight(1f)
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(horizontal = 18.dp, vertical = 12.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(
                     Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(12.dp))
-                        .background(Color(0xFF1C1A22))
-                        .padding(start = 14.dp, top = 10.dp, bottom = 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
+                        .clip(RoundedCornerShape(6.dp))
+                        .background(Accent.copy(alpha = 0.18f))
+                        .padding(horizontal = 8.dp, vertical = 2.dp)
                 ) {
-                    Column(Modifier.weight(1f)) {
-                        if (s.reading != null) Text(s.reading, color = Muted, fontSize = (13 * scale).sp)
-                        Text(s.english, color = Highlight, fontSize = (15 * scale).sp)
+                    Text(passage.level.label(passage.language), color = Accent, fontSize = 12.sp, fontWeight = FontWeight.Bold)
+                }
+                Spacer(Modifier.width(10.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(passage.title, color = Color.White, fontSize = (19 * scale).sp, fontWeight = FontWeight.Bold)
+                    if (showAll && passage.titleEnglish.isNotEmpty()) {
+                        Text(passage.titleEnglish, color = Highlight, fontSize = 13.sp)
                     }
-                    IconButton(onClick = {
-                        Prefs.saveSentence(SavedSentence(s.text, s.english, s.reading, passage.title, passage.language.code))
-                        Toast.makeText(context, "Saved", Toast.LENGTH_SHORT).show()
-                    }) {
-                        Icon(Icons.Filled.BookmarkAdd, "Save sentence", tint = Color.White)
+                }
+                IconButton(onClick = { showAll = !showAll }) {
+                    Icon(
+                        Icons.Filled.Translate, "Show English",
+                        tint = if (showAll) Accent else Color.White,
+                    )
+                }
+            }
+            Spacer(Modifier.height(10.dp))
+
+            if (showAll) {
+                // Sentence by sentence with the English underneath. Words stay tappable.
+                passage.sentences.forEachIndexed { i, s ->
+                    Text(
+                        sentenceText(listOf(i to s), pick, japanese, onWord),
+                        color = Color.White, fontSize = (18 * scale).sp, lineHeight = (28 * scale).sp,
+                    )
+                    if (s.reading != null) {
+                        Text(s.reading, color = Muted, fontSize = (12 * scale).sp)
                     }
+                    Text(s.english, color = Highlight, fontSize = (14 * scale).sp, lineHeight = (19 * scale).sp)
+                    Spacer(Modifier.height(10.dp))
                 }
             } else {
-                Text("Tap a sentence to see what it means", color = Color(0xFF5C5C63), fontSize = 12.sp)
+                // One flowing paragraph; tap any word to look it up.
+                Text(
+                    sentenceText(passage.sentences.withIndex().map { it.index to it.value }, pick, japanese, onWord),
+                    color = Color.White, fontSize = (19 * scale).sp, lineHeight = (31 * scale).sp,
+                )
+                if (pick == null) {
+                    Spacer(Modifier.height(12.dp))
+                    Text("Tap any word to see what it means", color = Color(0xFF5C5C63), fontSize = 12.sp)
+                }
+            }
+        }
+
+        val p = pick
+        val sentence = p?.let { passage.sentences.getOrNull(it.sentence) }
+        val token = p?.let { sentence?.tokens?.getOrNull(it.token) }
+        if (sentence != null && token?.word != null) {
+            WordCard(passage, sentence, token, showSentence = !showAll, onClose = { pick = null })
+        }
+    }
+}
+
+/** Builds the passage text with every word as its own tappable link. */
+private fun sentenceText(
+    sentences: List<Pair<Int, Sentence>>,
+    pick: Pick?,
+    japanese: Boolean,
+    onWord: (Pick) -> Unit,
+) = buildAnnotatedString {
+    sentences.forEachIndexed { n, (i, s) ->
+        if (n > 0 && !japanese) append(" ")
+        val inPicked = pick?.sentence == i
+        val sentenceStyle = if (inPicked) SpanStyle(background = Accent.copy(alpha = 0.12f)) else SpanStyle()
+        withStyle(sentenceStyle) {
+            s.tokens.forEachIndexed { t, tok ->
+                if (tok.word == null) {
+                    append(tok.text)
+                    return@forEachIndexed
+                }
+                val here = Pick(i, t)
+                withLink(
+                    LinkAnnotation.Clickable(
+                        tag = "w$i.$t",
+                        styles = TextLinkStyles(style = SpanStyle(color = Color.White)),
+                        linkInteractionListener = { onWord(here) },
+                    )
+                ) {
+                    if (pick == here) {
+                        withStyle(SpanStyle(background = Accent.copy(alpha = 0.55f))) { append(tok.text) }
+                    } else append(tok.text)
+                }
+            }
+        }
+    }
+}
+
+/** Pinned under the passage: the tapped word, its reading and meaning, and the whole sentence. */
+@Composable
+private fun WordCard(passage: Passage, sentence: Sentence, token: Token, showSentence: Boolean, onClose: () -> Unit) {
+    val context = LocalContext.current
+    val scale = Prefs.textScale
+    val word = token.word ?: return
+    Column(
+        Modifier
+            .fillMaxWidth()
+            .padding(horizontal = 10.dp, vertical = 6.dp)
+            .clip(RoundedCornerShape(14.dp))
+            .background(Color(0xFF1C1A22))
+            .border(1.dp, Accent.copy(alpha = 0.35f), RoundedCornerShape(14.dp))
+            .padding(start = 14.dp, top = 8.dp, bottom = 8.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Row(verticalAlignment = Alignment.Bottom) {
+                    Text(token.text, color = Color.White, fontSize = (20 * scale).sp, fontWeight = FontWeight.Bold)
+                    if (token.reading != null) {
+                        Spacer(Modifier.width(8.dp))
+                        Text(token.reading, color = Muted, fontSize = (13 * scale).sp, modifier = Modifier.padding(bottom = 2.dp))
+                    }
+                }
+                if (word.dictForm != null) {
+                    Text(
+                        "from " + word.dictForm + (word.dictReading?.let { " ($it)" } ?: ""),
+                        color = Muted, fontSize = (12 * scale).sp,
+                    )
+                }
+                Text(word.meaning, color = Highlight, fontSize = (15 * scale).sp)
+            }
+            IconButton(onClick = {
+                Prefs.saveSentence(
+                    SavedSentence(
+                        text = word.dictForm ?: token.text,
+                        english = word.meaning,
+                        reading = if (word.dictForm != null) word.dictReading else token.reading,
+                        passageTitle = passage.title,
+                        language = passage.language.code,
+                        isWord = true,
+                        context = sentence.text,
+                    )
+                )
+                Toast.makeText(context, "Word saved", Toast.LENGTH_SHORT).show()
+            }) {
+                Icon(Icons.Filled.BookmarkAdd, "Save word", tint = Color.White)
+            }
+            IconButton(onClick = onClose, modifier = Modifier.size(36.dp)) {
+                Icon(Icons.Filled.Close, "Close", tint = Muted, modifier = Modifier.size(18.dp))
+            }
+        }
+        if (showSentence) {
+            Box(Modifier.padding(end = 14.dp, top = 6.dp, bottom = 4.dp).fillMaxWidth().height(1.dp).background(Color(0xFF2C2A33)))
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Column(Modifier.weight(1f)) {
+                    Text(sentence.english, color = Color(0xFFD8D8DE), fontSize = (13 * scale).sp)
+                }
+                IconButton(onClick = {
+                    Prefs.saveSentence(
+                        SavedSentence(sentence.text, sentence.english, sentence.reading, passage.title, passage.language.code)
+                    )
+                    Toast.makeText(context, "Sentence saved", Toast.LENGTH_SHORT).show()
+                }) {
+                    Icon(Icons.Filled.BookmarkAdd, "Save sentence", tint = Muted)
+                }
             }
         }
     }

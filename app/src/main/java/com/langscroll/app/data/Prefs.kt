@@ -10,13 +10,18 @@ import androidx.compose.runtime.setValue
 import org.json.JSONArray
 import org.json.JSONObject
 
+/** A saved sentence, or a saved word when [isWord] is set ([context] is then the sentence it came from). */
 data class SavedSentence(
     val text: String,
     val english: String,
     val reading: String?,
     val passageTitle: String,
     val language: String,
-)
+    val isWord: Boolean = false,
+    val context: String? = null,
+) {
+    val key get() = (if (isWord) "w:" else "s:") + text
+}
 
 /** Best result on a passage. */
 data class Result(val correct: Int, val total: Int)
@@ -59,6 +64,7 @@ object Prefs {
                     SavedSentence(
                         o.optString("t"), o.optString("e"), o.optString("r").ifBlank { null },
                         o.optString("p"), o.optString("l"),
+                        o.optBoolean("w"), o.optString("c").ifBlank { null },
                     )
                 )
             }
@@ -107,7 +113,7 @@ object Prefs {
     }
 
     fun saveSentence(s: SavedSentence) {
-        if (saved.any { it.text == s.text }) return
+        if (saved.any { it.key == s.key }) return
         saved.add(0, s)
         persistSaved()
     }
@@ -123,6 +129,7 @@ object Prefs {
             arr.put(
                 JSONObject().put("t", it.text).put("e", it.english).put("r", it.reading ?: "")
                     .put("p", it.passageTitle).put("l", it.language)
+                    .put("w", it.isWord).put("c", it.context ?: "")
             )
         }
         sp.edit().putString("saved", arr.toString()).apply()

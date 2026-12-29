@@ -30,7 +30,7 @@ class ScreenshotTest {
     @get:Rule
     val compose = createComposeRule()
 
-    private fun shot(name: String, lang: LearnLanguage, id: String, answers: List<Int?>, english: Boolean = false) {
+    private fun shot(name: String, lang: LearnLanguage, id: String, answers: List<Int?>, english: Boolean = false, word: Boolean = false) {
         val ctx = ApplicationProvider.getApplicationContext<android.content.Context>()
         Prefs.init(ctx)
         Prefs.changeLanguage(lang)
@@ -38,11 +38,15 @@ class ScreenshotTest {
         Prefs.changeShowEnglish(english)
         val all = PassageLibrary.get(ctx, lang)
         val passage = all.first { it.id == id }
+        // pick the first word in the second sentence that shows a dictionary form, to show the word card
+        val pick = if (!word) null else passage.sentences.withIndex().drop(1).firstNotNullOf { (i, s) ->
+            s.tokens.indexOfFirst { it.word?.dictForm != null }.takeIf { it >= 0 }?.let { i to it }
+        }
         compose.setContent {
             MaterialTheme(colorScheme = darkColorScheme(primary = Accent, background = Color.Black)) {
                 Column(Modifier.fillMaxSize().background(Color.Black)) {
                     TopBar(all, {}, {}, {}, {})
-                    PassagePage(passage, answers, {}, Modifier.weight(1f))
+                    PassagePage(passage, answers, {}, Modifier.weight(1f), initialWord = pick)
                 }
             }
         }
@@ -59,4 +63,8 @@ class ScreenshotTest {
     }
 
     @Test fun germanEnglish() = shot("de_b1_english", LearnLanguage.GERMAN, "de-b1-umzug", listOf(null, null, null, null), english = true)
+
+    @Test fun japaneseWord() = shot("ja_b1_word", LearnLanguage.JAPANESE, "ja-b1-hikkoshi", listOf(null, null, null, null), word = true)
+
+    @Test fun germanWord() = shot("de_a2_word", LearnLanguage.GERMAN, "de-a2-urlaub", listOf(null, null, null, null), word = true)
 }
