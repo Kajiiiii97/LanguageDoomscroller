@@ -23,6 +23,9 @@ data class SavedSentence(
     val key get() = (if (isWord) "w:" else "s:") + text
 }
 
+/** Flashcard progress for one saved item: Leitner [box] (0 = new or forgotten) and when it is due next. */
+data class CardState(val box: Int, val due: Long)
+
 /** Best result on a passage. */
 data class Result(val correct: Int, val total: Int)
 
@@ -42,6 +45,7 @@ object Prefs {
 
     val results = mutableStateMapOf<String, Result>()
     val saved = mutableStateListOf<SavedSentence>()
+    val cards = mutableStateMapOf<String, CardState>()
 
     fun init(context: Context) {
         if (::sp.isInitialized) return
@@ -55,6 +59,12 @@ object Prefs {
             o.keys().forEach { k ->
                 val r = o.getJSONArray(k)
                 results[k] = Result(r.getInt(0), r.getInt(1))
+            }
+        }
+        runCatching { JSONObject(sp.getString("cards", "{}")!!) }.getOrNull()?.let { o ->
+            o.keys().forEach { k ->
+                val a = o.getJSONArray(k)
+                cards[k] = CardState(a.getInt(0), a.getLong(1))
             }
         }
         runCatching { JSONArray(sp.getString("saved", "[]")) }.getOrNull()?.let { arr ->
@@ -121,6 +131,30 @@ object Prefs {
     fun removeSentence(s: SavedSentence) {
         saved.remove(s)
         persistSaved()
+        if (cards.remove(s.key) != null) persistCards()
+    }
+
+    /** Days until a card comes back, by box. A card you knew moves up a box; one you didn't starts over. */
+    private val intervalsDays = longArrayOf(0, 1, 3, 7, 14, 30, 60)
+
+    fun isDue(s: SavedSentence, now: Long = System.currentTimeMillis()) = (cards[s.key]?.due ?: 0L) <= now
+
+    fun gradeCard(s: SavedSentence, knew: Boolean, now: Long = System.currentTimeMillis()) {
+        val old = cards[s.key]?.box ?: 0
+        val box = if (knew) (old + 1).coerceAtMost(intervalsDays.size - 1) else 0
+        cards[s.key] = CardState(box, now + intervalsDays[box] * 24 * 60 * 60 * 1000)
+        persistCards()
+    }
+
+    fun resetCards() {
+        cards.clear()
+        persistCards()
+    }
+
+    private fun persistCards() {
+        val o = JSONObject()
+        cards.forEach { (k, v) -> o.put(k, JSONArray().put(v.box).put(v.due)) }
+        sp.edit().putString("cards", o.toString()).apply()
     }
 
     private fun persistSaved() {

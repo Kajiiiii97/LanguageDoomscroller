@@ -1,6 +1,13 @@
 package com.langscroll.app.ui
 
 import androidx.compose.foundation.background
+import com.langscroll.app.data.SavedSentence
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Button
+import androidx.compose.material.icons.filled.Style
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -57,7 +64,7 @@ fun SavedScreen(onClose: () -> Unit) {
             }
             var words by remember { mutableStateOf(true) }
             Row(Modifier.padding(horizontal = 12.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                listOf(true to "Words", false to "Sentences").forEach { (w, label) ->
+                listOf(true to "Words & phrases", false to "Sentences").forEach { (w, label) ->
                     val n = Prefs.saved.count { it.isWord == w }
                     Box(
                         Modifier
@@ -70,11 +77,57 @@ fun SavedScreen(onClose: () -> Unit) {
                     }
                 }
             }
-            val list = Prefs.saved.filter { it.isWord == words }
+            var lang by remember { mutableStateOf<String?>(null) }
+            val langs = Prefs.saved.map { it.language }.distinct()
+            if (langs.size > 1) {
+                Row(Modifier.padding(horizontal = 12.dp, vertical = 8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    (listOf<String?>(null) + langs).forEach { code ->
+                        val label = code?.let { LearnLanguage.fromCode(it).let { l -> "${l.flag} ${l.label}" } } ?: "All"
+                        Box(
+                            Modifier
+                                .clip(RoundedCornerShape(50))
+                                .border(1.dp, if (lang == code) Accent else Color(0xFF34343A), RoundedCornerShape(50))
+                                .clickable { lang = code }
+                                .padding(horizontal = 12.dp, vertical = 4.dp)
+                        ) { Text(label, color = Color.White, fontSize = 12.sp) }
+                    }
+                }
+            }
+            val list = Prefs.saved.filter { it.isWord == words && (lang == null || it.language == lang) }
+            var deck by remember { mutableStateOf<List<SavedSentence>?>(null) }
+            deck?.let { FlashcardScreen(it, onClose = { deck = null }) }
+            if (list.isNotEmpty()) {
+                val due = list.filter { Prefs.isDue(it) }
+                Row(
+                    Modifier
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(14.dp))
+                        .background(Accent.copy(alpha = 0.14f))
+                        .padding(horizontal = 14.dp, vertical = 10.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                ) {
+                    Column(Modifier.weight(1f)) {
+                        Text("Flashcards", color = Color.White, fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                        Text(
+                            if (due.isNotEmpty()) "${due.size} of ${list.size} due now" else "All caught up. Practise anyway?",
+                            color = Color(0xFFBBBBC2), fontSize = 12.sp,
+                        )
+                    }
+                    Button(
+                        onClick = { deck = due.ifEmpty { list } },
+                        colors = ButtonDefaults.buttonColors(containerColor = Accent),
+                    ) {
+                        Icon(Icons.Filled.Style, null, tint = Color.White)
+                        Spacer(Modifier.width(6.dp))
+                        Text(if (due.isNotEmpty()) "Study ${due.size}" else "Study all", color = Color.White)
+                    }
+                }
+            }
             if (list.isEmpty()) {
                 Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
                     Text(
-                        if (words) "Tap a word in a passage, then the bookmark button, to save it here."
+                        if (words) "Tap a word in a passage, then the bookmark button, to save it here. Use + next word to save a phrase."
                         else "Tap a word in a passage, then the bookmark next to the sentence, to save the whole sentence.",
                         color = Color(0xFF999999),
                     )
@@ -101,7 +154,7 @@ fun SavedScreen(onClose: () -> Unit) {
                                     Text(s.context, color = Color(0xFFBBBBC2), fontSize = 12.sp, maxLines = 2)
                                 }
                                 Text(
-                                    "${LearnLanguage.fromCode(s.language).flag} ${s.passageTitle}",
+                                    "${LearnLanguage.fromCode(s.language).flag} ${s.passageTitle} · ${cardStatus(s)}",
                                     color = Color(0xFF777777), fontSize = 11.sp, maxLines = 1,
                                 )
                             }
@@ -114,4 +167,13 @@ fun SavedScreen(onClose: () -> Unit) {
             }
         }
     }
+}
+
+/** "New", "Due now" or "Next in 3 days" for the saved list. */
+private fun cardStatus(s: SavedSentence): String {
+    val c = Prefs.cards[s.key] ?: return "New"
+    val left = c.due - System.currentTimeMillis()
+    if (left <= 0) return "Due now"
+    val days = (left + 86_399_999) / 86_400_000
+    return if (days == 1L) "Next tomorrow" else "Next in $days days"
 }

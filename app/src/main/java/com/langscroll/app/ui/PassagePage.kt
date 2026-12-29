@@ -70,9 +70,10 @@ fun PassagePage(
     onAnswers: (List<Int?>) -> Unit,
     modifier: Modifier = Modifier.fillMaxSize(),
     initialWord: Pair<Int, Int>? = null,
+    initialPhraseEnd: Int? = null,
 ) {
     Column(modifier) {
-        PassageText(passage, Modifier.weight(1f), initialWord)
+        PassageText(passage, Modifier.weight(1f), initialWord, initialPhraseEnd)
         Box(Modifier.fillMaxWidth().height(1.dp).background(Color(0xFF26262C)))
         QuestionPanel(passage, answers, onAnswers, Modifier.weight(1f))
     }
@@ -80,17 +81,19 @@ fun PassagePage(
 
 // ---------------------------------------------------------------- top half: the passage
 
-/** Which word is selected: sentence index and token index inside it. */
-private data class Pick(val sentence: Int, val token: Int)
+/** What is selected: a sentence index and a token range inside it (one word, or a phrase when end > token). */
+private data class Pick(val sentence: Int, val token: Int, val end: Int = token) {
+    fun covers(t: Int) = t in token..end
+}
 
 @Composable
-private fun PassageText(passage: Passage, modifier: Modifier, initialWord: Pair<Int, Int>?) {
+private fun PassageText(passage: Passage, modifier: Modifier, initialWord: Pair<Int, Int>?, initialPhraseEnd: Int?) {
     val scale = Prefs.textScale
     val japanese = passage.language == LearnLanguage.JAPANESE
-    var pick by remember(passage.id) { mutableStateOf(initialWord?.let { Pick(it.first, it.second) }) }
+    var pick by remember(passage.id) { mutableStateOf(initialWord?.let { Pick(it.first, it.second, initialPhraseEnd ?: it.second) }) }
     var showAll by remember(passage.id) { mutableStateOf(Prefs.showEnglish) }
     LaunchedEffect(Prefs.showEnglish) { showAll = Prefs.showEnglish }
-    val onWord: (Pick) -> Unit = { pick = if (pick == it) null else it }
+    val onWord: (Pick) -> Unit = { pick = if (pick?.sentence == it.sentence && pick?.covers(it.token) == true) null else it }
 
     Column(modifier.fillMaxWidth()) {
         Column(
@@ -153,9 +156,16 @@ private fun PassageText(passage: Passage, modifier: Modifier, initialWord: Pair<
 
         val p = pick
         val sentence = p?.let { passage.sentences.getOrNull(it.sentence) }
-        val token = p?.let { sentence?.tokens?.getOrNull(it.token) }
-        if (sentence != null && token?.word != null) {
-            WordCard(passage, sentence, token, showSentence = !showAll, onClose = { pick = null })
+        if (p != null && sentence != null && sentence.tokens.getOrNull(p.token)?.word != null) {
+            val words = sentence.tokens.withIndex().filter { it.value.word != null }.map { it.index }
+            val next = words.firstOrNull { it > p.end }
+            val prev = words.lastOrNull { it < p.end && it >= p.token }
+            WordCard(
+                passage, sentence, sentence.tokens.subList(p.token, p.end + 1), showSentence = !showAll,
+                onClose = { pick = null },
+                onGrow = next?.let { { pick = p.copy(end = it) } },
+                onShrink = prev?.let { { pick = p.copy(end = it) } },
+            )
         }
     }
 }
@@ -174,10 +184,13 @@ private fun sentenceText(
         withStyle(sentenceStyle) {
             s.tokens.forEachIndexed { t, tok ->
                 if (tok.word == null) {
-                    append(tok.text)
+                    if (inPicked && pick!!.covers(t) && t != pick.end) {
+                        withStyle(SpanStyle(background = Accent.copy(alpha = 0.55f))) { append(tok.text) }
+                    } else append(tok.text)
                     return@forEachIndexed
                 }
                 val here = Pick(i, t)
+                val lit = inPicked && pick!!.covers(t)
                 withLink(
                     LinkAnnotation.Clickable(
                         tag = "w$i.$t",
@@ -185,7 +198,7 @@ private fun sentenceText(
                         linkInteractionListener = { onWord(here) },
                     )
                 ) {
-                    if (pick == here) {
+                    if (lit) {
                         withStyle(SpanStyle(background = Accent.copy(alpha = 0.55f))) { append(tok.text) }
                     } else append(tok.text)
                 }
@@ -194,12 +207,30 @@ private fun sentenceText(
     }
 }
 
-/** Pinned under the passage: the tapped word, its reading and meaning, and the whole sentence. */
+/** Pinned under the passage: the tapped word or phrase, its reading and meaning, and the whole sentence. */
 @Composable
-private fun WordCard(passage: Passage, sentence: Sentence, token: Token, showSentence: Boolean, onClose: () -> Unit) {
+private fun WordCard(
+    passage: Passage,
+    sentence: Sentence,
+    tokens: List<Token>,
+    showSentence: Boolean,
+    onClose: () -> Unit,
+    onGrow: (() -> Unit)?,
+    onShrink: (() -> Unit)?,
+) {
     val context = LocalContext.current
     val scale = Prefs.textScale
-    val word = token.word ?: return
+    val japanese = passage.language == LearnLanguage.JAPANESE
+    val words = tokens.filter { it.word != null }
+    val single = words.size == 1
+    val first = words.firstOrNull() ?: return
+    val word = first.word!!
+    val text = tokens.joinToString("") { it.text }.trim()
+    val reading = if (!japanese || tokens.none { it.reading != null }) null
+    else tokens.joinToString("") { it.reading ?: it.text }.trim()
+    val meaning = if (single) word.meaning
+    else words.joinToString("\n") { "${it.word!!.dictForm ?: it.text}: ${it.word.meaning}" }
+
     Column(
         Modifier
             .fillMaxWidth()
@@ -211,40 +242,53 @@ private fun WordCard(passage: Passage, sentence: Sentence, token: Token, showSen
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
-                Row(verticalAlignment = Alignment.Bottom) {
-                    Text(token.text, color = Color.White, fontSize = (20 * scale).sp, fontWeight = FontWeight.Bold)
-                    if (token.reading != null) {
-                        Spacer(Modifier.width(8.dp))
-                        Text(token.reading, color = Muted, fontSize = (13 * scale).sp, modifier = Modifier.padding(bottom = 2.dp))
+                if (single) {
+                    Row(verticalAlignment = Alignment.Bottom) {
+                        Text(text, color = Color.White, fontSize = (20 * scale).sp, fontWeight = FontWeight.Bold)
+                        if (reading != null) {
+                            Spacer(Modifier.width(8.dp))
+                            Text(reading, color = Muted, fontSize = (13 * scale).sp, modifier = Modifier.padding(bottom = 2.dp))
+                        }
                     }
+                } else {
+                    Text(text, color = Color.White, fontSize = (20 * scale).sp, fontWeight = FontWeight.Bold)
+                    if (reading != null) Text(reading, color = Muted, fontSize = (13 * scale).sp)
                 }
-                if (word.dictForm != null) {
+                if (single && word.dictForm != null) {
                     Text(
                         "from " + word.dictForm + (word.dictReading?.let { " ($it)" } ?: ""),
                         color = Muted, fontSize = (12 * scale).sp,
                     )
                 }
-                Text(word.meaning, color = Highlight, fontSize = (15 * scale).sp)
+                Text(
+                    meaning, color = Highlight, fontSize = ((if (single) 15 else 13) * scale).sp,
+                    maxLines = 4, lineHeight = ((if (single) 20 else 17) * scale).sp,
+                )
             }
             IconButton(onClick = {
                 Prefs.saveSentence(
                     SavedSentence(
-                        text = word.dictForm ?: token.text,
-                        english = word.meaning,
-                        reading = if (word.dictForm != null) word.dictReading else token.reading,
+                        text = if (single) word.dictForm ?: first.text else text,
+                        english = meaning,
+                        reading = if (single && word.dictForm != null) word.dictReading else reading,
                         passageTitle = passage.title,
                         language = passage.language.code,
                         isWord = true,
                         context = sentence.text,
                     )
                 )
-                Toast.makeText(context, "Word saved", Toast.LENGTH_SHORT).show()
+                Toast.makeText(context, if (single) "Word saved" else "Phrase saved", Toast.LENGTH_SHORT).show()
             }) {
-                Icon(Icons.Filled.BookmarkAdd, "Save word", tint = Color.White)
+                Icon(Icons.Filled.BookmarkAdd, if (single) "Save word" else "Save phrase", tint = Color.White)
             }
             IconButton(onClick = onClose, modifier = Modifier.size(36.dp)) {
                 Icon(Icons.Filled.Close, "Close", tint = Muted, modifier = Modifier.size(18.dp))
             }
+        }
+        // grow the word into a phrase, one word at a time
+        Row(Modifier.padding(top = 4.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (onShrink != null) PhraseChip("− last word", onShrink)
+            if (onGrow != null) PhraseChip(if (single) "+ next word (make a phrase)" else "+ next word", onGrow)
         }
         if (showSentence) {
             Box(Modifier.padding(end = 14.dp, top = 6.dp, bottom = 4.dp).fillMaxWidth().height(1.dp).background(Color(0xFF2C2A33)))
@@ -263,6 +307,17 @@ private fun WordCard(passage: Passage, sentence: Sentence, token: Token, showSen
             }
         }
     }
+}
+
+@Composable
+private fun PhraseChip(label: String, onClick: () -> Unit) {
+    Box(
+        Modifier
+            .clip(RoundedCornerShape(50))
+            .border(1.dp, Color(0xFF3A3842), RoundedCornerShape(50))
+            .clickable(onClick = onClick)
+            .padding(horizontal = 10.dp, vertical = 4.dp)
+    ) { Text(label, color = Color(0xFFCFCFD6), fontSize = 12.sp) }
 }
 
 // ---------------------------------------------------------------- bottom half: the questions

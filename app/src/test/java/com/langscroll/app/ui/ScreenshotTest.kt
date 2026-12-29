@@ -16,6 +16,7 @@ import com.langscroll.app.data.LearnLanguage
 import com.langscroll.app.data.Level
 import com.langscroll.app.data.PassageLibrary
 import com.langscroll.app.data.Prefs
+import com.langscroll.app.data.SavedSentence
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -30,7 +31,7 @@ class ScreenshotTest {
     @get:Rule
     val compose = createComposeRule()
 
-    private fun shot(name: String, lang: LearnLanguage, id: String, answers: List<Int?>, english: Boolean = false, word: Boolean = false) {
+    private fun shot(name: String, lang: LearnLanguage, id: String, answers: List<Int?>, english: Boolean = false, word: Boolean = false, phrase: Int = 0) {
         val ctx = ApplicationProvider.getApplicationContext<android.content.Context>()
         Prefs.init(ctx)
         Prefs.changeLanguage(lang)
@@ -46,7 +47,11 @@ class ScreenshotTest {
             MaterialTheme(colorScheme = darkColorScheme(primary = Accent, background = Color.Black)) {
                 Column(Modifier.fillMaxSize().background(Color.Black)) {
                     TopBar(all, {}, {}, {}, {})
-                    PassagePage(passage, answers, {}, Modifier.weight(1f), initialWord = pick)
+                    PassagePage(passage, answers, {}, Modifier.weight(1f), initialWord = pick,
+                        initialPhraseEnd = pick?.let { (si, ti) ->
+                            passage.sentences[si].tokens.withIndex().filter { it.value.word != null && it.index >= ti }
+                                .map { it.index }.getOrNull(phrase)
+                        })
                 }
             }
         }
@@ -67,4 +72,25 @@ class ScreenshotTest {
     @Test fun japaneseWord() = shot("ja_b1_word", LearnLanguage.JAPANESE, "ja-b1-hikkoshi", listOf(null, null, null, null), word = true)
 
     @Test fun germanWord() = shot("de_a2_word", LearnLanguage.GERMAN, "de-a2-urlaub", listOf(null, null, null, null), word = true)
+
+    @Test fun japanesePhrase() = shot("ja_b1_phrase", LearnLanguage.JAPANESE, "ja-b1-hikkoshi", listOf(null, null, null, null), word = true, phrase = 2)
+
+    private fun cards(name: String, flipped: Boolean) {
+        Prefs.init(ApplicationProvider.getApplicationContext())
+        val deck = listOf(
+            SavedSentence("聞く", "to hear; to ask", "きく", "引っ越し", "ja", isWord = true,
+                context = "東京は家賃が高いと聞いていたが、実際に部屋を探してみると、想像以上だった。"),
+        )
+        compose.setContent {
+            MaterialTheme(colorScheme = darkColorScheme(primary = Accent, background = Color.Black)) {
+                FlashcardContent(deck, {}, startFlipped = flipped)
+            }
+        }
+        compose.mainClock.advanceTimeBy(1000)
+        compose.onRoot().captureRoboImage("../screenshots/$name.png")
+    }
+
+    @Test fun flashcardFront() = cards("card_front", false)
+
+    @Test fun flashcardBack() = cards("card_back", true)
 }
